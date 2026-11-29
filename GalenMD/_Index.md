@@ -1,11 +1,11 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-11-28
+generated: 2026-11-29
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **28. 11. 2026**  ·  Celkem stránek: **348**  ·  Poslední sync z Confluence: 2026-11-28
+> **29. 11. 2026**  ·  Celkem stránek: **348**  ·  Poslední sync z Confluence: 2026-11-29
 
 ## Legenda stáří dokumentu
 
