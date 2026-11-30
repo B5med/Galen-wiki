@@ -1,7 +1,7 @@
 ---
 title: "Recepce a objednávání PLS"
-version: 1
-updated_at: 2026-06-18
+version: 2
+updated_at: 2026-11-30
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/461045761
 ---
 
@@ -28,7 +28,7 @@ V modulech Recepce a Objednávání jsou záznamy PLS pacientů barevně rozliš
 
 | Pole | Popis |
 | --- | --- |
-| **Interval prohlídky** | Zobrazuje se vždy, je-li vypočitatelný. Počítá se jako minimum z intervalů všech rizik přiřazených PLS skupině pacienta. |
+| **Interval prohlídky** | Zobrazuje se vždy, je-li vypočitelný. Počítá se jako minimum z intervalů všech rizik přiřazených PLS skupině pacienta. |
 | **Platnost posudku** | Přepisuje se na kartu pacienta. Určuje datum plánované prohlídky pouze tehdy, pokud: (1) neexistuje ukončená hlavní PLS prohlídka k dané firmě, (2) je v daném období na pobočce aktivní vedení lhůtníku, a (3) správce nestanovil datum prohlídky ručně. Zobrazuje se a lze přepsat i v případě, kdy je datum v minulosti. |
 | **Výsledek poslední prohlídky** | Přepíše se okamžitě do PLS aplikace a PLS Admina. Do výpočtu plánované prohlídky vstupuje pouze v případě, kdy neexistuje výsledek předposlední prohlídky — tehdy se obě hodnoty porovnávají. |
 | **Poslední prohlídka OL** | Zobrazuje datum návštěvy z prohlídky. Pro zobrazení prohlídky NL musí mít prohlídka v Designéru nastaven příznak „Ovlivňuje lhůtu — Ne". |
@@ -66,6 +66,9 @@ Po kliknutí na tlačítko **PLS** v Recepci nebo Objednávání se zobrazí vý
 - Zobrazit dostupné kalendáře vybraných pracovišť (defaultně zobrazeno od začátku aktuálního týdne).
 
 Po vytvoření objednávky se do interní poznámky pro lékaře automaticky zapíše název prohlídky a přidané položky. U objednávky typu PLS prohlídka se nabídne combo-box s výběrem PLS prohlídky pro přiřazení. V combo-boxu jsou všechny položky ze všech smluv dané pobočky.
+
+> [!info]
+> Notifikace u objednávek na rozšiřující položky PLS lze pro konkrétní kalendář vypnout. Viz [[Notifikace objednávek]].
 
 ---
 

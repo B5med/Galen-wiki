@@ -1,7 +1,7 @@
 ---
 title: "Notifikace objednávek"
-version: 4
-updated_at: 2026-04-13
+version: 5
+updated_at: 2026-11-30
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/54427649
 ---
 
@@ -66,6 +66,10 @@ SMS zrušená objednávka není aktivní, protože je nastaveno na „neodesíla
 SMS připomenutí objednávky je aktivní, protože je nastaveno „odesílat“.
 
 ![image-20250624-114800.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Notifikace objednávek/assets/image-20250624-114800.png>)
+
+### **Objednávky na rozšiřující položky PLS**
+
+V nastavení kalendáře je volba **„Nenotifikovat objednávky na rozšiřující položky PLS“**. Pokud je zaškrtnutá, objednávky na rozšiřující položky PLS se v tomto kalendáři zakládají bez notifikací. Pacientovi nepřijde upozornění o vytvoření objednávky ani připomenutí termínu, a to bez ohledu na nastavení šablon. Objednávky na hlavní položky smlouvy PLS se notifikují podle nastavení kalendáře jako dosud.
 
 ## **Použití šablony v nastavení ordinačních hodin**
 

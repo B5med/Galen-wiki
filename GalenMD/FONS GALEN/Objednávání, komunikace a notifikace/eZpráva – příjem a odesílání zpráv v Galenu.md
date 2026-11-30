@@ -1,7 +1,7 @@
 ---
 title: "eZpráva – příjem a odesílání zpráv v Galenu"
-version: 1
-updated_at: 2026-05-25
+version: 2
+updated_at: 2026-11-30
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/420151298
 ---
 
@@ -24,6 +24,8 @@ Příjem zpráv funguje automaticky po  nastavení na straně klienta eZprávy.
 4. Uložte nastavení
 
 Po příchodu zprávy se Galen automaticky pokusí spárovat zprávu s pacientem podle jména a čísla pojištěnce. Pokud pacient v databázi Galenu je zpráva se zobrazí přímo v dekurzu pacienta. Pokud pacient není rozpoznán, všechny zprávu naleznete v modulu **Komunikace** a je nutné ručně spárovat pomocí tlačítka **Spárovat**. Poté se zpráva automaticky přenese do dekurzu daného pacienta.
+
+V dekurzu pacienta se u přijaté zprávy zobrazuje datum vyšetření, autor zprávy a diagnózy. Seznam všech přijatých zpráv s těmito údaji najdete v modulu **Komunikace → EZPR**.
 
 Přes eZprávy mohou přicházet laboratorní výsledky, externí zprávy (textové), přílohy (víc v [[Modul komunikace|modulu komunikace]]).
 

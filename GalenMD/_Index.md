@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-11-29
+generated: 2026-11-30
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **29. 11. 2026**  ·  Celkem stránek: **348**  ·  Poslední sync z Confluence: 2026-11-29
+> **30. 11. 2026**  ·  Celkem stránek: **349**  ·  Poslední sync z Confluence: 2026-11-30
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **0** |
+| 🔥 | Do 3 dnů | **5** |
 | ♨️ | Do 14 dnů | **1** |
 | 🌿 | Do 30 dnů | **9** |
 | 📄 | Do 90 dnů | **30** |
-| 🗄️ | Starší než 3 měsíce | **308** |
+| 🗄️ | Starší než 3 měsíce | **304** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -101,7 +101,7 @@ generated: 2026-11-29
       - 🗄️ [[Prohlídky a očkování PLS]] `v1` · 18. 6. 2026
       - 🗄️ [[Průvodce_ Od založení firmy k první faktuře PLS|Průvodce: Od založení firmy k první faktuře PLS]] `v1` · 17. 6. 2026
       - 🗄️ [[Přehled PLS a datový tok]] `v1` · 17. 6. 2026
-      - 🗄️ [[Recepce a objednávání PLS]] `v1` · 18. 6. 2026
+      - 🔥 [[Recepce a objednávání PLS]] `v2` · 30. 11. 2026
     - 🗄️ [[FAQ — Časté otázky]] `v1` · 17. 6. 2026
     - 🗄️ [[Orientace v modulu]] `v1` · 17. 6. 2026
     - 🗄️ [[Slovník pojmů]] `v1` · 17. 6. 2026
@@ -128,13 +128,14 @@ generated: 2026-11-29
       - 🗄️ [[Online Objednávání_ Nastavení Kalendářů pro Portál Pacienta v AIS FONS Galen|Online Objednávání: Nastavení Kalendářů pro Portál Pacienta v AIS FONS Galen]] `v3` · 19. 1. 2026
       - 🗄️ [[Registrace do Portálu pacienta]] `v1` · 19. 1. 2026
       - 🗄️ [[Správa účtu a osob v péči]] `v1` · 28. 5. 2026
-    - 🗄️ [[eZpráva – příjem a odesílání zpráv v Galenu]] `v1` · 25. 5. 2026
-    - 🗄️ [[Modul komunikace]] `v4` · 21. 7. 2025
-    - 🗄️ [[Notifikace objednávek]] `v4` · 13. 4. 2026
+    - 🔥 [[eZpráva – příjem a odesílání zpráv v Galenu]] `v2` · 30. 11. 2026
+    - 🔥 [[Modul komunikace]] `v5` · 30. 11. 2026
+    - 🔥 [[Notifikace objednávek]] `v5` · 30. 11. 2026
     - 🗄️ [[SEIVA – integrace s čekárnou]] `v1` · 22. 6. 2026
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
     - 🗄️ [[SMS zprávy ve FONS Galen]] `v3` · 18. 6. 2026
   - 🗄️ **[[Přehled změn ve verzích]]** `v3` · 23. 7. 2025
+    - 🔥 [[Novinky ve verzi k 1. 12. 2026]] `v2` · 30. 11. 2026
     - 🗄️ [[Novinky ve verzi k 10. 3. 2026]] `v4` · 9. 3. 2026
     - 🗄️ [[Novinky ve verzi k 11. 2. 2026]] `v2` · 9. 2. 2026
     - 🗄️ [[Novinky ve verzi k 11. 8. 2026]] `v1` · 10. 8. 2026

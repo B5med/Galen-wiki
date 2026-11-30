@@ -641,6 +641,45 @@
     {
       "type": "heading",
       "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "Objednávky na rozšiřující položky PLS",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "V nastavení kalendáře je volba ",
+          "type": "text"
+        },
+        {
+          "text": "„Nenotifikovat objednávky na rozšiřující položky PLS“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Pokud je zaškrtnutá, objednávky na rozšiřující položky PLS se v tomto kalendáři zakládají bez notifikací. Pacientovi nepřijde upozornění o vytvoření objednávky ani připomenutí termínu, a to bez ohledu na nastavení šablon. Objednávky na hlavní položky smlouvy PLS se notifikují podle nastavení kalendáře jako dosud.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
         "level": 2,
         "localId": "d493e28d4c57"
       },

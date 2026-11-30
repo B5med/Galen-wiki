@@ -366,7 +366,7 @@
                   "type": "paragraph",
                   "content": [
                     {
-                      "text": "Zobrazuje se vždy, je-li vypočitatelný. Počítá se jako minimum z intervalů všech rizik přiřazených PLS skupině pacienta.",
+                      "text": "Zobrazuje se vždy, je-li vypočitelný. Počítá se jako minimum z intervalů všech rizik přiřazených PLS skupině pacienta.",
                       "type": "text"
                     }
                   ]
@@ -948,6 +948,39 @@
         {
           "text": "Po vytvoření objednávky se do interní poznámky pro lékaře automaticky zapíše název prohlídky a přidané položky. U objednávky typu PLS prohlídka se nabídne combo-box s výběrem PLS prohlídky pro přiřazení. V combo-boxu jsou všechny položky ze všech smluv dané pobočky.",
           "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Notifikace u objednávek na rozšiřující položky PLS lze pro konkrétní kalendář vypnout. Viz ",
+              "type": "text"
+            },
+            {
+              "text": "Notifikace objednávek",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/54427649"
+                  }
+                }
+              ]
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ]
         }
       ]
     },

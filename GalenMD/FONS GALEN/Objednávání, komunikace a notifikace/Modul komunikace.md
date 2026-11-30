@@ -1,7 +1,7 @@
 ---
 title: "Modul komunikace"
-version: 4
-updated_at: 2025-07-21
+version: 5
+updated_at: 2026-11-30
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/48365658
 ---
 
@@ -39,13 +39,18 @@ Modul **Uzávěrka** slouží k oznámení účetní firmě (pokud lékař tuto 
 
 ## **EZPR**
 
-Pod ikonou EZPR jsou uvedeny všechny nestrukturované laboratorní výsledky např. propouštěcí zprávy a pracuje se s nimi stejným způsobem jako se strukturovanými laboratorními výsledky.
+Pod ikonou EZPR jsou uvedeny všechny přijaté externí zprávy (eZprávy), např. propouštěcí zprávy, a pracuje se s nimi stejným způsobem jako se strukturovanými laboratorními výsledky.
 
 ![image-20250618-110922.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Modul komunikace/assets/image-20250618-110922.png>)
-Po vybrání konkrétní zprávy se její obsah zobrazí v pravé části obrazovky.
+Po vybrání konkrétní zprávy se její obsah zobrazí v pravé části obrazovky.
 
 ![image-20250618-110957.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Modul komunikace/assets/image-20250618-110957.png>)
-Přílohy externí zprávy lze v roli Správce pouze zobrazit.
+
+### **Údaje z přijaté eZprávy**
+
+V seznamu zpráv jsou k dispozici sloupce **Název zprávy**, **Datum vyšetření**, **Autor** a **Všechny diagnózy**. V detailu zprávy se zobrazuje blok s datem vyšetření, autorem a diagnózami. Jako odesílatel se přednostně zobrazí pracoviště, které zprávu odeslalo, a když chybí, zdravotnické zařízení nebo lékař. Pokud odesílatel některý údaj nevyplnil, pole zůstane prázdné. Údaje se plní u zpráv přijatých od verze k 1. 12. 2026.
+
+Přílohy externí zprávy lze v roli Správce pouze zobrazit.
 
 ![image-20250618-111012.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Modul komunikace/assets/image-20250618-111012.png>)
 
@@ -53,7 +58,7 @@ Přílohy externí zprávy lze v roli Správce pouze zobrazit.
 
 Pokud máme nezpracovanou externí zprávu, zobrazí se Oznámení GALEN s textem “*Počet nezpracovaných lab. Výsledků: X “* prostřednictvím pop up okna v pravé spodní části obrazovky.
 
-V případě nepřiřazené externí zprávy je možné ji přiřadit ke kartě pacienta stisknutím tlačítka Spárovat. Následně se táto zpráva zobrazí i v dekurzu u daného pacienta – pod ikonou modré obálky.
+V případě nepřiřazené externí zprávy je možné ji přiřadit ke kartě pacienta stisknutím tlačítka Spárovat. Následně se táto zpráva zobrazí i v dekurzu u daného pacienta – pod ikonou modré obálky.
 
 ![image-20250618-111053.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Modul komunikace/assets/image-20250618-111053.png>)
 

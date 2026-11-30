@@ -351,7 +351,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Pod ikonou EZPR jsou uvedeny všechny nestrukturované laboratorní výsledky např. propouštěcí zprávy a pracuje se s nimi stejným způsobem jako se strukturovanými laboratorními výsledky.  ",
+          "text": "Pod ikonou EZPR jsou uvedeny všechny přijaté externí zprávy (eZprávy), např. propouštěcí zprávy, a pracuje se s nimi stejným způsobem jako se strukturovanými laboratorními výsledky.  ",
           "type": "text"
         }
       ]
@@ -381,7 +381,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Po vybrání konkrétní zprávy se její obsah zobrazí v pravé části obrazovky. ",
+          "text": "Po vybrání konkrétní zprávy se její obsah zobrazí v pravé části obrazovky. ",
           "type": "text"
         }
       ]
@@ -408,10 +408,88 @@
       ]
     },
     {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "Údaje z přijaté eZprávy",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "content": [
         {
-          "text": "Přílohy externí zprávy lze v roli Správce pouze zobrazit. ",
+          "text": "V seznamu zpráv jsou k dispozici sloupce ",
+          "type": "text"
+        },
+        {
+          "text": "Název zprávy",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ",
+          "type": "text"
+        },
+        {
+          "text": "Datum vyšetření",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ",
+          "type": "text"
+        },
+        {
+          "text": "Autor",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a ",
+          "type": "text"
+        },
+        {
+          "text": "Všechny diagnózy",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". V detailu zprávy se zobrazuje blok s datem vyšetření, autorem a diagnózami. Jako odesílatel se přednostně zobrazí pracoviště, které zprávu odeslalo, a když chybí, zdravotnické zařízení nebo lékař. Pokud odesílatel některý údaj nevyplnil, pole zůstane prázdné. Údaje se plní u zpráv přijatých od verze k 1. 12. 2026.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Přílohy externí zprávy lze v roli Správce pouze zobrazit. ",
           "type": "text"
         }
       ]
@@ -505,7 +583,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "V případě nepřiřazené externí zprávy je možné ji přiřadit ke kartě pacienta stisknutím tlačítka Spárovat. Následně se táto zpráva zobrazí i v dekurzu u daného pacienta – pod ikonou modré obálky.  ",
+          "text": "V případě nepřiřazené externí zprávy je možné ji přiřadit ke kartě pacienta stisknutím tlačítka Spárovat. Následně se táto zpráva zobrazí i v dekurzu u daného pacienta – pod ikonou modré obálky.  ",
           "type": "text"
         }
       ]

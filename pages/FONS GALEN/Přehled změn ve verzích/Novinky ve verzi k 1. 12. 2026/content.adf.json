@@ -1,0 +1,684 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "text": "Novinky a vylepšení",
+          "type": "text",
+          "marks": [
+            {
+              "type": "textColor",
+              "attrs": {
+                "color": "#006644"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "Kalendář – vypnutí notifikací u objednávek na rozšiřující položky PLS",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "V nastavení kalendáře přibyla volba ",
+          "type": "text"
+        },
+        {
+          "text": "„Nenotifikovat objednávky na rozšiřující položky PLS“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Pokud ji zaškrtnete, nebudou pacientům u objednávek na rozšiřující položky PLS v tomto kalendáři chodit oznámení o vytvoření objednávky ani připomínky termínu. Objednávky na hlavní položky smlouvy se notifikují stejně jako dosud.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "eZprávy – další údaje z přijaté zprávy",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "U přijatých eZpráv nově uvidíte víc informací z původní zprávy, takže ji nemusíte otevírat:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Seznam eZpráv",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " v modulu ",
+                  "type": "text"
+                },
+                {
+                  "text": "Komunikace → EZPR",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a na ",
+                  "type": "text"
+                },
+                {
+                  "text": "Dashboardu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " má nové sloupce ",
+                  "type": "text"
+                },
+                {
+                  "text": "Název zprávy",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ", ",
+                  "type": "text"
+                },
+                {
+                  "text": "Datum vyšetření",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ", ",
+                  "type": "text"
+                },
+                {
+                  "text": "Autor",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Všechny diagnózy",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Detail zprávy",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "dekurz",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " nově zobrazují blok s datem vyšetření, autorem zprávy a diagnózami.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Diagnózy",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " se nově přebírají ze všech přijatých eZpráv.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Odesílatel",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " se nově zobrazuje přesněji. Přednostně se zobrazí pracoviště, které zprávu odeslalo, a když chybí, zdravotnické zařízení nebo lékař.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Údaje se doplňují jen u zpráv přijatých po aktualizaci, starší zprávy zůstanou beze změny. Pokud odesílatel některý údaj nevyplnil, pole zůstane prázdné.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "Dashboard – zvýraznění místa podepsaného záznamu v nepodepsaných dokumentech dle pacientů",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Ve widgetu ",
+          "type": "text"
+        },
+        {
+          "text": "Nepodepsané dokumenty EZD",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " na záložce ",
+          "type": "text"
+        },
+        {
+          "text": "dle pacientů",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " se po návratu z dokumentu zobrazí barevný proužek na místě, kde byla skupina pacienta a dne, pokud už v seznamu není (například po podpisu). Hned tak vidíte, kde jste v seznamu skončili. Proužek vypadá stejně jako na záložce „Nepodepsané dokumenty“.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "eNeschopenka a dávky ČSSZ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Dlouhodobé ošetřovné: lékař a datum příští kontroly",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "U dlouhodobého ošetřovného typu Inkurabilní stav a Navazující dlouhodobá péče můžete nově uvést, kdy a u koho proběhne příští kontrola pacienta. Údaje uvidí pacient na ePortálu ČSSZ.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "V části ",
+                  "type": "text"
+                },
+                {
+                  "text": "Lékař příští kontroly",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " je ve výchozím stavu zaškrtnuto ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kontrola proběhne na aktuálním pracovišti",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a předvyplní se údaje vašeho pracoviště.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Pokud kontrola proběhne jinde, zrušte zaškrtnutí a přes šipku vyberte pracoviště ze spolupracujících lékařů, z centrálního registru nebo z pracovišť Galenu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Datum příští kontroly je nepovinné. Lékař příští kontroly se ČSSZ odešle jen spolu s datem kontroly.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Hospitalizace evidované ČSSZ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "U ošetřovného a dlouhodobého ošetřovného se zobrazuje seznam hospitalizací pacienta, které eviduje ČSSZ. Seznam je jen pro čtení a aktualizuje se tlačítkem ",
+          "type": "text"
+        },
+        {
+          "text": "Aktualizovat dle ČSSZ",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Vidíte ho i v okně ",
+          "type": "text"
+        },
+        {
+          "text": "Aktualizace údajů",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Datum storna",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pokud ČSSZ ošetřovné nebo dlouhodobé ošetřovné stornovala, zobrazí se v detailu dávky informace „Stornováno dne …“. Stornované dávky najdete v přehledu po zaškrtnutí filtru ",
+          "type": "text"
+        },
+        {
+          "text": "Stornované",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Aktualizace dlouhodobého ošetřovného dle ČSSZ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Při aktualizaci dlouhodobého ošetřovného podle ČSSZ se nově převezme také datum vzniku potřeby péče a diagnóza. Pokud ČSSZ diagnózu nevrátí, zůstane v Galenu původní.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Upozornění na neodeslanou notifikaci pacientovi",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pokud ČSSZ nemůže pacientovi odeslat oznámení (SMS nebo e-mail), například kvůli nepodporovanému telefonnímu číslu, Galen vás po odeslání upozorní a vyzve k vytištění dokladu pro pacienta. Upozornění zůstane u podání v části ",
+          "type": "text"
+        },
+        {
+          "text": "Komunikace s ČSSZ",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Nový správce pojištění: Úřad práce ČR (od 1. 1. 2027)",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Od 1. 1. 2027 přibude v eNeschopence nový správce pojištění ",
+          "type": "text"
+        },
+        {
+          "text": "Úřad práce ČR",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " pro klienty úřadu práce.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Po výběru tohoto správce se předvyplní údaje zaměstnavatele: ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kontaktní pracoviště Úřadu práce ČR",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a profese ",
+                  "type": "text"
+                },
+                {
+                  "text": "klient Úřadu práce ČR",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Doplňte obec kontaktního pracoviště, je povinná.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "U neschopenky se správcem Úřad práce ČR nelze podávat žádosti ošetřujícího lékaře (o vystavení DPN zpětně, o individuální vycházky, o změnu pobytu v cizině ani o uznání DPN po ukončení orgánem nemocenského pojištění).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 4
+      },
+      "content": [
+        {
+          "text": "Změna správce pojištění",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Když u nové neschopenky změníte správce pojištění, vymažou se údaje zaměstnavatele předvyplněné pro původního správce. Údaje, které jste ručně upravili, zůstanou zachované.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
