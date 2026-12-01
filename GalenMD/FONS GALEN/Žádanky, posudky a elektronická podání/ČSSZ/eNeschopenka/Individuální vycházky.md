@@ -1,7 +1,7 @@
 ---
 title: "Individuální vycházky"
-version: 6
-updated_at: 2026-07-23
+version: 7
+updated_at: 2026-12-01
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/257916930
 ---
 
@@ -28,3 +28,6 @@ Pole **Datum od** je povinné, pole **Datum do** je nepovinné (lze ho nechat pr
 
 1. ![image-20260204-104353.png](<../../../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/ČSSZ/eNeschopenka/Individuální vycházky/assets/image-20260204-104353.png>)
    ![image-20260204-104533.png](<../../../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/ČSSZ/eNeschopenka/Individuální vycházky/assets/image-20260204-104533.png>)
+
+> [!info]
+> U eNeschopenky se správcem pojištění *Úřad práce ČR* (od 1. 1. 2027) nelze žádost o povolení individuálních vycházek podat a checkbox se nezobrazuje.

@@ -1,7 +1,7 @@
 ---
 title: "Ošetřovné"
-version: 2
-updated_at: 2025-07-21
+version: 3
+updated_at: 2026-12-01
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75464947
 ---
 
@@ -178,3 +178,11 @@ Do formuláře zapíše číslo dávky z papírového tiskopisu a v rámci FONS 
 
 ![image-20250721-133401.png](<../../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/ČSSZ/Ošetřovné/assets/image-20250721-133401.png>)
 Po zavedení tiskopisu do elektronického systému na straně ČSSZ se dávka ve FONS Galen automaticky na pozadí zaktualizuje.
+
+## Hospitalizace evidované ČSSZ
+
+Ve formuláři ošetřovného se zobrazuje seznam hospitalizací pacienta, které eviduje ČSSZ. Seznam je pouze pro čtení a aktualizuje se pomocí tlačítka *Aktualizovat dle ČSSZ*. Zobrazuje se také v okně *Aktualizace údajů*.
+
+## Stornované ošetřovné
+
+Pokud ČSSZ ošetřovné stornovala, zobrazí se v záhlaví detailu dávky informace *Stornováno dne …*. Stornované dávky jsou v přehledu dostupné po zaškrtnutí filtru *Stornované*.

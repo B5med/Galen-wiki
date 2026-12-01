@@ -14,7 +14,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Aby se elektronický způsob předání identifikátoru v nově vystaveném podání přednastavil, je nutné k právě jednomu kontaktu v kartě pacienta nastavit příznak ",
+          "text": "Aby se elektronický způsob předání identifikátoru v nově vystaveném podání přednastavil, je nutné k právě jednomu kontaktu v kartě pacienta nastavit příznak ",
           "type": "text"
         },
         {
@@ -83,16 +83,53 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Notifikace bude pacientovi ze strany ČSSZ odeslána ve chvíli vytvoření nové dávky, v případě vystavení lístku na peníze a v momentě, kdy je dávka ze strany lékaře ukončena.",
+          "text": "Notifikace bude pacientovi ze strany ČSSZ odeslána ve chvíli vytvoření nové dávky, v případě vystavení lístku na peníze a v momentě, kdy je dávka ze strany lékaře ukončena.",
           "type": "text"
         }
       ]
     },
     {
-      "type": "paragraph"
+      "type": "heading",
+      "attrs": {
+        "level": 2
+      },
+      "content": [
+        {
+          "text": "Upozornění na neodeslanou notifikaci",
+          "type": "text"
+        }
+      ]
     },
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Pokud ČSSZ nemůže pacientovi oznámení odeslat (např. z důvodu nepodporovaného telefonního čísla – ČSSZ podporuje pouze mobilní čísla v rámci EU), FONS Galen uživatele po odeslání podání upozorní a vyzve ho k vytištění dokladu pro pacienta. Podání je přesto úspěšně odesláno.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Upozornění zůstane trvale zobrazené u podání v části ",
+          "type": "text"
+        },
+        {
+          "text": "Komunikace s ČSSZ",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
     }
   ],
   "version": 1

@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-11-30
+generated: 2026-12-01
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **30. 11. 2026**  ·  Celkem stránek: **349**  ·  Poslední sync z Confluence: 2026-11-30
+> **1. 12. 2026**  ·  Celkem stránek: **349**  ·  Poslední sync z Confluence: 2026-12-01
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **5** |
-| ♨️ | Do 14 dnů | **1** |
-| 🌿 | Do 30 dnů | **9** |
+| 🔥 | Do 3 dnů | **11** |
+| ♨️ | Do 14 dnů | **0** |
+| 🌿 | Do 30 dnů | **10** |
 | 📄 | Do 90 dnů | **30** |
-| 🗄️ | Starší než 3 měsíce | **304** |
+| 🗄️ | Starší než 3 měsíce | **298** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -146,7 +146,7 @@ generated: 2026-11-30
     - 🗄️ [[Novinky ve verzi k 16. 12. 2025]] `v2` · 17. 12. 2025
     - 🗄️ [[Novinky ve verzi k 16. 6. 2026]] `v1` · 15. 6. 2026
     - 🗄️ [[Novinky ve verzi k 18. 11. 2025]] `v2` · 3. 12. 2025
-    - ♨️ [[Novinky ve verzi k 18. 11. 2026]] `v2` · 16. 11. 2026
+    - 🌿 [[Novinky ve verzi k 18. 11. 2026]] `v2` · 16. 11. 2026
     - 🗄️ [[Novinky ve verzi k 19. 5. 2026]] `v2` · 18. 5. 2026
     - 🗄️ [[Novinky ve verzi k 2. 12. 2025]] `v4` · 17. 12. 2025
     - 🗄️ [[Novinky ve verzi k 2. 6. 2026]] `v2` · 2. 6. 2026
@@ -327,22 +327,22 @@ generated: 2026-11-30
       - 🗄️ [[ÚZIS žádanka testu COVID-19]] `v3` · 20. 11. 2025
     - 🗄️ **[[ČSSZ]]** `v2` · 5. 12. 2025
       - 🗄️ **[[Elektronizace dalších dávek nemocenského pojištění (ošetřovné, dlouhodobé ošetřovné, potvrzení o datu porodu)]]** `v1` · 21. 7. 2025
-        - 🗄️ [[Notifikace ČSSZ]] `v1` · 21. 7. 2025
+        - 🔥 [[Notifikace ČSSZ]] `v2` · 1. 12. 2026
         - 🗄️ [[Odeslání lístku na peníze]] `v1` · 21. 7. 2025
         - 🗄️ [[Převzetí do péče]] `v1` · 21. 7. 2025
         - 🗄️ [[Stavy]] `v1` · 21. 7. 2025
         - 🗄️ [[Ukončení dávky]] `v1` · 21. 7. 2025
         - 🗄️ [[Vykázání výkonu]] `v1` · 21. 7. 2025
-        - 🗄️ [[Vytvoření nové dávky]] `v1` · 21. 7. 2025
+        - 🔥 [[Vytvoření nové dávky]] `v2` · 1. 12. 2026
         - 🗄️ [[Změna poměrů zobrazených částí obrazovky]] `v1` · 21. 7. 2025
         - 🗄️ [[Zobrazení jednotlivých dávek]] `v1` · 21. 7. 2025
       - 🗄️ **[[eNeschopenka]]** `v2` · 20. 6. 2025
         - 🗄️ [[Hlídání podpůrčí doby eDPN]] `v1` · 18. 6. 2025
-        - 🗄️ [[Individuální vycházky]] `v6` · 23. 7. 2026
-        - 🗄️ [[Vystavení eDPN o více než 3 dny zpětně]] `v1` · 4. 2. 2026
+        - 🔥 [[Individuální vycházky]] `v7` · 1. 12. 2026
+        - 🔥 [[Vystavení eDPN o více než 3 dny zpětně]] `v2` · 1. 12. 2026
         - 🗄️ [[Zvýraznění pacienta v dlouhodobé pracovní neschopnosti|Zvýraznění pacienta v dlouhodobé pracovní neschopnosti]] `v2` · 20. 6. 2025
-      - 🗄️ [[Dlouhodobé ošetřovné]] `v4` · 5. 9. 2025
-      - 🗄️ [[Ošetřovné]] `v2` · 21. 7. 2025
+      - 🔥 [[Dlouhodobé ošetřovné]] `v5` · 1. 12. 2026
+      - 🔥 [[Ošetřovné]] `v3` · 1. 12. 2026
       - 🗄️ [[Postup při změně IČPE]] `v1` · 4. 2. 2026
       - 🗄️ [[Potvrzení o datu porodu]] `v1` · 9. 9. 2025
       - 🗄️ [[Potřebná nastavení]] `v3` · 5. 12. 2025

@@ -208,6 +208,36 @@
       ]
     },
     {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "U eNeschopenky se správcem pojištění ",
+              "type": "text"
+            },
+            {
+              "text": "Úřad práce ČR",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "em"
+                }
+              ]
+            },
+            {
+              "text": " (od 1. 1. 2027) se žádost o vystavení DPN o více než 3 dny zpětně nepodává a checkbox se nezobrazuje.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "attrs": {
         "localId": "8e76ab4cc12f"

@@ -1,7 +1,7 @@
 ---
 title: "Vystavení eDPN o více než 3 dny zpětně"
-version: 1
-updated_at: 2026-02-04
+version: 2
+updated_at: 2026-12-01
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/258998273
 ---
 
@@ -19,3 +19,6 @@ V případě, že je potřeba vystavit eNeschopenku o více než 3 dny zpětně,
 4. Uživatel ručně změní datum *Neschopen od* na požadované datum a odesílá opravu. V tomto případě se neodesílá hlášení HOL, ale oprava vystavení 1. dílu eDPN.
 
    ![image-20260204-112330.png](<../../../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/ČSSZ/eNeschopenka/Vystavení eDPN o více než 3 dny zpětně/assets/image-20260204-112330.png>)
+
+> [!info]
+> U eNeschopenky se správcem pojištění *Úřad práce ČR* (od 1. 1. 2027) se žádost o vystavení DPN o více než 3 dny zpětně nepodává a checkbox se nezobrazuje.
