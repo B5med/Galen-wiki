@@ -1,0 +1,5557 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "10e3cb24e10f"
+      },
+      "content": [
+        {
+          "text": "Úvod",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "53f41b046db4"
+      },
+      "content": [
+        {
+          "text": "Od 1. 1. 2027 eviduje FONS Galen tržby v systému EET 2.0 Finanční správy, takže pro splnění zákonné povinnosti nepotřebujete samostatnou pokladnu. Příručka je určena lékařům, provozovatelům ambulancí a jejich personálu, kteří přijímají platby od pacientů ve FONS Galen.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "869dc25a4af8"
+      },
+      "content": [
+        {
+          "text": "Co lze udělat do 31. 12. 2026",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "7b4900164de7"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b93367999cb2"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "46c78f2a3b8b"
+              },
+              "content": [
+                {
+                  "text": "Objednat službu EET v eShopu/kontaktovat ohledem služby svého obchodníka",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "213fc0afe521"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c7d79a43d4d4"
+              },
+              "content": [
+                {
+                  "text": "Zadat číslo evidenční jednotky na pracovišti",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "05e73b13bd97"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "521ff74ee6e8"
+              },
+              "content": [
+                {
+                  "text": "Nahrát pokladní certifikát EET 2.0 (na společnost/podř. společnost nebo na pokladnu)",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "293ea176be2d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1a5d66990348"
+              },
+              "content": [
+                {
+                  "text": "Nastavit pokladnu EET (označení pokladny, platební terminál)",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "82a51ecd8a17"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d7ca1b436706"
+              },
+              "content": [
+                {
+                  "text": "Spustit Test komunikace EET (ověřovací režim, tržba nevzniká)",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "74d177ce2f11"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "60acbe183e1d"
+              },
+              "content": [
+                {
+                  "text": "Přijímat platby v EET pokladně – uloží se bez EET, nic se neodesílá (až od 1.1.2027)",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info",
+        "localId": "95e05ef3bc17"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "1d0542c66687"
+          },
+          "content": [
+            {
+              "text": "Poznámka:",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " V prosinci 2026 si můžete zadat číslo evidenční jednotky, nahrát certifikát a vyzkoušet Test komunikace EET. Tlačítka ",
+              "type": "text"
+            },
+            {
+              "text": "Odeslat",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "Odeslat EET",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " a ",
+              "type": "text"
+            },
+            {
+              "text": "Zrušit EET",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " budou aktivní až od 1. 1. 2027 – od tohoto dne začne Galen na EET pokladnách automaticky odesílat tržby i storna. Evidují se jen platby přijaté od 1. 1. 2027.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "a429c0094e34"
+      },
+      "content": [
+        {
+          "text": "Co bude spuštěno od 1. 1. 2027",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "1efc0a33981d"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "4b3b5e992bf4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "dd5c1d93fe25"
+              },
+              "content": [
+                {
+                  "text": "Platby hotově a kartou se do EET odesílají automaticky",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d5f923e586b5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "05343f32e1ad"
+              },
+              "content": [
+                {
+                  "text": "Na dokladu se tiskne POK",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "986c8eb537b4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ced30e8da0c7"
+              },
+              "content": [
+                {
+                  "text": "Faktury placené převodem nebo QR kódem v ordinaci lze odeslat tlačítkem Odeslat EET",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "93f0b9cb007f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "0dd8140e8f37"
+              },
+              "content": [
+                {
+                  "text": "Storno evidovaného dokladu odešle zápornou tržbu",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "f89830c90b1b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b008eeccac0c"
+              },
+              "content": [
+                {
+                  "text": "Dodatečný zápis platby po výpadku",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info",
+        "localId": "4d4bdd11b5c7"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "04f014248141"
+          },
+          "content": [
+            {
+              "text": "Leden 2027 je pilotní měsíc.",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " Tržby se evidují naostro, Finanční správa ale bude klást důraz na podporu a metodické poradenství, nikoli na sankce. Plný ostrý provoz začne od února 2027.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "5b8f434087ee"
+      },
+      "content": [
+        {
+          "text": "Co se do EET eviduje a co ne",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "5e67e85b29a3"
+      },
+      "content": [
+        {
+          "text": "O evidenci nerozhoduje forma platby, ale to, zda proběhla ",
+          "type": "text"
+        },
+        {
+          "text": "na místě při osobním kontaktu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " s pacientem (kontaktní platba). Platba „z domova“ se neeviduje.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1344,
+            "alt": "01_rozhodovaci_strom_kdy_a_jak_se_trzba_evi.png",
+            "id": "32f3690f-14aa-4537-b651-4482ab90c3d5",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "aa5e8e9b2453",
+            "height": 756
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "851e5ba5dcba"
+          },
+          "content": [
+            {
+              "text": "Rozhodovací strom evidence plateb.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "4925fb48b919"
+      }
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "7a1f491951e8"
+      },
+      "content": [
+        {
+          "text": "Platba, která není tržbou (např. vratná kauce), se zadá se zaškrtnutým „Platba proběhne mimo režim EET“.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "width": 760.0,
+        "localId": "9da0ea11dd9f"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "a3614dba0522"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "f8759f75e6f4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "047e995fff5b"
+                  },
+                  "content": [
+                    {
+                      "text": "Situace",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "f7695d62cc68"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "812d45f790f4"
+                  },
+                  "content": [
+                    {
+                      "text": "Eviduje se?",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fb96718d190c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1de8984c9838"
+                  },
+                  "content": [
+                    {
+                      "text": "Jak v Galenu",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "34d266c7189b"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5b7c4fdf9e98"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b4710b60fb8d"
+                  },
+                  "content": [
+                    {
+                      "text": "Platba hotově (dialog Platba)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "916abf47b969"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "36b121d84b2a"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "11fb18a76a69"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "0bad1ca5be11"
+                  },
+                  "content": [
+                    {
+                      "text": "Automaticky po uložení platby",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "30173a81df7c"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5542f15798c7"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "6da024f81160"
+                  },
+                  "content": [
+                    {
+                      "text": "Platba kartou na terminálu, vč. mobilu a hodinek (Apple Pay, Google Pay)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "1fb74bab443a"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f28fe0aaa026"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "dd77b6acdf87"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b2682915b51d"
+                  },
+                  "content": [
+                    {
+                      "text": "Automaticky; zadává se jako platba Kartou",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "463014fb73ea"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "7a2cdfe14edf"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "4ec740a4b340"
+                  },
+                  "content": [
+                    {
+                      "text": "Platba kartou, kterou sama eviduje platební terminál / aplikace banky",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "47c04d54cdcb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "97ccd9d2e565"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne v Galenu",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "cdcfda6ee116"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "e8bb76f3507d"
+                  },
+                  "content": [
+                    {
+                      "text": "Na pokladně zapnout „Platby kartou eviduje do EET jiné zařízení“",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "763390e00a48"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5fa81c3f1114"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "523ed32edc3b"
+                  },
+                  "content": [
+                    {
+                      "text": "Faktura hrazená hotově / kartou",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "8ef4013f7fc6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "07b41197a772"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6c6b17a83f74"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f22a090a490c"
+                  },
+                  "content": [
+                    {
+                      "text": "Po potvrzení úhrady v dialogu Platba",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "e3311488b81f"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "187e349f21a0"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "98b082d37657"
+                  },
+                  "content": [
+                    {
+                      "text": "Faktura zaplacená převodem nebo QR kódem ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "v ordinaci",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "strong"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "c2dc8dfc3ce0"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1b9179de106c"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "818f7e168f86"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "6530259062e0"
+                  },
+                  "content": [
+                    {
+                      "text": "Tlačítko „Odeslat EET“ v seznamu faktur",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "99a2fb538ed5"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fd76147df549"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "99065300852a"
+                  },
+                  "content": [
+                    {
+                      "text": "Faktura zaplacená převodem nebo QR kódem ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "z domova",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "strong"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "76f08b957b30"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f32bc50c12da"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "d0e6e79cf3ac"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "ca17a0b5ad5d"
+                  },
+                  "content": [
+                    {
+                      "text": "Jen „Uhradit“",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "2306f502c708"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "01f64e1649a6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "e953f15fafde"
+                  },
+                  "content": [
+                    {
+                      "text": "Samotné vystavení faktury",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "655b3bd41f6c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a88d8c034d84"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "b0387433212c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "488337a24457"
+                  },
+                  "content": [
+                    {
+                      "text": "–",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "07f30eabd1c3"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "9c98346587d7"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "d4caf293c8c7"
+                  },
+                  "content": [
+                    {
+                      "text": "Storno evidovaného dokladu (vrácení peněz)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "674bcff9b793"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "8d87566d061e"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "aa3daa24ce66"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "5d6da38b9367"
+                  },
+                  "content": [
+                    {
+                      "text": "Automaticky při stornu jako záporná tržba",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "0690de9d980e"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "0d82b6ed0a11"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1d22753aafd0"
+                  },
+                  "content": [
+                    {
+                      "text": "Výdejový doklad (odvod hotovosti, nákup, výběr)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "c2c70650dbc6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "109d70629313"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "d0956bb2d3bb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3a0d07a669cd"
+                  },
+                  "content": [
+                    {
+                      "text": "Nejde o tržbu",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "60332f068523"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "9909f6b1f223"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "54629923accc"
+                  },
+                  "content": [
+                    {
+                      "text": "Platba, která není tržbou (např. vratná kauce)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "eb702cd22612"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f08b7b663b68"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "69d700752293"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1a21dc6988c6"
+                  },
+                  "content": [
+                    {
+                      "text": "Zaškrtnout „Platba proběhne mimo režim EET“",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "9f7ccdb3e2fb"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6a74e2fdabd4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "fa48e4ff217f"
+                  },
+                  "content": [
+                    {
+                      "text": "Pokladna bez zaškrtnutého „Pokladna EET“",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "091db3fd109b"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "abca2cc3216b"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "25a867120415"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3d97d939ae41"
+                  },
+                  "content": [
+                    {
+                      "text": "–",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "3049aaea385d"
+      },
+      "content": [
+        {
+          "text": "Nákup služby EET v eShopu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "7bb70faa101a"
+      },
+      "content": [
+        {
+          "text": "Evidence tržeb je placená služba, kterou si objednáte prostřednictvím objednatele v eShopu FONS Galen ",
+          "type": "text"
+        },
+        {
+          "text": "pro každou pokladnu zvlášť",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " (1 licence = 1 pokladna). EET tak můžete mít zapnuté jen na některých pokladnách.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info",
+        "localId": "99411b0ed2da"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "57108da68fbe"
+          },
+          "content": [
+            {
+              "text": "Důležité:",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " Před nákupem služby musí být v Galenu již založeny konkrétní pokladny, na které chcete službu EET aktivovat. V eShopu se služba vždy přiřazuje k existující pokladně.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "5f1ebca588f8"
+      },
+      "content": [
+        {
+          "text": "Příprava mimo Galen (DIS+ na MOJE daně)",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "4288e8b0703d"
+      },
+      "content": [
+        {
+          "text": "Číslo evidenční jednotky a pokladní certifikát si vždy vyřizujete sami u Finanční správy; Galen je nevygeneruje. Portál DIS+ je pro EET 2.0 k dispozici od 1. 11. 2026.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "607a7187faa3",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "75fc6a1c0d7e"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d61bc5cdb43b"
+              },
+              "content": [
+                {
+                  "text": "Přihlaste se do DIS+",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " na ",
+                  "type": "text"
+                },
+                {
+                  "text": "mojedane.gov.cz",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://mojedane.gov.cz"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "text": " (bankovní identita, eObčanka, datová schránka nebo údaje od FS).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "88b15dee5015"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "adfb9d55ec86"
+              },
+              "content": [
+                {
+                  "text": "Oznámte evidenční jednotky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – agenda Elektronická evidence tržeb, záložka „Evidenční jednotky“ → Založit. Typicky jedna jednotka na ordinaci / ambulanci. Každá jednotka dostane ",
+                  "type": "text"
+                },
+                {
+                  "text": "číslo evidenční jednotky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Tento krok musí předcházet vydání certifikátu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "81f819599e7e"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "bccfefa61ff9"
+              },
+              "content": [
+                {
+                  "text": "Vygenerujte pokladní certifikát",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " v aplikaci Správa pokladních certifikátů EET (CA EET). Získáte soubor ",
+                  "type": "text"
+                },
+                {
+                  "text": ".p12",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a heslo (8 znaků). Certifikát je zdarma, stáhněte ho do 30 dnů, platí 366 dní.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "1a1d8e53c9f0"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "41a9638115f2"
+              },
+              "content": [
+                {
+                  "text": "Jen při pověření:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " nastavte v DIS+ pověření, pokud za vás tržby odesílá jiný poplatník.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "919c3a2f117c"
+      },
+      "content": [
+        {
+          "text": "Změny v průběhu roku:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "58b582a04ec6"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "47e51554d125"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "f2a31d07542c"
+              },
+              "content": [
+                {
+                  "text": "Otevíráte novou ordinaci:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " do 15 dnů ji oznamte v DIS+ jako evidenční jednotku a přidělené číslo zadejte v Galenu u pracoviště.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c0c9ffc2f2c4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "db2446efa003"
+              },
+              "content": [
+                {
+                  "text": "Mění se údaje o ordinaci:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " změnu nahlaste v DIS+ do 15 dnů.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ead7286d6f5f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "251cf94d5ab4"
+              },
+              "content": [
+                {
+                  "text": "Certifikát vypršel, byl zneplatněn nebo jste ztratili heslo:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " vygenerujte v DIS+ nový a nahrajte ho do Galenu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "d21e0029bc21"
+      },
+      "content": [
+        {
+          "text": "Nastavení v Galenu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3e8657e9c72c"
+      },
+      "content": [
+        {
+          "text": "Nastavení provádí uživatel s přístupem do režimu Správce ve čtyřech krocích: číslo jednotky, certifikát, pokladna a test komunikace.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "b21624ddf3d7"
+      },
+      "content": [
+        {
+          "text": "Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "265f57e36c4c"
+      },
+      "content": [
+        {
+          "text": "Krok 1: Číslo evidenční jednotky na pracovišti",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "d601b8e8bdef"
+      },
+      "content": [
+        {
+          "text": "Režim Správce → Správa společnosti → Struktura → Společnost → IČZ → Pracoviště",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "e764d67ecf7f",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "2e4dec330e03"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7a44f3bcc1c3"
+              },
+              "content": [
+                {
+                  "text": "Otevřete pracoviště, na kterém budete přijímat platby.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9d757c90dfd4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ba8830fad3a6"
+              },
+              "content": [
+                {
+                  "text": "Do pole ",
+                  "type": "text"
+                },
+                {
+                  "text": "Číslo evidenční jednotky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " zadejte číslo z DIS+ (1 až 9 číslic).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "31cbe9760dda"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ef3af5a17352"
+              },
+              "content": [
+                {
+                  "text": "Uložte.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1910,
+            "alt": "02_pracoviste_pole_cislo_evidencni_jednotky.png",
+            "id": "f5ba66ba-f1c6-48ed-93d6-88fda19a2f0c",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "66ca298d2d8a",
+            "height": 1024
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "e92a5bcf069f"
+          },
+          "content": [
+            {
+              "text": "Správce - Struktura společnosti - Pracoviště - pole Číslo evidenční jednotky. EET pokladna musí být přiřazena na konkrétní pracoviště, u kterého je známo číslo evidenční jednotky a DIČ.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "996dd8537124"
+      }
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "50938573567c"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "aa68c5264377"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b649303811e3"
+              },
+              "content": [
+                {
+                  "text": "Pole je povinné, pokud má pracoviště pokladnu EET. Dokud na něm EET pokladna je, číslo nelze smazat.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "cc701fbd4d4e"
+      },
+      "content": [
+        {
+          "text": "Krok 2: Pokladní certifikát",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "d81c855a6078"
+      },
+      "content": [
+        {
+          "text": "Certifikát (.p12 + heslo) nahrajete na jedno ze tří míst. Galen ho hledá v tomto pořadí: ",
+          "type": "text"
+        },
+        {
+          "text": "Pokladna → Podřízená společnost → Společnost",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Jeden certifikát na společnosti tak stačí pro všechny její pokladny.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "2c59c29128e8",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "59c7dde68771"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "231287aec9f2"
+              },
+              "content": [
+                {
+                  "text": "U zvoleného místa klikněte u řádku Certifikát na ",
+                  "type": "text"
+                },
+                {
+                  "text": "Nastavit",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "38b5a5400155"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "0b75fcc2834f"
+              },
+              "content": [
+                {
+                  "text": "Vyberte soubor .p12 a zadejte heslo.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "150a6d342452"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1cad67e010da"
+              },
+              "content": [
+                {
+                  "text": "Zkontrolujte zobrazené ",
+                  "type": "text"
+                },
+                {
+                  "text": "EIČ z certifikátu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Platnost do",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 550,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 550,
+            "alt": "03_dialog_pokladna_nahrany_certifikat_eic_a.png",
+            "id": "40561435-64fd-42e0-a193-aa2068a4dc4e",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "b24498ec516f",
+            "height": 90
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "f0d8ce6b4649"
+          },
+          "content": [
+            {
+              "text": "Místo k nahrání pokladního certifikátu. Po zaškrtnutí možnosti Automaticky obnovovat certifikát Galen automaticky požádá a nahraje nový pokladní certifikát přibližně 21 dní před uplynutím jeho platnosti. ",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "aff5ca62d643"
+      },
+      "content": [
+        {
+          "text": "Automaticky obnovovat certifikát",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " – když je zaškrtnuto, Galen před koncem platnosti certifikátu sám zajistí u CA EET nový a uloží ho. Nemusíte tak každý rok certifikát ručně obnovovat v DIS+ a nahrávat do Galenu.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "cf35c1199cde"
+      },
+      "content": [
+        {
+          "text": "Galen při nahrání ověří heslo, platnost a vydavatele. Jiný soubor než pokladní certifikát EET 2.0 odmítne a upozorní na něj. ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "963861be3ed7"
+      },
+      "content": [
+        {
+          "text": "Krok 3: Pokladna EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "e576d36d5184"
+      },
+      "content": [
+        {
+          "text": "Režim Správce → Správa organizace → Agendy → záložka Pokladny → dialog Pokladna",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "5698f8fb5dcd",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "fdc0ca12a840"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7759d4d846d3"
+              },
+              "content": [
+                {
+                  "text": "Checkbox ",
+                  "type": "text"
+                },
+                {
+                  "text": "Pokladna EET ",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": "řídí ji eShop: je-li pro tuto pokladnu zakoupena služba EET, je zaškrtnutá a pokladnu lze pro EET nastavit. Po zrušení licence se volba odškrtne a nastavení EET na pokladně se zruší.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9060f409c2d7"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d315000ff524"
+              },
+              "content": [
+                {
+                  "text": "Zkontrolujte, že je pokladna přiřazená ke správnému ",
+                  "type": "text"
+                },
+                {
+                  "text": "Pracovišti",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (odtud se bere číslo jednotky).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "728ec1338170"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b16f5ff11792"
+              },
+              "content": [
+                {
+                  "text": "Vyplňte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Označení pokladny",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – v rámci evidenční jednotky musí být jedinečné.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "aa333b42e6e4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "fc235ff887e8"
+              },
+              "content": [
+                {
+                  "text": "Pokud certifikát nemáte na společnosti, nahrajte ho zde (Certifikát → Nastavit).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b6bb0766dc01"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "aa70ab7a39e6"
+              },
+              "content": [
+                {
+                  "text": "Platební terminál:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " volbu ",
+                  "type": "text"
+                },
+                {
+                  "text": "Platby kartou eviduje do EET jiné zařízení",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " zaškrtněte jen tehdy, pokud váš terminál nebo pokladní aplikace banky sám odesílá tržby do EET 2.0. Jinak by se platba kartou zaevidovala dvakrát. Hotovost Galen eviduje vždy.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "e4d6e38fb63f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "56709d49d673"
+              },
+              "content": [
+                {
+                  "text": "V části ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kontrola údajů",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " zkontrolujte náhledy: Ev. jednotka (z pracoviště), EIČ a EIČ pověřeného (ze společnosti), EIČ certifikátu, Označení certifikátu, Platnost do.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 867,
+            "alt": "04_dialog_pokladna_se_zaskrtnutou_volbou_po.png",
+            "id": "3b018e9f-17f9-4234-8e6e-36ce17591d3e",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "f2e45c8ddec1",
+            "height": 943
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "9d2e65b55c3c"
+          },
+          "content": [
+            {
+              "text": "Nastavení EET pokladny - příznak, zda se jedná o EET pokladnu se nastavuje v e-Shopu Galenu po zakoupení licence na danou (už existující) pokladnu. Pokladna musí být přiřazena na pracoviště a musí být vyplněné všechny povinné pole pro správnou evidenci.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "932dbff76fb0"
+      },
+      "content": [
+        {
+          "text": "Společná pokladna – centrální příjem plateb (recepce)",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "ae0c0617605a"
+      },
+      "content": [
+        {
+          "text": "Pokud platby za více pracovišť přijímá jedno místo, typicky recepce, můžete pro ně používat ",
+          "type": "text"
+        },
+        {
+          "text": "jednu společnou EET pokladnu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Galen pokladnu vnímá jako fyzickou pokladnu, která se nachází na konkrétním pracovišti nebo na recepci.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "0c96a3b74cff"
+      },
+      "content": [
+        {
+          "text": "Kdy to dává smysl:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " všechna pracoviště jsou na stejném místě (jedna adresa) a pacienti platí na společné recepci.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "cf2b9782e7c8"
+      },
+      "content": [
+        {
+          "text": "Nastavení:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "059765caf7e0",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9b5c7df58c3f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "5bd8b85f50f9"
+              },
+              "content": [
+                {
+                  "text": "Pracoviště recepce",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " –  EET pokladna ",
+                  "type": "text"
+                },
+                {
+                  "text": "musí ",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": "být přiřazena pracovišti. Z něj Galen přebírá číslo evidenční jednotky a poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "fe5099881652"
+              },
+              "content": [
+                {
+                  "text": "Všechna pracoviště, za která recepce přijímá platby, musí patřit stejnému poplatníkovi (stejné DIČ).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d31ff74ecff9"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "bca2be0003c0"
+              },
+              "content": [
+                {
+                  "text": "Číslo evidenční jednotky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – u tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8dfe201a3e56"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "2d3bc843cba6"
+              },
+              "content": [
+                {
+                  "text": "Právo přístupu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – na pokladně zaškrtněte všechny uživatele, kteří na recepci přijímají platby.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "f018a2c7380c"
+      },
+      "content": [
+        {
+          "text": "Příjem plateb:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " recepce pracuje v modulu Recepce bez zvoleného pracoviště. V tomto režimu vidí všechny pokladny, ke kterým má právo přístupu, a přijímá platby za pacienty všech pracovišť. V dialogu Platba zvolí společnou EET pokladnu recepce. Tržba se do EET odešle pod číslem evidenční jednotky recepce.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "warning",
+        "localId": "26a2c790207c"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "a8a8f91071c7"
+          },
+          "content": [
+            {
+              "text": "Upozornění:",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " Uživatel přihlášený na konkrétním pracovišti (např. Interna) vidí jen pokladny přiřazené tomuto pracovišti. Pokud má ambulance přijímat platby sama, potřebuje vlastní pokladnu.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "8c6a70f560aa"
+      },
+      "content": [
+        {
+          "text": "Krok 4: Test komunikace EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "404f559898dd"
+      },
+      "content": [
+        {
+          "text": "V dialogu Pokladna klikněte na ",
+          "type": "text"
+        },
+        {
+          "text": "Test komunikace EET",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Galen odešle zprávu v ověřovacím režimu – tržba nevzniká.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "ba9bf90e9f57"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "596e24b290ab"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e32c178bbb40"
+              },
+              "content": [
+                {
+                  "text": "Úspěch",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " = nastavení je v pořádku. Galen zobrazí i případná varování.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "dc206fb24078"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "21c035a91c4c"
+              },
+              "content": [
+                {
+                  "text": "Chyba",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " = zkontrolujte znění chyby a upravte nastavení. ",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "e6970c1a7663"
+      },
+      "content": [
+        {
+          "text": "Běžná práce: příjem platby",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "d1da66345ba5"
+      },
+      "content": [
+        {
+          "text": "Platbu hotově nebo kartou přijímáte stejně jako dříve – buď při platbě položek, nebo při úhradě faktury. V obou případech se otevře dialog Platba a Galen tržbu do EET odešle sám hned po potvrzení.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "8f94bceeb686"
+      },
+      "content": [
+        {
+          "text": "Jak otevřít dialog Platba:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "e010989a3d8b"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "dc2f4a646ab8"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "fe984e744087"
+              },
+              "content": [
+                {
+                  "text": "Platba položek:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Ordinace → Pacient → Stav účtu → vyberte položky, za které pacient platí → ",
+                  "type": "text"
+                },
+                {
+                  "text": "Platba",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d0e2700594de"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e6d817649181"
+              },
+              "content": [
+                {
+                  "text": "Úhrada faktury hotově nebo kartou:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Ordinace → Pacient → Stav účtu → část Faktury → u faktury ",
+                  "type": "text"
+                },
+                {
+                  "text": "Uhradit",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "4c62c8adbd25"
+      },
+      "content": [
+        {
+          "text": "V dialogu Platba:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "fa7ff6b8f76b",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "bac6d7e52158"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e4fdffda58c3"
+              },
+              "content": [
+                {
+                  "text": "Zvolte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Pokladnu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (EET pokladnu) a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Typ platby",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ": Hotově nebo Kartou.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "109f72a5c7b3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ae99b8c49596"
+              },
+              "content": [
+                {
+                  "text": "Zkontrolujte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Celkem",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Zobrazí se text „Platba proběhne v režimu EET“.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "f797a20f4567"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "320cde034241"
+              },
+              "content": [
+                {
+                  "text": "Potvrďte ",
+                  "type": "text"
+                },
+                {
+                  "text": "OK",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Vznikne pokladní doklad a tržba se odešle do EET.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "26f05a4be83d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6f1d9a41e1db"
+              },
+              "content": [
+                {
+                  "text": "Po přijetí odpovědi se k dokladu uloží kód ",
+                  "type": "text"
+                },
+                {
+                  "text": "POK",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 293,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 293,
+            "alt": "05_dialog_platba_s_textem_platba_probehne_v.png",
+            "id": "c25fde33-2d38-4b36-ba80-431f737b70ce",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "30bfa0f17cc0",
+            "height": 287
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "20c3642b7232"
+          },
+          "content": [
+            {
+              "text": "Dialog platby, uživateli se nabízí poklady ve vhodné měně. V případě, že uživatel zvolí pokladnu s příznakem EET, informaci o režimu EET v okně.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "22671d4d133d"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "370196644724"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "4101d40057f9"
+              },
+              "content": [
+                {
+                  "text": "Datum a čas platby",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " se vyplní automaticky aktuálním datem a časem. Při dodatečné evidenci platby je možné je změnit (viz kapitola Výpadky a chyby).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "3d2030a485ca"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "4278afa22431"
+              },
+              "content": [
+                {
+                  "text": "Karta s terminálem, který eviduje sám:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " místo textu o režimu EET se zobrazí „Platbu kartou eviduje do EET terminál“ a Galen tuto tržbu neodesílá.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "316a0f3b0e1f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ca48210ef374"
+              },
+              "content": [
+                {
+                  "text": "Platba mimo režim EET:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " zaškrtněte „Platba proběhne mimo režim EET“ jen u plateb, které nejsou kontaktní nebo nejsou tržbou (např. vratná kauce).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "67b409f46879"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "919c5cfdc648"
+              },
+              "content": [
+                {
+                  "text": "Pokud služba EET právě neodpovídá, doklad se přesto uloží ve stavu ",
+                  "type": "text"
+                },
+                {
+                  "text": "Čeká",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a Galen ho odešle sám později.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "774dc8235ca8"
+      },
+      "content": [
+        {
+          "text": "Tisk pokladního dokladu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "273435964cf1"
+      },
+      "content": [
+        {
+          "text": "Povinnost vydat účtenku je pozastavena; doklad se tiskne podle nastavení pokladny.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "115daf5f9e3a"
+      },
+      "content": [
+        {
+          "text": "Kontrola odeslání dokladu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "64b72fe75556"
+      },
+      "content": [
+        {
+          "text": "Stav odeslání konkrétního dokladu zkontrolujete v seznamu Příjmové doklady ve sloupci ",
+          "type": "text"
+        },
+        {
+          "text": "Stav odeslání EET",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Po najetí myší na stav ",
+          "type": "text"
+        },
+        {
+          "text": "Odesláno",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " se zobrazí ověřovací kód ",
+          "type": "text"
+        },
+        {
+          "text": "POK",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", který zasílá Finanční správa jako potvrzení přijetí tržby.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 598,
+            "alt": "06_prijmove_doklady_sloupec_stav_odeslani_e.png",
+            "id": "a3dea2a6-7dbb-4c54-9945-8e65b3da956c",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "686215eebbde",
+            "height": 191
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "589bec37a7d9"
+          },
+          "content": [
+            {
+              "text": "Po odeslání pokladního dokladu je možné stav EET zkontrolovat v přehledu příjmových dokladů ve sloupci Stav odeslání EET. Stav může nabývat hodnot Odesláno, Čeká a Chyba. V případě úspěšného odesláni se po najetí myši zobrazí potvrzující kód POK.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "47434c2c5ca0"
+      },
+      "content": [
+        {
+          "text": "Storno a vrácení peněz",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "39726790bb57"
+      },
+      "content": [
+        {
+          "text": "Peníze pacientovi vracíte vždy ",
+          "type": "text"
+        },
+        {
+          "text": "stornem původního dokladu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", Galen pak do EET automaticky odešle zápornou tržbu.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "94b29d97211a"
+      },
+      "content": [
+        {
+          "text": "Pokladní doklad nelze přepsat. Každá oprava se dělá stornem, historie tak zůstává zachována.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "23312bf9cd8b"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ce7ac4b4c334"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ebaa24819ebc"
+              },
+              "content": [
+                {
+                  "text": "Špatná položka nebo částka:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " stornovat doklad a vystavit nový, správný. Do EET jde záporná a nová tržba.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a4a6b10a5102"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "06c6921088b6"
+              },
+              "content": [
+                {
+                  "text": "Pacient chce peníze zpět:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " stornovat doklad a vrátit peníze stejným způsobem, jakým platil. Do EET jde záporná tržba.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "5a3029c3ce1f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8b5df0b678cb"
+              },
+              "content": [
+                {
+                  "text": "Pacient vrací jen část:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " stornovat celý doklad a vystavit nový na položky, které pacient platí. Do EET jde záporná a nová tržba.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "60f705fded4b"
+      },
+      "content": [
+        {
+          "text": "Do EET se odesílá jen storno dokladu, jehož originál byl také odeslán do EET. Storno se odesílá s aktuálním datem a časem, ne s časem původní platby. To odpovídá pravidlům Finanční správy.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "822ad3dd9466",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a670c06cda2d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "24c4ea15037d"
+              },
+              "content": [
+                {
+                  "text": "V seznamu pokladních dokladů vyberte doklad a zvolte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Stornovat",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "5e1e369b564b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e4c9295b1368"
+              },
+              "content": [
+                {
+                  "text": "Vznikne nový doklad se zápornou částkou s aktuálním datem a časem a odešle se do EET.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "7cb06ff2b681"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8551b97553f3"
+              },
+              "content": [
+                {
+                  "text": "U karty vraťte peníze na kartu na platebním terminálu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 601,
+            "alt": "07_stornovany_doklad_a_zaporny_doklad_se_st.png",
+            "id": "f22a47f0-183c-4da8-b6b4-71632b973699",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "b7cb510ee48e",
+            "height": 126
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "46af43e6eb1a"
+          },
+          "content": [
+            {
+              "text": "Storno pokladního dokladu se odesílá tlačítkem Stornovat. V tom případe se do EET odesílá záporná tržba tohoto dokladu ve stejné měně. Stornovat v režimu EET lze pouze doklady, které mají na Finančí správu zaslanou také původní doklad o provedené tržbě.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "1e077409087f"
+      },
+      "content": [
+        {
+          "text": "V seznamu Příjmové doklady má původní doklad stav ",
+          "type": "text"
+        },
+        {
+          "text": "Stornován",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Nový záporný doklad má ve sloupci ",
+          "type": "text"
+        },
+        {
+          "text": "Stornovaný dokl.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " číslo původního dokladu a ve sloupci Stav odeslání EET stav Odesláno. Storno je vždy celé, částečné storno neexistuje.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "1ec0fb376c04"
+      },
+      "content": [
+        {
+          "text": "Storno faktury",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "9f277045e97f"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8830c5fb5a1a"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "34e629c9f2ce"
+              },
+              "content": [
+                {
+                  "text": "Faktura uhrazená hotově nebo kartou:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " fakturu ve stavu Uhrazená nelze stornovat. Vrácení peněz řešte stornem pokladního dokladu, kterým byla uhrazena – do EET se odešle záporná tržba.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "29f291f5ca04"
+      },
+      "content": [
+        {
+          "text": "Faktura zaplacená převodem nebo QR kódem v ordinaci",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "e3c504c4751b"
+      },
+      "content": [
+        {
+          "text": "Když pacient zaplatí fakturu převodem nebo QR kódem přímo v ordinaci, evidujete tržbu tlačítkem ",
+          "type": "text"
+        },
+        {
+          "text": "Odeslat EET",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": "; pokladní doklad nevzniká a sumy pokladny se nemění.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "31c1a765967c"
+      },
+      "content": [
+        {
+          "text": "Ordinace → Pacient → Stav účtu → část Faktury",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "b7aa6e1623dd"
+      },
+      "content": [
+        {
+          "text": "Odeslat EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "522f2cadb866",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a6c6997755a2"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d3963b0f03cc"
+              },
+              "content": [
+                {
+                  "text": "Vyberte fakturu s úhradou Bankovním převodem a po jejím výběru v sekci Faktury klikněte na ",
+                  "type": "text"
+                },
+                {
+                  "text": "Odeslat EET",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (aktivní hned po vystavení faktury).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 597,
+            "alt": "08_seznam_faktur_s_tlacitky_odeslat_eet_a_z.png",
+            "id": "5a7f151b-fb8f-428f-91ae-7ac979d179b4",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "01946c9e88f9",
+            "height": 236
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "1a19f4134ac9"
+          },
+          "content": [
+            {
+              "text": "V případě, že pacient bude platit fakturu bankovním převodem na místě (typicky QR kódem v ambulanci), vzniká povinnost oznámení této tržby přes EET. Uživatel může tuto tržbu oznámit tlačítkem Odeslat EET v části Faktury. Odesláním EET se nemění stav faktury, pouze se odesílá zpráva.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "fc81c1d138ad",
+        "order": 2
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "44601d345eca"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "a08e9048268f"
+              },
+              "content": [
+                {
+                  "text": "Potvrďte dotaz „Pacient zaplatil převodem na místě v ordinaci – odeslat tržbu do EET?“.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ac8f90ff9e99"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d7975a26caaa"
+              },
+              "content": [
+                {
+                  "text": "Vyberte ",
+                  "type": "text"
+                },
+                {
+                  "text": "pokladnu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (nabízejí se jen EET pokladny, ke kterým máte právo přístupu).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "611aca23b54b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8ec086b49278"
+              },
+              "content": [
+                {
+                  "text": "Zkontrolujte ",
+                  "type": "text"
+                },
+                {
+                  "text": "datum a čas platby",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – vyplní se automaticky aktuálním datem a časem. Pokud pacient platil dříve, zadejte skutečný čas platby.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 358,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 358,
+            "alt": "09_dialog_odeslat_eet_vyber_pokladny_a_datu.png",
+            "id": "ddf4f540-92cc-4299-8d35-2ad7b62bd3a4",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "f918b8937fb4",
+            "height": 203
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "670520ddbce4"
+          },
+          "content": [
+            {
+              "text": "Oznámení se přes EET odesílá s identifikací pokladny, která obsahuje také identifikaci plátce daně a evidenční jednotky. Proto i v případě platby bankovním převodem je nutné přiřadit EET pokladnu. Stav pokladny se nemění, používá se pouze na identifikaci plátce a místa.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "13374695fc05",
+        "order": 5
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c74c91f2f75c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "29e1d14fd717"
+              },
+              "content": [
+                {
+                  "text": "Tržba se odešle na celou částku faktury. Stav faktury se nemění.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "bd678433679c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "3f6e8e07de5a"
+              },
+              "content": [
+                {
+                  "text": "Po připsání peněz na účet klikněte jako dříve na ",
+                  "type": "text"
+                },
+                {
+                  "text": "Uhradit",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Do EET se už nic neposílá.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "aac40bab7e6b"
+      },
+      "content": [
+        {
+          "text": "Zrušit EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "270d3ad8f7a2"
+      },
+      "content": [
+        {
+          "text": "Při nesprávné evidenci platby (např. pokud pacient tvrdil, že zaplatil na místě, ale peníze nepřišly), klikněte na ",
+          "type": "text"
+        },
+        {
+          "text": "Zrušit EET",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a potvrďte. Odešle se záporná tržba přes stejnou pokladnu. ",
+          "type": "text"
+        },
+        {
+          "text": "Faktura se nestornuje",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a zůstává neuhrazená.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 600,
+            "alt": "10_seznam_faktur_tlacitko_zrusit_eet.png",
+            "id": "e63a95ef-eddd-4570-b3e9-cd629868ca55",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "ac9fb984e0be",
+            "height": 233
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "e09f2cefba69"
+          },
+          "content": [
+            {
+              "text": "Při nesprávném zaveidování platby je potřeba odeslat přes EET zápornou tržbu přes tlačítko Zrušit EET.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "8c50f88f7010"
+      },
+      "content": [
+        {
+          "text": "Příklady situací v ambulanci (faktura na 1 000 Kč)",
+          "type": "text",
+          "marks": [
+            {
+              "type": "textColor",
+              "attrs": {
+                "color": "#6554c0"
+              }
+            },
+            {
+              "type": "em"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "6f26f42c7143",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0e0646975527"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d36d8e8fcacd"
+              },
+              "content": [
+                {
+                  "text": "Pacient zaplatí z domova:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "strong"
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " po připsání peněz jen Uhradit. Do EET se nic neodesílá.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "166c4954da11"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "588a359cf804"
+              },
+              "content": [
+                {
+                  "text": "Pacient zaplatí QR kódem v ordinaci:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "strong"
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " stiskněte Odeslat EET, po připsání peněz Uhradit. V EET je 1 000 Kč, faktura je uhrazená.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "1a695943a851"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c807f16b7577"
+              },
+              "content": [
+                {
+                  "text": "Platba, kterou pacient provedl v ordinaci, nebyla při kontrole připsána na účet:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "strong"
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " po Odeslat EET stiskněte Zrušit EET. V EET je celkem 0 Kč (odešle se záporná tržba), faktura zůstává neuhrazená.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "textColor",
+                      "attrs": {
+                        "color": "#6554c0"
+                      }
+                    },
+                    {
+                      "type": "em"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "attrs": {
+                "localId": "f48b0ef10b6d"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "localId": "ae3dce879d07"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "localId": "466e082b385f"
+                      },
+                      "content": [
+                        {
+                          "text": "Pokud pak pacient zaplatí z domova: jen Uhradit, v EET zůstává 0 Kč.",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "textColor",
+                              "attrs": {
+                                "color": "#6554c0"
+                              }
+                            },
+                            {
+                              "type": "em"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "localId": "aa9054e53264"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "localId": "ade1eac36b65"
+                      },
+                      "content": [
+                        {
+                          "text": "Pokud pak pacient zaplatí znovu v ordinaci: znovu Odeslat EET a po připsání Uhradit. V EET je 1 000 Kč.",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "textColor",
+                              "attrs": {
+                                "color": "#6554c0"
+                              }
+                            },
+                            {
+                              "type": "em"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "50cd93a95f7e"
+      },
+      "content": [
+        {
+          "text": "Kdy jsou tlačítka aktivní",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "a75dba8ad8c5"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "38852cd9fae3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "9005e6e32c98"
+              },
+              "content": [
+                {
+                  "text": "Odeslat EET:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " faktura je neuhrazená a tržba ještě nebyla odeslána nebo byla zrušena.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d2a8bb0a19b6"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "3068b136ebf7"
+              },
+              "content": [
+                {
+                  "text": "Zrušit EET:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " tržba je odeslána a faktura je neuhrazená.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "5e5d74c42c85"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "5ab549542bba"
+              },
+              "content": [
+                {
+                  "text": "Po úhradě faktury jsou obě tlačítka neaktivní.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "4ca75041b4f4"
+      },
+      "content": [
+        {
+          "text": "Stav tržby vidíte v seznamu faktur ve sloupci Stav odeslání EET: Neodesláno / Odesláno / Čeká / Chyba / Zrušeno.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "4d65b8348bb9"
+      },
+      "content": [
+        {
+          "text": "Storno faktury s úhradou převodem",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "97debccd40bd"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c7eb9cf8c393"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "cfb326fdf496"
+              },
+              "content": [
+                {
+                  "text": "Tržba byla odeslána tlačítkem Odeslat EET:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " při stornu se Galen zeptá „K faktuře je v EET evidovaná tržba. Odeslat zápornou tržbu?“. ",
+                  "type": "text"
+                },
+                {
+                  "text": "Ano",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " = odešle se záporná tržba. ",
+                  "type": "text"
+                },
+                {
+                  "text": "Ne",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " = tržba zůstane v EET evidovaná.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c7dfed311493"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "471a4fd2e7e7"
+              },
+              "content": [
+                {
+                  "text": "Tržba nebyla odeslána:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " storno proběhne jako dříve, do EET se nic neodesílá.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "9e1004dab3f3"
+      },
+      "content": [
+        {
+          "text": "Výpadky a chyby",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "98e28852a3bf"
+      },
+      "content": [
+        {
+          "text": "Při výpadku nemusíte provoz ukončit: když nefunguje služba EET, Galen tržby dopošle sám; když nefunguje Galen, platby si můžete přes Galen odeslat na FS dodatečně.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "8206a9f7e883"
+      },
+      "content": [
+        {
+          "text": "Finanční správa má pravidelné servisní okno ve čtvrtek 20:00–6:00; tržby v té době počkají ve stavu Čeká, poté je Galen automaticky odešle znovu.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "196f8d161b31"
+      },
+      "content": [
+        {
+          "text": "Dodatečný zápis platby (Galen nebyl dostupný)",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "f7301614dd41",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "2abd9c5d29f5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "287c30873026"
+              },
+              "content": [
+                {
+                  "text": "Během výpadku si každou platbu evidujte: ",
+                  "type": "text"
+                },
+                {
+                  "text": "datum a čas, částku, pacienta, způsob (hotově / kartou / QR na místě s číslem faktury)",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d0c74d037583"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "9551d34c98b3"
+              },
+              "content": [
+                {
+                  "text": "Jakmile Galen znovu funguje, zapište do něj každou poznamenanou platbu samostatně. Udělejte to ještě před uzávěrkou pokladny:",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "bulletList",
+              "attrs": {
+                "localId": "f6778171a491"
+              },
+              "content": [
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "localId": "fa8e4685d030"
+                  },
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "localId": "d9b7c04557b7"
+                      },
+                      "content": [
+                        {
+                          "text": "hotově / kartou:",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "strong"
+                            }
+                          ]
+                        },
+                        {
+                          "text": " dialog Platba → přepište datum a čas na skutečný čas platby → Galen zobrazí upozornění, že se platba zapisuje zpětně → do pole ",
+                          "type": "text"
+                        },
+                        {
+                          "text": "Důvod dodatečného zápisu",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "strong"
+                            }
+                          ]
+                        },
+                        {
+                          "text": " napište důvod (např. „výpadek internetu 2. 11. 8:30–10:45“);",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "localId": "cfc4c3711a9c"
+                  },
+                  "content": [
+                    {
+                      "type": "mediaSingle",
+                      "attrs": {
+                        "layout": "center",
+                        "width": 296,
+                        "widthType": "pixel"
+                      },
+                      "content": [
+                        {
+                          "type": "media",
+                          "attrs": {
+                            "width": 296,
+                            "alt": "11_dialog_platba_se_zpetnym_datem_a_polem_d.png",
+                            "id": "13698495-aa9f-4764-8f0a-55226a8b8761",
+                            "collection": "contentId-708935684",
+                            "type": "file",
+                            "localId": "15dca1a046c0",
+                            "height": 290
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "localId": "78c36574572e"
+                      },
+                      "content": [
+                        {
+                          "text": "QR / převod na místě:",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "strong"
+                            }
+                          ]
+                        },
+                        {
+                          "text": " u faktury Odeslat EET → přepište datum a čas na skutečný čas platby → do pole ",
+                          "type": "text"
+                        },
+                        {
+                          "text": "Důvod dodatečného zápisu",
+                          "type": "text",
+                          "marks": [
+                            {
+                              "type": "strong"
+                            }
+                          ]
+                        },
+                        {
+                          "text": " napište důvod (faktura ještě nesmí být uhrazená).",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "listItem",
+                  "attrs": {
+                    "localId": "e84ae7bb7bec"
+                  },
+                  "content": [
+                    {
+                      "type": "mediaSingle",
+                      "attrs": {
+                        "layout": "center",
+                        "width": 355,
+                        "widthType": "pixel"
+                      },
+                      "content": [
+                        {
+                          "type": "media",
+                          "attrs": {
+                            "width": 355,
+                            "alt": "12_dialog_odeslat_eet_se_zpetnym_datem_a_po.png",
+                            "id": "a6bf0ced-05af-4dcc-a295-344e2b149640",
+                            "collection": "contentId-708935684",
+                            "type": "file",
+                            "localId": "9cb45303b635",
+                            "height": 278
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "353905c81dbb"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d8b4bf31e5c1"
+              },
+              "content": [
+                {
+                  "text": "Při delším výpadku si uschovejte doklad o poruše (např. potvrzení poskytovatele internetu nebo dodavatele elektřiny).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "9bb2eb426645"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "cd89435b3dc7"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "a0ea5862a7b2"
+              },
+              "content": [
+                {
+                  "text": "Pole Důvod dodatečného zápisu se zobrazí, když zadáte čas platby zpětně. Není povinné, ale doporučujeme ho vyplnit – slouží jako podklad pro případnou kontrolu Finanční správy. Do EET se neodesílá.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a1eab142daf6"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "281de34cac95"
+              },
+              "content": [
+                {
+                  "text": "Datum nesmí být v budoucnosti ani v již uzavřeném dni (po uzávěrce pokladny).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "70d31f65c22d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b60c214ee1a4"
+              },
+              "content": [
+                {
+                  "text": "Platí jen pro EET pokladnu; pokladna bez EET funguje beze změny.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "13688505436d"
+      },
+      "content": [
+        {
+          "text": "Stavy odeslání",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "48afc69663ea"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "5a4e479659ce"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c22be031f512"
+              },
+              "content": [
+                {
+                  "text": "Odesláno",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – tržba přijata, doklad má POK.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "1561c3468da3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d8e3ca8fee60"
+              },
+              "content": [
+                {
+                  "text": "Čeká",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – Galen tržbu automaticky odesílá znovu a znovu, dokud se odeslání nepodaří.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8ee2550d4a26"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "bb45c4fe9faa"
+              },
+              "content": [
+                {
+                  "text": "Chyba",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – Finanční správa tržbu odmítla (důvod je v Logu EET). Opravte nastavení a v seznamu Příjmové doklady klikněte na Odeslat.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "f0cf3128eb22"
+      },
+      "content": [
+        {
+          "text": "Přehledy a kontrola",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "a6401a000019"
+      },
+      "content": [
+        {
+          "text": "Log EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "6fa6c13b993c"
+      },
+      "content": [
+        {
+          "text": "Komunikace → Log → záložka EET",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1907,
+            "alt": "13_komunikace_log_eet.png",
+            "id": "f6b69418-270b-4411-a1ea-1fd2e497169f",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "a74a61a30748",
+            "height": 1130
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "be304ffa841c"
+          },
+          "content": [
+            {
+              "text": "Stav odeslání EET je možné kontrolovat v Logu EET. Zde v poznámce jsou také znění varováni nebo chyb z Finanční zprávy.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "6d06539570ae"
+      },
+      "content": [
+        {
+          "text": "Dostupnost služby EET",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "584e0fc77a50"
+      },
+      "content": [
+        {
+          "text": "Dostupnost služby EET ověříte přes ikonu zeměkoule → dialog Stav připojení → záložka ",
+          "type": "text"
+        },
+        {
+          "text": "Test komunikace",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " → u řádku ",
+          "type": "text"
+        },
+        {
+          "text": "Finanční správa (EET 2.0)",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " klikněte na ",
+          "type": "text"
+        },
+        {
+          "text": "Ověřit",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Při úspěchu se zobrazí „Test komunikace proběhl úspěšně“. Pokud služba dostupná není, tržby teď nelze odeslat a Galen je dopošle později.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 593,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 595,
+            "alt": "14_zemekoule_stav_pripojeni_test_komunikace.png",
+            "id": "84a7565f-4fd1-4880-a2ea-dcaf7c1a006a",
+            "collection": "contentId-708935684",
+            "type": "file",
+            "localId": "2f58180b3e64",
+            "height": 369
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "45a93058c3dd"
+          },
+          "content": [
+            {
+              "text": "Test komunikace spojení s Finanční správou.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info",
+        "localId": "72f3e63a5e06"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "84ca462663bd"
+          },
+          "content": [
+            {
+              "text": "Poznámka:",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": " Přehled tržeb, které eviduje Finanční správa, najdete v DIS+ v části Evidence tržeb.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "dc0f84d56333"
+      },
+      "content": [
+        {
+          "text": "Každoroční obnova certifikátu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "a856025a6356"
+      },
+      "content": [
+        {
+          "text": "Pokladní certifikát platí 366 dní a Galen ho obnovuje automaticky: 21 dní před koncem platnosti sám vyřídí nový certifikát u CA EET a uloží ho, takže evidence tržeb pokračuje bez přerušení. Automatickou obnovu zajišťuje volba ",
+          "type": "text"
+        },
+        {
+          "text": "Automaticky obnovovat certifikát",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", která je ve výchozím stavu zapnutá; při nastavování certifikátu ji můžete odškrtnout.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "c41501f78b32"
+      },
+      "content": [
+        {
+          "text": "Pokud automatickou obnovu vypnete, Galen vás 30 dní před koncem platnosti upozorní (barevně u platnosti certifikátu, po expiraci červeně) a certifikát obnovíte ručně:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "9635a791b5f9",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "dece1f1dac6d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7ffd9b252fe4"
+              },
+              "content": [
+                {
+                  "text": "V DIS+ vygenerujte nový pokladní certifikát (.p12 + heslo).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "eb086e4cb221"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "83e9e1fe5176"
+              },
+              "content": [
+                {
+                  "text": "V Galenu ho nahrajte na stejné místo jako původní (Společnost / Podřízená společnost / Pokladna → Certifikát → Nastavit).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c278ae9be8b4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "262a15534838"
+              },
+              "content": [
+                {
+                  "text": "Spusťte Test komunikace EET.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "localId": "f4884381a929"
+      },
+      "content": [
+        {
+          "text": "Kontakty",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "36a1a84d034b"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9f3e97e9d427"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d0124373e0cc"
+              },
+              "content": [
+                {
+                  "text": "Oficiální web EET: ",
+                  "type": "text"
+                },
+                {
+                  "text": "eet.gov.cz",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://eet.gov.cz"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ac2bb4c00e97"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "257fbff1b599"
+              },
+              "content": [
+                {
+                  "text": "Infolinka Finanční správy: 953 109 109, epodpora@fs.gov.cz",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "33f5ecdadc0c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "3e70ceb2ae3a"
+              },
+              "content": [
+                {
+                  "text": "MOJE daně / DIS+: ",
+                  "type": "text"
+                },
+                {
+                  "text": "mojedane.gov.cz",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "link",
+                      "attrs": {
+                        "href": "https://mojedane.gov.cz"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "2df5e710cae2"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "470f70d29f36"
+              },
+              "content": [
+                {
+                  "text": "Helpdesk FONS Galen – pomoc s nastavením pokladny či dodatečným zápisem plateb.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}
