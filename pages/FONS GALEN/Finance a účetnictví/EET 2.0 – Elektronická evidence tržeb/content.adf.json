@@ -128,26 +128,6 @@
         {
           "type": "listItem",
           "attrs": {
-            "localId": "82a51ecd8a17"
-          },
-          "content": [
-            {
-              "type": "paragraph",
-              "attrs": {
-                "localId": "d7ca1b436706"
-              },
-              "content": [
-                {
-                  "text": "Spustit Test komunikace EET (ověřovací režim, tržba nevzniká)",
-                  "type": "text"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "listItem",
-          "attrs": {
             "localId": "74d177ce2f11"
           },
           "content": [
@@ -190,7 +170,7 @@
               ]
             },
             {
-              "text": " V prosinci 2026 si můžete zadat číslo evidenční jednotky, nahrát certifikát a vyzkoušet Test komunikace EET. Tlačítka ",
+              "text": " V prosinci 2026 si můžete zadat číslo evidenční jednotky a nahrát certifikát. Tlačítka ",
               "type": "text"
             },
             {
@@ -258,13 +238,33 @@
         {
           "type": "listItem",
           "attrs": {
-            "localId": "4b3b5e992bf4"
+            "localId": "82a51ecd8a17"
           },
           "content": [
             {
               "type": "paragraph",
               "attrs": {
-                "localId": "dd5c1d93fe25"
+                "localId": "fc6e6487ab3a"
+              },
+              "content": [
+                {
+                  "text": "Test komunikace EET (ověřovací režim, tržba nevzniká)",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8377f36c17d5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "5e479995ca5e"
               },
               "content": [
                 {
@@ -380,7 +380,7 @@
               ]
             },
             {
-              "text": " Tržby se evidují naostro, Finanční správa ale bude klást důraz na podporu a metodické poradenství, nikoli na sankce. Plný ostrý provoz začne od února 2027.",
+              "text": " Tržby se evidují naostro, Finanční správa ale bude klást důraz na podporu a metodické poradenství. Plný ostrý provoz začne od února 2027.",
               "type": "text"
             }
           ]
@@ -2805,12 +2805,33 @@
                   ]
                 },
                 {
-                  "text": " = zkontrolujte znění chyby a upravte nastavení. ",
+                  "text": " = zkontrolujte znění chyby a upravte nastavení.",
                   "type": "text"
                 }
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "65d23623d330"
+      },
+      "content": [
+        {
+          "text": "Poznámka:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Test komunikace EET bude zprovozněn od 1. 1. 2027. Do té doby produkční systém Finanční správy na ověřovací zprávy neodpovídá a test skončí hláškou „Systém EET neodpověděl v časovém limitu 5s“. Nejde o chybu nastavení. ",
+          "type": "text"
         }
       ]
     },
@@ -5239,7 +5260,7 @@
           ]
         },
         {
-          "text": ". Při úspěchu se zobrazí „Test komunikace proběhl úspěšně“. Pokud služba dostupná není, tržby teď nelze odeslat a Galen je dopošle později.",
+          "text": ". Při úspěchu se zobrazí „Test komunikace proběhl úspěšně“. Pokud služba dostupná není, tržby teď nelze odeslat a Galen je dopošle později. Ověření bude zprovozněno od 1. 1. 2027.",
           "type": "text"
         }
       ]

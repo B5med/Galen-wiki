@@ -1,7 +1,7 @@
 ---
 title: "Novinky ve verzi k 1. 12. 2026"
-version: 2
-updated_at: 2026-11-30
+version: 5
+updated_at: 2026-12-04
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/709361665
 ---
 
@@ -66,3 +66,14 @@ Od 1. 1. 2027 přibude v eNeschopence nový správce pojištění **Úřad prác
 #### Změna správce pojištění
 
 Když u nové neschopenky změníte správce pojištění, vymažou se údaje zaměstnavatele předvyplněné pro původního správce. Údaje, které jste ručně upravili, zůstanou zachované.
+
+# Opravy
+
+---
+
+### Nepodepsané dokumenty EZD – lékařské zprávy bez vyplněného „Datum od“
+
+Lékařské zprávy, které neměly vyplněné **Datum od**, se nezobrazovaly mezi nepodepsanými dokumenty EZD (widget **Nepodepsané dokumenty EZD** na Dashboardu, seznam nepodepsaných dokumentů ani upozornění po přihlášení). Týkalo se to uživatelů, kteří mají v nastavení EZD vyplněno **Dokumenty vztahující se k datu od**.
+
+- U lékařských zpráv se nově rozhoduje podle data vytvoření zprávy. Mezi nepodepsanými se tak zobrazí všechny zprávy vytvořené po spuštění EZD a po datu z vašeho nastavení, i když nemají vyplněné Datum od.
+- Migrované a skartované lékařské zprávy se mezi nepodepsanými dokumenty nezobrazují.

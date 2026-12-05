@@ -1,7 +1,7 @@
 ---
 title: "EET 2.0 – Elektronická evidence tržeb"
-version: 10
-updated_at: 2026-12-02
+version: 12
+updated_at: 2026-12-04
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/708935684
 ---
 
@@ -17,14 +17,14 @@ Od 1. 1. 2027 eviduje FONS Galen tržby v systému EET 2.0 Finanční správy, t
 - Zadat číslo evidenční jednotky na pracovišti
 - Nahrát pokladní certifikát EET 2.0 (na společnost/podř. společnost nebo na pokladnu)
 - Nastavit pokladnu EET (označení pokladny, platební terminál)
-- Spustit Test komunikace EET (ověřovací režim, tržba nevzniká)
 - Přijímat platby v EET pokladně – uloží se bez EET, nic se neodesílá (až od 1.1.2027)
 
 > [!info]
-> **Poznámka:** V prosinci 2026 si můžete zadat číslo evidenční jednotky, nahrát certifikát a vyzkoušet Test komunikace EET. Tlačítka **Odeslat**, **Odeslat EET** a **Zrušit EET** budou aktivní až od 1. 1. 2027 – od tohoto dne začne Galen na EET pokladnách automaticky odesílat tržby i storna. Evidují se jen platby přijaté od 1. 1. 2027.
+> **Poznámka:** V prosinci 2026 si můžete zadat číslo evidenční jednotky a nahrát certifikát. Tlačítka **Odeslat**, **Odeslat EET** a **Zrušit EET** budou aktivní až od 1. 1. 2027 – od tohoto dne začne Galen na EET pokladnách automaticky odesílat tržby i storna. Evidují se jen platby přijaté od 1. 1. 2027.
 
 # Co bude spuštěno od 1. 1. 2027
 
+- Test komunikace EET (ověřovací režim, tržba nevzniká)
 - Platby hotově a kartou se do EET odesílají automaticky
 - Na dokladu se tiskne POK
 - Faktury placené převodem nebo QR kódem v ordinaci lze odeslat tlačítkem Odeslat EET
@@ -32,7 +32,7 @@ Od 1. 1. 2027 eviduje FONS Galen tržby v systému EET 2.0 Finanční správy, t
 - Dodatečný zápis platby po výpadku
 
 > [!info]
-> **Leden 2027 je pilotní měsíc.** Tržby se evidují naostro, Finanční správa ale bude klást důraz na podporu a metodické poradenství, nikoli na sankce. Plný ostrý provoz začne od února 2027.
+> **Leden 2027 je pilotní měsíc.** Tržby se evidují naostro, Finanční správa ale bude klást důraz na podporu a metodické poradenství. Plný ostrý provoz začne od února 2027.
 
 # Co se do EET eviduje a co ne
 
@@ -145,6 +145,8 @@ V dialogu Pokladna klikněte na **Test komunikace EET**. Galen odešle zprávu v
 
 - **Úspěch** = nastavení je v pořádku. Galen zobrazí i případná varování.
 - **Chyba** = zkontrolujte znění chyby a upravte nastavení.
+
+**Poznámka:** Test komunikace EET bude zprovozněn od 1. 1. 2027. Do té doby produkční systém Finanční správy na ověřovací zprávy neodpovídá a test skončí hláškou „Systém EET neodpověděl v časovém limitu 5s“. Nejde o chybu nastavení.
 
 # Běžná práce: příjem platby
 
@@ -285,7 +287,7 @@ Finanční správa má pravidelné servisní okno ve čtvrtek 20:00–6:00; trž
 
 ## Dostupnost služby EET
 
-Dostupnost služby EET ověříte přes ikonu zeměkoule → dialog Stav připojení → záložka **Test komunikace** → u řádku **Finanční správa (EET 2.0)** klikněte na **Ověřit**. Při úspěchu se zobrazí „Test komunikace proběhl úspěšně“. Pokud služba dostupná není, tržby teď nelze odeslat a Galen je dopošle později.
+Dostupnost služby EET ověříte přes ikonu zeměkoule → dialog Stav připojení → záložka **Test komunikace** → u řádku **Finanční správa (EET 2.0)** klikněte na **Ověřit**. Při úspěchu se zobrazí „Test komunikace proběhl úspěšně“. Pokud služba dostupná není, tržby teď nelze odeslat a Galen je dopošle později. Ověření bude zprovozněno od 1. 1. 2027.
 
 ![14_zemekoule_stav_pripojeni_test_komunikace.png](<../../../pages/FONS GALEN/Finance a účetnictví/EET 2.0 – Elektronická evidence tržeb/assets/14_zemekoule_stav_pripojeni_test_komunikace.png>)
 > [!info]

@@ -678,6 +678,122 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1
+      },
+      "content": [
+        {
+          "text": "Opravy",
+          "type": "text",
+          "marks": [
+            {
+              "type": "textColor",
+              "attrs": {
+                "color": "#006644"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rule"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3
+      },
+      "content": [
+        {
+          "text": "Nepodepsané dokumenty EZD – lékařské zprávy bez vyplněného „Datum od“",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Lékařské zprávy, které neměly vyplněné ",
+          "type": "text"
+        },
+        {
+          "text": "Datum od",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", se nezobrazovaly mezi nepodepsanými dokumenty EZD (widget ",
+          "type": "text"
+        },
+        {
+          "text": "Nepodepsané dokumenty EZD",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " na Dashboardu, seznam nepodepsaných dokumentů ani upozornění po přihlášení). Týkalo se to uživatelů, kteří mají v nastavení EZD vyplněno ",
+          "type": "text"
+        },
+        {
+          "text": "Dokumenty vztahující se k datu od",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "U lékařských zpráv se nově rozhoduje podle data vytvoření zprávy. Mezi nepodepsanými se tak zobrazí všechny zprávy vytvořené po spuštění EZD a po datu z vašeho nastavení, i když nemají vyplněné Datum od.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Migrované a skartované lékařské zprávy se mezi nepodepsanými dokumenty nezobrazují.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "version": 1
