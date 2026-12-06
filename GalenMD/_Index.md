@@ -1,11 +1,11 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-05
+generated: 2026-12-06
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **5. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-05
+> **6. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-06
 
 ## Legenda stáří dokumentu
 
@@ -13,8 +13,8 @@ generated: 2026-12-05
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **2** |
 | ♨️ | Do 14 dnů | **10** |
-| 🌿 | Do 30 dnů | **7** |
-| 📄 | Do 90 dnů | **33** |
+| 🌿 | Do 30 dnů | **3** |
+| 📄 | Do 90 dnů | **37** |
 | 🗄️ | Starší než 3 měsíce | **298** |
 | ❓ | Bez data | **0** |
 
@@ -172,7 +172,7 @@ generated: 2026-12-05
   - 🗄️ **[[Správce a nastavení]]** `v4` · 15. 5. 2026
     - 🗄️ **[[Design]]** `v1` · 18. 6. 2025
       - 🗄️ [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v5` · 9. 3. 2026
-      - 🌿 [[Prohlídky]] `v12` · 5. 11. 2026
+      - 📄 [[Prohlídky]] `v12` · 5. 11. 2026
       - 🗄️ [[Předlohy tisku]] `v4` · 19. 6. 2025
       - 🗄️ [[Číselné řady]] `v1` · 19. 6. 2025
     - 🗄️ **[[Nástroje]]** `v3` · 21. 7. 2025
@@ -230,8 +230,8 @@ generated: 2026-12-05
           - 🗄️ [[Smluvní výkony]] `v2` · 10. 12. 2025
           - 🗄️ [[URL adresa pracoviště|URL adresa pracoviště ]] `v1` · 21. 7. 2025
           - 🗄️ [[Využívaná a spolupracující pracoviště]] `v3` · 29. 1. 2026
-        - 🌿 **[[Společnost]]** `v6` · 5. 11. 2026
-          - 🌿 [[Omezení přímého zadávání výkonů]] `v2` · 5. 11. 2026
+        - 📄 **[[Společnost]]** `v6` · 5. 11. 2026
+          - 📄 [[Omezení přímého zadávání výkonů]] `v2` · 5. 11. 2026
         - 🗄️ **[[Uživatelé]]** `v1` · 22. 7. 2025
           - 📄 **[[Role uživatele]]** `v4` · 23. 10. 2026
             - 📄 [[Administrátor (omezená práva)]] `v1` · 23. 10. 2026
@@ -281,7 +281,7 @@ generated: 2026-12-05
     - 🗄️ [[Foniatrie]] `v1` · 1. 7. 2025
     - 🗄️ [[Převzetí a ukončení péče pacienta v záchytných centrech a IS Galen]] `v1` · 7. 1. 2026
     - 📄 [[Vyšetření]] `v2` · 25. 9. 2026
-    - 🌿 [[Výkon – Zadání zdravotních výkonů]] `v4` · 5. 11. 2026
+    - 📄 [[Výkon – Zadání zdravotních výkonů]] `v4` · 5. 11. 2026
   - 🗄️ **[[Začínam se systémem]]** `v4` · 15. 5. 2026
     - 🗄️ **[[Nastavení kvalifikovaného certifikátu a vyplnění údajů od SÚKL]]** `v5` · 7. 11. 2025
       - 🗄️ [[Přegenerování certifikátů]] `v3` · 7. 11. 2025
