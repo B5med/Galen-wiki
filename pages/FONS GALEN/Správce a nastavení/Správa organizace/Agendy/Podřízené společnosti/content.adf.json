@@ -3,9 +3,12 @@
   "content": [
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6ed64d671af0"
+      },
       "content": [
         {
-          "text": "Správce -> Správa organizace -> Agendy -> záložka Podřízené společnosti ",
+          "text": "Správce -> Správa organizace -> Agendy -> záložka Podřízené společnosti ",
           "type": "text"
         }
       ]
@@ -26,6 +29,7 @@
             "id": "c18297cd-6895-4468-b0ce-d709a4f043f8",
             "collection": "contentId-75563053",
             "type": "file",
+            "localId": "205418fe7ee8",
             "height": 201
           }
         }
@@ -33,56 +37,80 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6daea7d0e6dd"
+      },
       "content": [
         {
-          "text": "Uživatel v roli správce organizace zadává novou podřízenou společnost po stisku zeleného +. Stisknutím malé modré tužky otevřeme po označení příslušného řádku s existující podřízenou společností stejné okno, které umožňuje editovat zadané údaje. ",
+          "text": "Uživatel v roli správce organizace zadává novou podřízenou společnost po stisku zeleného +. Stisknutím malé modré tužky otevřeme po označení příslušného řádku s existující podřízenou společností stejné okno, které umožňuje editovat zadané údaje. ",
           "type": "text"
         }
       ]
     },
     {
       "type": "layoutSection",
+      "attrs": {
+        "localId": "ee49e9ea76d2"
+      },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "layoutColumn",
           "attrs": {
-            "width": 50.0
+            "width": 50.0,
+            "localId": "a8ab5d405070"
           },
           "content": [
             {
               "type": "mediaSingle",
               "attrs": {
                 "layout": "center",
-                "width": 356,
+                "width": 352,
                 "widthType": "pixel"
               },
               "content": [
                 {
                   "type": "media",
                   "attrs": {
-                    "width": 514,
-                    "alt": "image-20250721-100319.png",
-                    "id": "6b4743bc-c37c-4b56-9cf0-a307de663afe",
+                    "width": 498,
+                    "alt": "image-20261207-061145.png",
+                    "id": "3ed66978-d6df-4e84-bb48-0ff9147e6633",
                     "collection": "contentId-75563053",
                     "type": "file",
-                    "height": 730
+                    "localId": "4f12a9759c6e",
+                    "height": 698
                   }
                 }
               ]
             },
             {
-              "type": "paragraph"
+              "type": "paragraph",
+              "attrs": {
+                "localId": "a3d89c321865"
+              }
             }
           ]
         },
         {
           "type": "layoutColumn",
           "attrs": {
-            "width": 50.0
+            "width": 50.0,
+            "localId": "d517d8f0db91"
           },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "aec2dfe04cc7"
+              },
               "content": [
                 {
                   "text": "Podřízená společnost má své IČO, které se následně generuje do dokladů, např. do faktur při vyúčtování zdravotních výkonů. Podřízená společnost se přiděluje na úrovni IČZ.",
@@ -106,6 +134,7 @@
                     "id": "50a97f29-3f75-4a94-a7f7-1005712d08ba",
                     "collection": "contentId-75563053",
                     "type": "file",
+                    "localId": "a9e1b8ca6577",
                     "height": 484
                   }
                 }
@@ -117,10 +146,575 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3761fa04ac54"
+      },
       "content": [
         {
           "text": "Po uložení údajů podřízené společnosti se v dokumentech obsahujících IČO společnosti objevuje IČO podřízené společnosti. Uživateli je tato funkce často využívána v situaci, kdy lékař koupí praxi jiného lékaře s vlastním číslem IČO. Podřízené společnosti jsou v tomto dokumentu zmiňovány u některých funkcionalit, u kterých hraje nastavení podřízené společnosti nějakou roli.",
           "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "cc0f507d79ad"
+      },
+      "content": [
+        {
+          "text": "Deaktivace podřízené společnosti",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "825d43de9f52"
+      },
+      "content": [
+        {
+          "text": "Podřízenou společnost, kterou již nepoužíváte, lze označit jako neaktivní. V detailu podřízené společnosti stačí odškrtnout pole ",
+          "type": "text"
+        },
+        {
+          "text": "Aktivní",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a uložit. Nová podřízená společnost je aktivní automaticky. Neaktivní společnost lze kdykoli znovu aktivovat zaškrtnutím pole ",
+          "type": "text"
+        },
+        {
+          "text": "Aktivní",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3dba0aefb194"
+      },
+      "content": [
+        {
+          "text": "Neaktivní podřízená společnost:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "d5dba89e134f"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "1392bcc7b347"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7812bfb11f36"
+              },
+              "content": [
+                {
+                  "text": "se přestane nabízet ve výběrech – např. při přiřazení podřízené společnosti k zařízení (IČZ), v eShopu, v oprávnění uživatele k vyúčtování, v kurzech, ve smlouvách a fakturách PLS a ve filtrech hromadného vykazování,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "dd0caabc86d2"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "63a315c1ce53"
+              },
+              "content": [
+                {
+                  "text": "zůstává zobrazena na všech již existujících záznamech, které na ni odkazují – žádná data se nemažou ani nemění.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "cf6a1d889a8f"
+      },
+      "content": [
+        {
+          "text": "V seznamu podřízených společností je sloupec ",
+          "type": "text"
+        },
+        {
+          "text": "Aktivní",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Neaktivní společnosti jsou zobrazeny šedě a ve výchozím stavu se nezobrazují – pro jejich zobrazení vypněte filtr ",
+          "type": "text"
+        },
+        {
+          "text": "Jen aktivní",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "note",
+        "localId": "29e0e9bdff40"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "localId": "33e7e3b978ac"
+          },
+          "content": [
+            {
+              "text": "Podřízenou společnost nelze deaktivovat, pokud je přiřazena k některému zařízení (IČZ). Systém v takovém případě zobrazí seznam zařízení, u kterých je nejprve potřeba podřízenou společnost změnit nebo odebrat.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "eb0360e510d2"
+      },
+      "content": [
+        {
+          "text": "Smazání podřízené společnosti",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "f073d711a36d"
+      },
+      "content": [
+        {
+          "text": "Smazat lze pouze podřízenou společnost, na kterou nejsou navázány žádné záznamy (např. zařízení, objednávky a faktury eShopu, kurzy, oprávnění k vyúčtování, smlouvy či faktury PLS). Navázané záznamy jsou součástí historické evidence, a proto se nemažou.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "af091970142b"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c15bb47134ad"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7e86f03d9686"
+              },
+              "content": [
+                {
+                  "text": "Je-li podřízená společnost přiřazena k zařízení, systém vypíše tato zařízení a smazání nedovolí.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9dc7949601a4"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "01aea8693bc0"
+              },
+              "content": [
+                {
+                  "text": "Existují-li na ni jiné navázané záznamy, systém nabídne místo smazání tlačítko ",
+                  "type": "text"
+                },
+                {
+                  "text": "Označit jako neaktivní",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ", kterým ji rovnou deaktivujete.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "width": 760.0,
+        "localId": "ef45140d01c9"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "162fb2864b66"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "e4930ce63579"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3e6aa9d33548"
+                  },
+                  "content": [
+                    {
+                      "text": "Stav podřízené společnosti",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "326ff6310ded"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "7f9ec262effb"
+                  },
+                  "content": [
+                    {
+                      "text": "Smazat",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "0c76634ff360"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "026e23d50481"
+                  },
+                  "content": [
+                    {
+                      "text": "Deaktivovat",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "ccf771014dc7"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6c9507aceff3"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1f2f315a13d6"
+                  },
+                  "content": [
+                    {
+                      "text": "Bez navázaných záznamů",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "eb3bd53e8ff5"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "ad07778514c9"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "e886bee74266"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "73fedf6a6148"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "050fd8420742"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "30161083044b"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1608fe916bed"
+                  },
+                  "content": [
+                    {
+                      "text": "Navázané záznamy, ale není přiřazena k žádnému zařízení",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "53008e8a2ca4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "31a45493af2b"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "65a8dd32ac18"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "65e938441e0b"
+                  },
+                  "content": [
+                    {
+                      "text": "Ano",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "ba6ae4033a42"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6c4ec9761364"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "d07ec7b6a0f9"
+                  },
+                  "content": [
+                    {
+                      "text": "Přiřazena k zařízení (IČZ)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "9f0ab00782ce"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "5b49ea6bc698"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "1fac77c505c6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b7166077c8d2"
+                  },
+                  "content": [
+                    {
+                      "text": "Ne – nejprve je nutné ji u zařízení změnit nebo odebrat",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }

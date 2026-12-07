@@ -1,7 +1,7 @@
 ---
 title: "Vyúčtování"
-version: 1
-updated_at: 2025-07-21
+version: 3
+updated_at: 2026-12-07
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75792385
 ---
 
@@ -30,7 +30,7 @@ Vytvoří se F-dávka i K-dávka, číslo faktury aj. (z Externích žádanek, u
 
 ## **Odeslání vyúčtování do ZP**
 
-Po volbě pole Odeslat podání a budeme vyzváni k výběru odeslat podání na Portál ZP. Odeslat na portál lze buď všechna nově vytvořená podání současně, k tomu slouží tlačítko Odeslat podání v pravé dolní části daného okna. Je také možné odeslat pouze některá podání, Která jednotlivě označíme v levé horní části obrazovky zaškrtnutím příslušných políček křížkem. Nad těmito označenými podáními poté najdeme tlačítko Odeslat vybraná podání. Pak budeme vyzváni programem k výběru a podpisu certifikátem (Galen si automaticky najde certifikáty nainstalované v počítači). Výsledek -> máme vyúčtováno.
+Po volbě pole Odeslat podání a budeme vyzváni k výběru odeslat podání na Portál ZP. Odeslat na portál lze buď všechna nově vytvořená podání současně, k tomu slouží tlačítko Odeslat podání v pravé dolní části daného okna. Je také možné odeslat pouze některá podání, Která jednotlivě označíme v levé horní části obrazovky zaškrtnutím příslušných políček křížkem. Nad těmito označenými podáními poté najdeme tlačítko Odeslat vybraná podání. Pak budeme vyzváni programem k výběru a podpisu certifikátem (Galen si automaticky najde certifikáty nainstalované v počítači). Výsledek -> máme vyúčtováno.
 
 **K odesílání** dávek do zdravotních pojišťoven jsou potřeba **2 certifikáty**. Jedná se o komerční (public) a kvalifikovaný certifikát vydávaný certifikační autoritou. Odesílání na portál VZP (111) zpravidla vyžaduje certifikát komerční. Ostatní pojišťovny vyžadují k odesílání vyúčtování certifikát kvalifikovaný. Zdravotní pojišťovna ZPMV (211) vyžaduje k odesílání vyúčtování autentizaci pomocí hesla.
 
@@ -92,7 +92,7 @@ Výkony po volbě Nově vyúčtovat:
 ![image-20250618-131234.png](<../../../pages/FONS GALEN/Správce a nastavení/Vyúčtování/assets/image-20250618-131234.png>)
 Tyto kopie výkonů pak vstupují do nového vyúčtování (nemají čísla původních dokladu, v rámci nového vyúčtování jim jsou pak přidělena nová čísla dokladů). U těchto výkonů lze v modulu *Vyúčtování* – záložka *Výkony* změnit požadované údaje. Chceme-li měnit jakékoliv parametry výkonů, dvojklikem na řádek příslušného výkonu (který nemá číslo dokladu!) otevřeme editor výkonů umožňující provedení změn. Změny potvrdíme tlačítkem OK. Takto upravené výkony jsou připraveny k dalšímu vyúčtování.
 
-Poté je potřeba běžným způsobem vyúčtovat za daný měsíc. Pokud odesíláme do zdravotní pojišťovny výkony za předešlé měsíce (pokud se nejedná o řádné vyúčtování na konci měsíce za jeden minulý měsíc), je nutné zvolit **řadu faktur*****“Doúčtování”***.  Ostatní úkony se dějí totožně s běžným měsíčním vyúčtováním. Nově vzniklé doklady s upravenými výkony se odesílají do portálu Zdravotních pojišťoven stejným způsobem jako běžné vyúčtování.
+Poté je potřeba běžným způsobem vyúčtovat za daný měsíc. Pokud odesíláme do zdravotní pojišťovny výkony za předešlé měsíce (pokud se nejedná o řádné vyúčtování na konci měsíce za jeden minulý měsíc), je nutné zvolit **řadu faktur *“Doúčtování”***.  Ostatní úkony se dějí totožně s běžným měsíčním vyúčtováním. Nově vzniklé doklady s upravenými výkony se odesílají do portálu Zdravotních pojišťoven stejným způsobem jako běžné vyúčtování.
 
 ![image-20250618-131251.png](<../../../pages/FONS GALEN/Správce a nastavení/Vyúčtování/assets/image-20250618-131251.png>)
 
@@ -118,6 +118,16 @@ Pozor, tato funkce je nevratná a měla by být využívána ve zcela výjimečn
 
 Při následném opětovném vyúčtování není zaručeno, že nově vytvořeným hlavičkám dokladů a dávek budou přidělena stejná čísla, jako v případě původního podání.
 
+## **Změny vykazování od 1. 1. 2027**
+
+Pro vyúčtování za období od 01/2027 se uplatňují pravidla Metodiky pro pořizování a předávání dokladů a Datového rozhraní VZP ve verzi 6.2.49:
+
+- **Vykazovat DP 1 a 4 v jedné dávce** – volba v horní liště dialogu Vyúčtování za „Nezahrnovat kapitační platbu“. Zobrazuje se jen při období Od 01/2027 a později. Po každém otevření dialogu i při změně období je zaškrtnutá, tlačítkem „Uložit nastavení“ se neukládá. Je-li zaškrtnutá, vykáže se péče o pojištěnce s druhem pojištění 4 (pojištění EU a mezinárodní smlouvy) jako druh pojištění 1 – dávka, doklad i faktura. Je-li odškrtnutá, vzniknou pro druh pojištění 4 samostatné dávky a samostatná faktura. Volba platí pro všechny vybrané pojišťovny; pokud chcete vykázat odděleně jen u jedné pojišťovny, vytvořte pro ni vyúčtování samostatně.
+- **Druh pojištění 2** (smluvní připojištění, komerční pojišťovny) se od 01/2027 vykazuje vždy jako druh pojištění 1, bez ohledu na volbu výše. Za období do 12/2026 zůstává hodnota 2. V kartě pacienta ani u výkonů se druh pojištění nemění.
+- **Vyúčtování za rok 2026** (řádné i opravné) se vytváří podle dosavadních pravidel: u VZP se druh pojištění 1 a 4 vykazuje společně, u ostatních pojišťoven odděleně. Volba se nezobrazuje a dávky se vytvoří ve verzi datového rozhraní 6.2.48.
+- **Přelom roku 2026/2027** – vyúčtování s obdobím Od do 12/2026 a Do od 01/2027 nelze spustit, zobrazí se hláška „Vyúčtování nemůže zahrnovat období do 12/2026 i od 01/2027…“. Vytvořte vyúčtování zvlášť za období do 12/2026 a zvlášť od 01/2027.
+- **Doklady se žádankou (dávka 90)** – výkony z různých žádanek se vykazují vždy na samostatných dokladech. Doklady, jejichž žádanka má vyplněný *Identifikátor eŽádanky*, se zařadí do samostatné dávky označené „E“ a identifikátor se předá na dokladu 06; ostatní doklady jsou v běžné dávce. Obě dávky jsou na jedné faktuře. Identifikátor eŽádanky se vyplňuje v okně externí žádanky, RDG žádanky a Poukazu FT.
+
 ## **Nastavení verzí datového rozhraní vyúčtování**
 
 Oprávnění ke změně verze datového rozhraní zapíná správce ve správě organizace na úrovni uživatele v kategorii Zvláštní oprávnění.
@@ -127,3 +137,5 @@ Uživateli s oprávněním pro změnu verze datového rozhraní se vždy při uk
 
 ![image-20250618-131429.png](<../../../pages/FONS GALEN/Správce a nastavení/Vyúčtování/assets/image-20250618-131429.png>)
 Automatickou možností je vždy možnost s datovým rozhráním náležejícím k datu vytvoření.
+
+Při ruční volbě verze starší než 6.2.49 se exportuje původní formát – bez identifikátoru eŽádanky a bez samostatné dávky „E“.
