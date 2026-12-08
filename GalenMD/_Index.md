@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-07
+generated: 2026-12-08
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **7. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-07
+> **8. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-08
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **6** |
-| ♨️ | Do 14 dnů | **10** |
+| 🔥 | Do 3 dnů | **5** |
+| ♨️ | Do 14 dnů | **12** |
 | 🌿 | Do 30 dnů | **3** |
 | 📄 | Do 90 dnů | **35** |
-| 🗄️ | Starší než 3 měsíce | **296** |
+| 🗄️ | Starší než 3 měsíce | **295** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -36,7 +36,7 @@ generated: 2026-12-07
       - 📄 [[Pojmy a zkratky]] `v2` · 23. 10. 2026
       - 📄 [[Rozdíly mezi verzemi]] `v2` · 23. 10. 2026
       - 📄 [[Zapnutí modulu]] `v2` · 23. 10. 2026
-    - 🔥 [[EET 2.0 – Elektronická evidence tržeb]] `v12` · 4. 12. 2026
+    - ♨️ [[EET 2.0 – Elektronická evidence tržeb]] `v12` · 4. 12. 2026
     - 🗄️ [[Export dokladů do účetního systému POHODA]] `v2` · 16. 10. 2025
     - 🗄️ [[Modul finance]] `v3` · 13. 5. 2026
     - 📄 [[Sortiment v cizí měně (EUR)]] `v5` · 5. 10. 2026
@@ -136,7 +136,7 @@ generated: 2026-12-07
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
     - 🗄️ [[SMS zprávy ve FONS Galen]] `v3` · 18. 6. 2026
   - 🗄️ **[[Přehled změn ve verzích]]** `v3` · 23. 7. 2025
-    - 🔥 [[Novinky ve verzi k 1. 12. 2026]] `v5` · 4. 12. 2026
+    - ♨️ [[Novinky ve verzi k 1. 12. 2026]] `v5` · 4. 12. 2026
     - 🗄️ [[Novinky ve verzi k 10. 3. 2026]] `v4` · 9. 3. 2026
     - 🗄️ [[Novinky ve verzi k 11. 2. 2026]] `v2` · 9. 2. 2026
     - 🗄️ [[Novinky ve verzi k 11. 8. 2026]] `v1` · 10. 8. 2026
@@ -170,7 +170,7 @@ generated: 2026-12-07
     - 🗄️ [[Novinky ve verzi k 8. 9. 2026]] `v2` · 7. 9. 2026
     - 🗄️ [[Novinky ve verzi k 9. 9. 2025]] `v4` · 23. 9. 2025
   - 🗄️ **[[Správce a nastavení]]** `v4` · 15. 5. 2026
-    - 🗄️ **[[Design]]** `v1` · 18. 6. 2025
+    - 🔥 **[[Design]]** `v2` · 7. 12. 2026
       - 🗄️ [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v5` · 9. 3. 2026
       - 📄 [[Prohlídky]] `v12` · 5. 11. 2026
       - 🗄️ [[Předlohy tisku]] `v4` · 19. 6. 2025
