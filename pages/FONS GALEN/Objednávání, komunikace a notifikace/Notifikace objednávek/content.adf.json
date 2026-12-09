@@ -23,8 +23,17 @@
             "title": "Obsah"
           }
         },
-        "localId": "43eec673-7903-4258-8844-808b8992330d"
-      }
+        "localId": "3e6cd54e-3a05-4223-8a1d-379b929e74d6"
+      },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -306,7 +315,7 @@
       },
       "content": [
         {
-          "text": "V šabloně je možné definovat text a zároveň proměnné položky ",
+          "text": "V šabloně je možné definovat text a zároveň proměnné položky. Položky přidáváte jejich výběrem a přetažením na textovou plochu (drag and drop).",
           "type": "text"
         }
       ]
@@ -641,7 +650,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "f33460f69f8d"
       },
       "content": [
         {
@@ -657,6 +667,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "35c3d89e721e"
+      },
       "content": [
         {
           "text": "V nastavení kalendáře je volba ",

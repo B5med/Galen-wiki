@@ -1,11 +1,31 @@
 ---
 title: "eShop"
-version: 3
-updated_at: 2026-11-10
+version: 5
+updated_at: 2026-12-09
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/506527745
 ---
 
 # eShop
+
+## Nastavení přístupu do eShopu
+
+Modul eShop se zobrazí jen uživateli, který má **roli Objednavatel** a zároveň má **povolený modul eShop**. Obojí si nastavujete sami ve FONS Galen. Udělá to uživatel s rolí *Administrátor*, který může přístup nastavit i sám sobě.
+
+**Postup:**
+
+1. Otevřete modul *Správa organizace*, záložku *Uživatelé*, a rozklikněte uživatele, který má objednávat.
+2. V části *Role* zaškrtněte **Objednavatel**. Tuto roli lze kombinovat s dalšími rolemi, třeba Administrátor nebo Zdravotník.
+3. Po zaškrtnutí role se v části *Moduly* objeví volba **eShop**. Zaškrtněte ji.
+4. Zkontrolujte, že má uživatel vyplněný **e-mail** a **telefon**. Bez nich nejde roli Objednavatel uložit. Na e-mail přicházejí potvrzení objednávek a další informace z eShopu.
+5. Uložte.
+6. **Vypněte a znovu spusťte FONS Galen.** eShop pak najdete v modulu *Správce*.
+
+![image-20260727-165318.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20260727-165318.png>)
+> [!info]
+> Rolí Objednavatel můžete označit více uživatelů. Ve společnosti musí vždy zůstat alespoň jeden aktivní Objednavatel. Posledního Objednavatele proto nejde deaktivovat ani mu roli odebrat, dokud ji nepřiřadíte jinému aktivnímu uživateli.
+
+> [!warning]
+> Pokud se při otevření eShopu zobrazí hláška „Modul eShop není dostupný, protože chybí údaje potřebné pro fakturaci“, nejde o oprávnění uživatele. Kontaktujte svého obchodního zástupce.
 
 ## **K čemu eShop slouží**
 
@@ -70,15 +90,13 @@ Od 1. 1. 2027 můžete přímo v eShopu požádat o snížení počtu pracoviš�
    - **Snížit počet** – u funkcionalit na pracoviště, uživatele nebo zařízení,
    - **Zrušit od dalšího období** – u funkcionalit za celou společnost.
 
-      ![image-20261110-123925.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-123925.png>)
-      ![image-20261110-123822.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-123822.png>)
-
+![image-20261110-123925.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-123925.png>)
+![image-20261110-123822.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-123822.png>)
 2. Zadejte nový počet. U funkcionalit na pracoviště vyberte pracoviště, na kterých má funkcionalita skončit.
 3. Datum účinnosti je předvyplněné na začátek dalšího fakturačního období. V dialogu je zobrazena i nová výše pravidelné platby.
 4. Vyplňte **důvod změny** a žádost odešlete.
 
-   ![image-20261110-124152.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-124152.png>)
-
+![image-20261110-124152.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-124152.png>)
 > [!info]
 > Snížení počtu je žádost o změnu smluvních podmínek. Platí až po schválení obchodním zástupcem, nejdříve od začátku dalšího fakturačního období. Za již uhrazené období se platba nevrací.
 
@@ -90,10 +108,9 @@ Od 1. 1. 2027 můžete přímo v eShopu požádat o snížení počtu pracoviš�
 - U jedné funkcionality může být rozpracovaná vždy jen jedna žádost.
 - Funkcionalitu nelze zrušit, pokud ji vyžaduje jiná aktivní funkcionalita.
 
-   ![image-20261110-124301.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-124301.png>)
-
+![image-20261110-124301.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261110-124301.png>)
 > [!warning]
-> **Licence na uživatele a zařízení:** licence, které mají zůstat zachované, určí uživatel s rolí *Správce* tím, že ostatní licence odebere nejpozději den před datem účinnosti. **Pokud počet do té doby nesnížíte, bude se dál fakturovat původní počet a snížení se přesune na další fakturační období.**
+> **Licence na uživatele a zařízení:** licence, které mají zůstat zachované, určí uživatel s rolí *Administrátor* tím, že ostatní licence odebere nejpozději den před datem účinnosti. **Pokud počet do té doby nesnížíte, bude se dál fakturovat původní počet a snížení se přesune na další fakturační období.**
 
 ### Automatické storno nevyfakturovaných objednávek
 
@@ -115,9 +132,7 @@ Dosud nevyfakturované objednávky se při přepočtu stornují. Objednavateli p
 
 ### V nabídce modulů nevidím modul eShop
 
-Pokud váš uživatel má mít možnost objednávat nadstandardní funkcionality, je nutné, aby uživatel s rolí *Správce* (může se jednat o totožného uživatele) danému uživateli přiřadil roli *Objednavatel*a zároveň nastavil přístup do modulu *eShop.*
-
-![image-20260727-165318.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20260727-165318.png>)
+Uživatel s rolí *Administrátor* musí danému uživateli přiřadit roli *Objednavatel* a povolit mu modul *eShop*. Po nastavení je potřeba FONS Galen vypnout a znovu spustit. Postup najdete v kapitole [[eShop|Nastavení přístupu do eShopu]].
 
 ### V eShopu nevidím v nabídce všechny funkcionality, o kterých ale vím, že jsou v nabídce.
 

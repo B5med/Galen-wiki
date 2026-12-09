@@ -1,7 +1,7 @@
 ---
 title: "Import seznamu registrovaných pojištenců"
-version: 3
-updated_at: 2026-01-28
+version: 4
+updated_at: 2026-12-09
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/46071809
 ---
 
@@ -39,3 +39,5 @@ Pro import seznamu pojištěnců je nutné zvolit pracoviště, poté vybrat sou
 Tlačítkem Provést aktivujeme import zvolných položek souboru. Před samotným importem se zobrazí okno k výběru měsíce, ke kterému import provedeme. Systém poté oznámí, kolik změn bylo provedeno a ukáže se okno s dotazem, zda chceme seznam vytisknout. Import je dokončen.
 
 ![image-20250616-093145.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Import seznamu registrovaných pojištenců/assets/image-20250616-093145.png>)
+> [!warning]
+> Upozorňujeme, že při tomto postupu může dojít k přepsání údajů pojištěnců tak, aby odpovídaly údajům u pojišťovny (jméno, příjmení, rodné číslo).

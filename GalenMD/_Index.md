@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-08
+generated: 2026-12-09
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **8. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-08
+> **9. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-09
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **5** |
-| ♨️ | Do 14 dnů | **12** |
-| 🌿 | Do 30 dnů | **3** |
+| 🔥 | Do 3 dnů | **9** |
+| ♨️ | Do 14 dnů | **11** |
+| 🌿 | Do 30 dnů | **2** |
 | 📄 | Do 90 dnů | **35** |
-| 🗄️ | Starší než 3 měsíce | **295** |
+| 🗄️ | Starší než 3 měsíce | **293** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -131,7 +131,7 @@ generated: 2026-12-08
       - 🗄️ [[Správa účtu a osob v péči]] `v1` · 28. 5. 2026
     - ♨️ [[eZpráva – příjem a odesílání zpráv v Galenu]] `v2` · 30. 11. 2026
     - ♨️ [[Modul komunikace]] `v5` · 30. 11. 2026
-    - ♨️ [[Notifikace objednávek]] `v5` · 30. 11. 2026
+    - 🔥 [[Notifikace objednávek]] `v6` · 9. 12. 2026
     - 🗄️ [[SEIVA – integrace s čekárnou]] `v1` · 22. 6. 2026
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
     - 🗄️ [[SMS zprávy ve FONS Galen]] `v3` · 18. 6. 2026
@@ -193,8 +193,8 @@ generated: 2026-12-08
     - 🗄️ **[[Ostatní]]** `v1` · 17. 9. 2025
       - 🗄️ [[Žádost o zástup]] `v1` · 17. 9. 2025
     - 🗄️ **[[Správa kartoték]]** `v3` · 16. 6. 2026
-      - 🗄️ [[Import seznamu registrovaných pojištenců]] `v3` · 28. 1. 2026
-      - 🗄️ [[Registrace pacienta bez registrační dávky]] `v1` · 16. 6. 2026
+      - 🔥 [[Import seznamu registrovaných pojištenců]] `v4` · 9. 12. 2026
+      - 🔥 [[Registrace pacienta v Kartotéce]] `v2` · 9. 12. 2026
       - 🗄️ [[Sloučení karet pacienta]] `v2` · 13. 5. 2026
     - 🗄️ **[[Správa organizace]]** `v2` · 21. 7. 2025
       - 🗄️ **[[Agendy]]** `v2` · 21. 7. 2025
@@ -251,7 +251,7 @@ generated: 2026-12-08
     - 🗄️ **[[Číselníky]]** `v1` · 21. 7. 2025
       - 🗄️ [[Záznamy v číselníku vytvořené uživatelem]] `v3` · 21. 7. 2025
     - 🗄️ [[Bezpečnostní logy]] `v1` · 17. 9. 2025
-    - 🌿 [[eShop]] `v3` · 10. 11. 2026
+    - 🔥 [[eShop]] `v5` · 9. 12. 2026
     - 📄 [[Externí přístup]] `v3` · 1. 10. 2026
     - 🗄️ [[Nadstandardní péče]] `v2` · 20. 6. 2025
     - 🗄️ [[Skartace pacientů]] `v1` · 1. 7. 2025

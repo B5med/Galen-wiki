@@ -29,8 +29,355 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "496aeb2c6e85"
+        "level": 2
+      },
+      "content": [
+        {
+          "text": "Nastavení přístupu do eShopu",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Modul eShop se zobrazí jen uživateli, který má ",
+          "type": "text"
+        },
+        {
+          "text": "roli Objednavatel",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a zároveň má ",
+          "type": "text"
+        },
+        {
+          "text": "povolený modul eShop",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Obojí si nastavujete sami ve FONS Galen. Udělá to uživatel s rolí ",
+          "type": "text"
+        },
+        {
+          "text": "Administrátor",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": ", který může přístup nastavit i sám sobě.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Postup:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Otevřete modul ",
+                  "type": "text"
+                },
+                {
+                  "text": "Správa organizace",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ", záložku ",
+                  "type": "text"
+                },
+                {
+                  "text": "Uživatelé",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ", a rozklikněte uživatele, který má objednávat.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "V části ",
+                  "type": "text"
+                },
+                {
+                  "text": "Role",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " zaškrtněte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Objednavatel",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Tuto roli lze kombinovat s dalšími rolemi, třeba Administrátor nebo Zdravotník.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Po zaškrtnutí role se v části ",
+                  "type": "text"
+                },
+                {
+                  "text": "Moduly",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " objeví volba ",
+                  "type": "text"
+                },
+                {
+                  "text": "eShop",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Zaškrtněte ji.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Zkontrolujte, že má uživatel vyplněný ",
+                  "type": "text"
+                },
+                {
+                  "text": "e-mail",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "telefon",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Bez nich nejde roli Objednavatel uložit. Na e-mail přicházejí potvrzení objednávek a další informace z eShopu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Uložte.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Vypněte a znovu spusťte FONS Galen.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " eShop pak najdete v modulu ",
+                  "type": "text"
+                },
+                {
+                  "text": "Správce",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 750,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 750,
+            "alt": "image-20260727-165318.png",
+            "id": "fc2555ad-d9b1-470d-9dea-c1d86264358b",
+            "collection": "contentId-506527745",
+            "type": "file",
+            "localId": "68f73f8d44d0",
+            "height": 671
+          }
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "info"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Rolí Objednavatel můžete označit více uživatelů. Ve společnosti musí vždy zůstat alespoň jeden aktivní Objednavatel. Posledního Objednavatele proto nejde deaktivovat ani mu roli odebrat, dokud ji nepřiřadíte jinému aktivnímu uživateli.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "attrs": {
+        "panelType": "warning"
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Pokud se při otevření eShopu zobrazí hláška „Modul eShop není dostupný, protože chybí údaje potřebné pro fakturaci“, nejde o oprávnění uživatele. Kontaktujte svého obchodního zástupce.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2
       },
       "content": [
         {
@@ -46,9 +393,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "24b1ecd532bd"
-      },
       "content": [
         {
           "text": "eShop je nové místo přímo v prostředí FONS Galen, kde si jako objednavatel můžete sami vybrat a objednat doplňkové funkcionality systému – bez nutnosti kontaktovat obchodní zástupce nebo čekat na zpracování poptávky e-mailem. Cílem je Vám zjednodušit a zrychlit celý proces objednávání a nabídnout okamžitý přehled o tom, jaké funkcionality jsou ve FONS Galen k dispozici, včetně srozumitelné ceny, stručného popisu a odkazu na podrobný popis v Confluence FONS Galen.",
@@ -59,8 +403,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "4f3bc0c2e7ca"
+        "level": 2
       },
       "content": [
         {
@@ -76,21 +419,12 @@
     },
     {
       "type": "bulletList",
-      "attrs": {
-        "localId": "760bfa7424c7"
-      },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "5d787da93d88"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "05889ec3e5f7"
-              },
               "content": [
                 {
                   "text": "Přehled dostupných funkcionalit a doplňkových modulů k FONS Galen",
@@ -102,15 +436,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "c30eaa582a8c"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "47917b759e87"
-              },
               "content": [
                 {
                   "text": "Stručný popis přínosu a fungování každé položky",
@@ -122,15 +450,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "85bfc054fc3d"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "428c442ae35f"
-              },
               "content": [
                 {
                   "text": "Cenu a možnost rovnou zadat objednávku",
@@ -142,15 +464,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "9a9755ad810c"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "8d30967191ff"
-              },
               "content": [
                 {
                   "text": "Přehled Vašich dosavadních objednávek a jejich stavu",
@@ -162,15 +478,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "3baa736d85b9"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "10cddd610bfa"
-              },
               "content": [
                 {
                   "text": "Přehled vystavených faktur",
@@ -185,8 +495,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "726172526b87"
+        "level": 2
       },
       "content": [
         {
@@ -198,21 +507,14 @@
     {
       "type": "orderedList",
       "attrs": {
-        "localId": "fb51534ea8bf",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "1340d4ca94b5"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "e39720c3b6ab"
-              },
               "content": [
                 {
                   "text": "Na stránce ",
@@ -249,15 +551,11 @@
     {
       "type": "panel",
       "attrs": {
-        "panelType": "info",
-        "localId": "baf42db1d19e"
+        "panelType": "info"
       },
       "content": [
         {
           "type": "paragraph",
-          "attrs": {
-            "localId": "f2b884aacc57"
-          },
           "content": [
             {
               "text": "Doporučujeme všechny požadované funkcionality objednávat v rámci jedné souhrnné objednávky. Odeslání další objednávky je podmíněno vyfakturováním té předchozí, a proto bude možné další objednávku odeslat až v řádu dní.",
@@ -291,9 +589,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "eaa52efc040d"
-      },
       "content": [
         {
           "text": "Přidání funkcionality do košíku indikuje počet zobrazený na ikoně košíku ",
@@ -326,21 +621,14 @@
     {
       "type": "orderedList",
       "attrs": {
-        "localId": "c959427b2655",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "598a3c27143a"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "41a454416ae7"
-              },
               "content": [
                 {
                   "text": "V košíku uživatel zkontroluje",
@@ -381,9 +669,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "b8b3bae19826"
-      },
       "content": [
         {
           "text": "(1)",
@@ -402,9 +687,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "ba2147c84b66"
-      },
       "content": [
         {
           "text": "(2)",
@@ -423,21 +705,12 @@
     },
     {
       "type": "bulletList",
-      "attrs": {
-        "localId": "c5ff76c96feb"
-      },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "e0885a454918"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "05ff675232ae"
-              },
               "content": [
                 {
                   "text": "název funkcionality",
@@ -449,15 +722,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "49a56caf5187"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "22bbc5b6878c"
-              },
               "content": [
                 {
                   "text": "v případě, že se objednává na konkrétní pracoviště, tak pracoviště",
@@ -469,15 +736,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "15b268c50a0c"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "f00dd7ce2c14"
-              },
               "content": [
                 {
                   "text": "v počtu požadovaný počet pracovišť, uživatelů nebo zařízení",
@@ -491,9 +752,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "a736e9630cfb"
-      },
       "content": [
         {
           "text": "(3)",
@@ -512,9 +770,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "68e428111a8f"
-      },
       "content": [
         {
           "text": "(4)",
@@ -533,9 +788,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "56ea5bd90cb0"
-      },
       "content": [
         {
           "text": "(5) ",
@@ -555,21 +807,14 @@
     {
       "type": "orderedList",
       "attrs": {
-        "localId": "b9c3ee2c208a",
         "order": 3
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "02ef569a5634"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "8b0370b863f0"
-              },
               "content": [
                 {
                   "text": "Další postup bude uveden ",
@@ -596,21 +841,12 @@
     },
     {
       "type": "bulletList",
-      "attrs": {
-        "localId": "83069366c36d"
-      },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "d130125fda9d"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "ccc2bc7716ab"
-              },
               "content": [
                 {
                   "text": "Objednaná funkcionalita byla odesláním objednávky ihned aktivována. V takovém případě je po restartu aplikace FONS Galen funkcionalita přístupná a uživatel postupuje tak, jak je uvedeno v dokumentaci dané funkcionality (dokumentace je přístupná v eShopu v části ",
@@ -658,28 +894,16 @@
       ]
     },
     {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "df963d8aff29"
-      }
+      "type": "paragraph"
     },
     {
       "type": "bulletList",
-      "attrs": {
-        "localId": "c0480996073c"
-      },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "d794f6672407"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "d9598352ea9b"
-              },
               "content": [
                 {
                   "text": "Objednanou funkcionalitu je potřeba zprovoznit pracovníkem Stapro. Pracovník Stapro je o objednávce informován a spojí se s objednatelem, aby se domluvili na dalším postupu.",
@@ -716,21 +940,14 @@
     {
       "type": "orderedList",
       "attrs": {
-        "localId": "3f0d8b14a5d2",
         "order": 4
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "99349ae8e354"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "a6bec6b9f0de"
-              },
               "content": [
                 {
                   "text": "Stav své objednávky může uživatel sledovat v záložce Objednávky ",
@@ -745,8 +962,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "d63b67b4a60d"
+        "level": 2
       },
       "content": [
         {
@@ -758,8 +974,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "b7f33682bc5d"
+        "level": 3
       },
       "content": [
         {
@@ -770,9 +985,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "696f401245e7"
-      },
       "content": [
         {
           "text": "Od 1. 1. 2027 můžete přímo v eShopu požádat o snížení počtu pracovišť, uživatelů nebo zařízení u aktivní funkcionality, případně o její zrušení. Žádost může podat pouze uživatel s rolí ",
@@ -795,9 +1007,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "32884f767fd2"
-      },
       "content": [
         {
           "text": "Postup:",
@@ -813,21 +1022,14 @@
     {
       "type": "orderedList",
       "attrs": {
-        "localId": "a4c8a0079cd8",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "335f7475607a"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "b88547104ba0"
-              },
               "content": [
                 {
                   "text": "Na stránce ",
@@ -850,21 +1052,12 @@
             },
             {
               "type": "bulletList",
-              "attrs": {
-                "localId": "334647e9cc85"
-              },
               "content": [
                 {
                   "type": "listItem",
-                  "attrs": {
-                    "localId": "b5422b992f7a"
-                  },
                   "content": [
                     {
                       "type": "paragraph",
-                      "attrs": {
-                        "localId": "8dc62e864f3c"
-                      },
                       "content": [
                         {
                           "text": "Snížit počet",
@@ -885,15 +1078,9 @@
                 },
                 {
                   "type": "listItem",
-                  "attrs": {
-                    "localId": "46d52f3cd2db"
-                  },
                   "content": [
                     {
                       "type": "paragraph",
-                      "attrs": {
-                        "localId": "bfb73cb10b36"
-                      },
                       "content": [
                         {
                           "text": "Zrušit od dalšího období",
@@ -909,50 +1096,6 @@
                           "type": "text"
                         }
                       ]
-                    },
-                    {
-                      "type": "mediaSingle",
-                      "attrs": {
-                        "layout": "center",
-                        "width": 712,
-                        "widthType": "pixel"
-                      },
-                      "content": [
-                        {
-                          "type": "media",
-                          "attrs": {
-                            "width": 1440,
-                            "alt": "image-20261110-123925.png",
-                            "id": "ca092424-9f5f-484d-acf3-650e9c25409c",
-                            "collection": "contentId-506527745",
-                            "type": "file",
-                            "localId": "d0f9446e8895",
-                            "height": 337
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "mediaSingle",
-                      "attrs": {
-                        "layout": "center",
-                        "width": 712,
-                        "widthType": "pixel"
-                      },
-                      "content": [
-                        {
-                          "type": "media",
-                          "attrs": {
-                            "width": 1441,
-                            "alt": "image-20261110-123822.png",
-                            "id": "ddd400a6-3313-4071-aff3-41f0992fda70",
-                            "collection": "contentId-506527745",
-                            "type": "file",
-                            "localId": "f032fa25f3a0",
-                            "height": 424
-                          }
-                        }
-                      ]
                     }
                   ]
                 }
@@ -963,23 +1106,60 @@
       ]
     },
     {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 712,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1440,
+            "alt": "image-20261110-123925.png",
+            "id": "ca092424-9f5f-484d-acf3-650e9c25409c",
+            "collection": "contentId-506527745",
+            "type": "file",
+            "localId": "d0f9446e8895",
+            "height": 337
+          }
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 712,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1441,
+            "alt": "image-20261110-123822.png",
+            "id": "ddd400a6-3313-4071-aff3-41f0992fda70",
+            "collection": "contentId-506527745",
+            "type": "file",
+            "localId": "f032fa25f3a0",
+            "height": 424
+          }
+        }
+      ]
+    },
+    {
       "type": "orderedList",
       "attrs": {
-        "localId": "575f978f4aee",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "46c251ec7c8e"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "72c1f7fca5d2"
-              },
               "content": [
                 {
                   "text": "Zadejte nový počet. U funkcionalit na pracoviště vyberte pracoviště, na kterých má funkcionalita skončit.",
@@ -991,15 +1171,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "f0b21a4cd1e0"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "63b53672d060"
-              },
               "content": [
                 {
                   "text": "Datum účinnosti je předvyplněné na začátek dalšího fakturačního období. V dialogu je zobrazena i nová výše pravidelné platby.",
@@ -1011,15 +1185,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "61348289b518"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "79f1f5652299"
-              },
               "content": [
                 {
                   "text": "Vyplňte ",
@@ -1039,45 +1207,41 @@
                   "type": "text"
                 }
               ]
-            },
-            {
-              "type": "mediaSingle",
-              "attrs": {
-                "layout": "center",
-                "width": 540,
-                "widthType": "pixel"
-              },
-              "content": [
-                {
-                  "type": "media",
-                  "attrs": {
-                    "width": 540,
-                    "alt": "image-20261110-124152.png",
-                    "id": "d3838d55-5bd2-4d61-87df-8ac2b4358e03",
-                    "collection": "contentId-506527745",
-                    "type": "file",
-                    "localId": "bc42991210e4",
-                    "height": 569
-                  }
-                }
-              ]
             }
           ]
         }
       ]
     },
     {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 540,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 540,
+            "alt": "image-20261110-124152.png",
+            "id": "d3838d55-5bd2-4d61-87df-8ac2b4358e03",
+            "collection": "contentId-506527745",
+            "type": "file",
+            "localId": "bc42991210e4",
+            "height": 569
+          }
+        }
+      ]
+    },
+    {
       "type": "panel",
       "attrs": {
-        "panelType": "info",
-        "localId": "dd06c70928a2"
+        "panelType": "info"
       },
       "content": [
         {
           "type": "paragraph",
-          "attrs": {
-            "localId": "bdcf4f424bef"
-          },
           "content": [
             {
               "text": "Snížení počtu je žádost o změnu smluvních podmínek. Platí až po schválení obchodním zástupcem, nejdříve od začátku dalšího fakturačního období. Za již uhrazené období se platba nevrací.",
@@ -1089,9 +1253,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "6d8d931e1969"
-      },
       "content": [
         {
           "text": "Po odeslání žádosti:",
@@ -1106,21 +1267,12 @@
     },
     {
       "type": "bulletList",
-      "attrs": {
-        "localId": "020c8c3fee09"
-      },
       "content": [
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "2c83b76ab718"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "5cfb9f0972f9"
-              },
               "content": [
                 {
                   "text": "Přijde Vám e-mail s potvrzením přijetí žádosti.",
@@ -1132,15 +1284,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "0d7eae1600a3"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "5cee7289105e"
-              },
               "content": [
                 {
                   "text": "Po schválení Vám přijde e-mail s PDF „Změna pravidelné fakturace“, při zamítnutí e-mail s důvodem zamítnutí.",
@@ -1152,15 +1298,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "27b312048565"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "99c99e50dbb2"
-              },
               "content": [
                 {
                   "text": "Stav žádosti je vidět u funkcionality na stránce ",
@@ -1185,15 +1325,9 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "ac6565c9d283"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "42620e86a71c"
-              },
               "content": [
                 {
                   "text": "U jedné funkcionality může být rozpracovaná vždy jen jedna žádost.",
@@ -1205,41 +1339,13 @@
         },
         {
           "type": "listItem",
-          "attrs": {
-            "localId": "f18a9aed53af"
-          },
           "content": [
             {
               "type": "paragraph",
-              "attrs": {
-                "localId": "b4c2a96fcc3f"
-              },
               "content": [
                 {
                   "text": "Funkcionalitu nelze zrušit, pokud ji vyžaduje jiná aktivní funkcionalita. ",
                   "type": "text"
-                }
-              ]
-            },
-            {
-              "type": "mediaSingle",
-              "attrs": {
-                "layout": "center",
-                "width": 736,
-                "widthType": "pixel"
-              },
-              "content": [
-                {
-                  "type": "media",
-                  "attrs": {
-                    "width": 784,
-                    "alt": "image-20261110-124301.png",
-                    "id": "0c5f528a-3a90-4321-8022-23c3b9fb9b7d",
-                    "collection": "contentId-506527745",
-                    "type": "file",
-                    "localId": "e9cf89269ba3",
-                    "height": 235
-                  }
                 }
               ]
             }
@@ -1248,17 +1354,35 @@
       ]
     },
     {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 736,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 784,
+            "alt": "image-20261110-124301.png",
+            "id": "0c5f528a-3a90-4321-8022-23c3b9fb9b7d",
+            "collection": "contentId-506527745",
+            "type": "file",
+            "localId": "e9cf89269ba3",
+            "height": 235
+          }
+        }
+      ]
+    },
+    {
       "type": "panel",
       "attrs": {
-        "panelType": "warning",
-        "localId": "9e37d874f8a1"
+        "panelType": "warning"
       },
       "content": [
         {
           "type": "paragraph",
-          "attrs": {
-            "localId": "a9bd5171fbc5"
-          },
           "content": [
             {
               "text": "Licence na uživatele a zařízení:",
@@ -1274,7 +1398,7 @@
               "type": "text"
             },
             {
-              "text": "Správce",
+              "text": "Administrátor",
               "type": "text",
               "marks": [
                 {
@@ -1302,8 +1426,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "6eed31e26c5c"
+        "level": 3
       },
       "content": [
         {
@@ -1314,9 +1437,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "c4109b9e3e12"
-      },
       "content": [
         {
           "text": "Objednávky, které nebudou předány k fakturaci do vystavení pravidelné faktury za další období, se automaticky stornují. Objednavateli přijde e-mail o stornu a objednávku je potřeba zadat znovu. Od 25. dne v měsíci na to upozorní košík hláškou:",
@@ -1326,15 +1446,9 @@
     },
     {
       "type": "blockquote",
-      "attrs": {
-        "localId": "7e1a0ce33999"
-      },
       "content": [
         {
           "type": "paragraph",
-          "attrs": {
-            "localId": "1f78d99ca2fa"
-          },
           "content": [
             {
               "text": "„Objednávky, které nebudou vyfakturovány do konce měsíce, budou při vystavení pravidelné faktury automaticky stornovány.“",
@@ -1346,9 +1460,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "282ab54aa6ef"
-      },
       "content": [
         {
           "text": "Pokud odesíláte objednávku těsně před koncem měsíce, kontaktujte svého obchodního zástupce.",
@@ -1359,8 +1470,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "37a05bb1d4d2"
+        "level": 3
       },
       "content": [
         {
@@ -1371,9 +1481,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "fde2b26032d0"
-      },
       "content": [
         {
           "text": "U smluv s inflační doložkou se k 1. 1. přepočítávají ceny služeb. Do dokončení přepočtu nelze v eShopu odeslat novou objednávku a košík zobrazí hlášku:",
@@ -1383,15 +1490,9 @@
     },
     {
       "type": "blockquote",
-      "attrs": {
-        "localId": "fe651da47829"
-      },
       "content": [
         {
           "type": "paragraph",
-          "attrs": {
-            "localId": "09d49eb310f0"
-          },
           "content": [
             {
               "text": "„Probíhá roční přepočet cen služeb. Objednávku bude možné odeslat po jeho dokončení.“",
@@ -1403,9 +1504,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "e4f72bcced22"
-      },
       "content": [
         {
           "text": "Dosud nevyfakturované objednávky se při přepočtu stornují. Objednavateli přijde e-mail s informací, že je potřeba objednávku zadat znovu.",
@@ -1416,8 +1514,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "89749c7f26c0"
+        "level": 2
       },
       "content": [
         {
@@ -1429,8 +1526,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "a3d7a6c52168"
+        "level": 3
       },
       "content": [
         {
@@ -1441,16 +1537,13 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "2f70fe1d3cb5"
-      },
       "content": [
         {
-          "text": "Pokud váš uživatel má mít možnost objednávat nadstandardní funkcionality, je nutné, aby uživatel s rolí ",
+          "text": "Uživatel s rolí ",
           "type": "text"
         },
         {
-          "text": "Správce",
+          "text": "Administrátor",
           "type": "text",
           "marks": [
             {
@@ -1459,11 +1552,11 @@
           ]
         },
         {
-          "text": " (může se jednat o totožného uživatele) danému uživateli přiřadil roli ",
+          "text": " musí danému uživateli přiřadit roli ",
           "type": "text"
         },
         {
-          "text": "Objednavatel ",
+          "text": "Objednavatel",
           "type": "text",
           "marks": [
             {
@@ -1472,53 +1565,44 @@
           ]
         },
         {
-          "text": "a zároveň nastavil přístup do modulu ",
+          "text": " a povolit mu modul ",
           "type": "text"
         },
         {
-          "text": "eShop.",
+          "text": "eShop",
           "type": "text",
           "marks": [
             {
               "type": "em"
             }
           ]
+        },
+        {
+          "text": ". Po nastavení je potřeba FONS Galen vypnout a znovu spustit. Postup najdete v kapitole ",
+          "type": "text"
+        },
+        {
+          "text": "Nastavení přístupu do eShopu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "#Nastavení-přístupu-do-eShopu"
+              }
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
         }
       ]
-    },
-    {
-      "type": "mediaSingle",
-      "attrs": {
-        "layout": "center",
-        "width": 750,
-        "widthType": "pixel"
-      },
-      "content": [
-        {
-          "type": "media",
-          "attrs": {
-            "width": 750,
-            "alt": "image-20260727-165318.png",
-            "id": "fc2555ad-d9b1-470d-9dea-c1d86264358b",
-            "collection": "contentId-506527745",
-            "type": "file",
-            "localId": "68f73f8d44d0",
-            "height": 671
-          }
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "37437e09920e"
-      }
     },
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "5d3ee6278a63"
+        "level": 3
       },
       "content": [
         {
@@ -1529,9 +1613,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "75524f8c95c3"
-      },
       "content": [
         {
           "text": "Ano, ne všechny nadstandardní funkcionality, které FONS Galen nabízí, jsou v nabídce eShopu. V tuto chvíli se nabídka eShopu postupně doplňuje. I později však k této situaci může dojít. V takovém případě kontaktujte svého obchodního zástupce, který bude schopen nabídku pro vás připravit. ",
@@ -1542,8 +1623,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "e97a34a03558"
+        "level": 3
       },
       "content": [
         {
@@ -1554,9 +1634,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "30392f0b3b5b"
-      },
       "content": [
         {
           "text": "Potvrzení o odeslané objednávce přijde objednateli na e-mail, který má zadaný v nastavení uživatele (Správa organizace - záložka Uživatelé - rozkliknout konkrétního uživatele).",
@@ -1567,8 +1644,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "9d310237fe2e"
+        "level": 3
       },
       "content": [
         {
@@ -1579,9 +1655,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "fb1cd774f307"
-      },
       "content": [
         {
           "text": "Objednávku je možné odeslat až ve chvíli, kdy byla předchozí objednávka vyfakturovaná. Doporučujeme proto všechny požadované funkcionality objednat v rámci jedné objednávky. V opačném případě je odeslání objednávky podmíněno vystavením faktury, které může trvat v řádu dní.",
@@ -1592,8 +1665,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "5b0862df972b"
+        "level": 3
       },
       "content": [
         {
@@ -1604,9 +1676,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "f5a2d2c8b86c"
-      },
       "content": [
         {
           "text": "V případě, že si přejete zrušit celou objednávku, případně její část, je nutné kontaktovat svého obchodního zástupce, aby objednávku stornoval. Celou objednávku je nutné zrušit i v případě, kdy si přejete zrušit pouze část objednávky, a následně vytvořit objednávku novou. ",
@@ -1617,8 +1686,7 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3,
-        "localId": "8691e5657f18"
+        "level": 3
       },
       "content": [
         {
@@ -1629,9 +1697,6 @@
     },
     {
       "type": "paragraph",
-      "attrs": {
-        "localId": "96bfc56c5682"
-      },
       "content": [
         {
           "text": "Ano, od 1. 1. 2027 – viz kapitola ",

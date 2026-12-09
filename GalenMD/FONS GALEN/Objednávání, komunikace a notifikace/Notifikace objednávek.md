@@ -1,7 +1,7 @@
 ---
 title: "Notifikace objednávek"
-version: 5
-updated_at: 2026-11-30
+version: 6
+updated_at: 2026-12-09
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/54427649
 ---
 
@@ -31,7 +31,7 @@ Aby bylo možné odeslat notifikaci, je nutné na objednávku nebo na záznam v 
 
 Šablony se nastavují v modulu Správce -> Nástroje ->  Šablony -> Notifikace
 
-V šabloně je možné definovat text a zároveň proměnné položky
+V šabloně je možné definovat text a zároveň proměnné položky. Položky přidáváte jejich výběrem a přetažením na textovou plochu (drag and drop).
 
 ![image-20250624-114649.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Notifikace objednávek/assets/image-20250624-114649.png>)
 Šablonu je možné definovat obecně pro všechny pacienty, nebo rozlišovat dle pohlaví pacienta. V tom případě je nutné nastavit šablonu pro muže, ženy a pro pacienty, kteří neuvedli pohlaví.
