@@ -12,18 +12,22 @@
         {
           "type": "media",
           "attrs": {
-            "width": 806,
-            "alt": "image-20250722-134857.png",
-            "id": "49eadd03-51df-4719-a515-3711a09b382f",
+            "width": 802,
+            "alt": "image-20261210-091500.png",
+            "id": "6669e520-5649-4fde-91b9-f47521ce9fdd",
             "collection": "contentId-77365253",
             "type": "file",
-            "height": 535
+            "localId": "5bbd237f4da2",
+            "height": 578
           }
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "04b858055faf"
+      },
       "content": [
         {
           "text": "Aktivní",
@@ -215,6 +219,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3df5ca664f5e"
+      },
       "content": [
         {
           "text": "Správa čekárny",
@@ -232,12 +239,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "80bbf6bee451"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "1e1f1d52eb3a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "7f67e55c915e"
+              },
               "content": [
                 {
                   "text": "Ruční odstranění – pacient je z čekárny odstraněn na základě změny stavu uživatelem",
@@ -249,9 +265,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "9be89352c26b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "385c47c614c7"
+              },
               "content": [
                 {
                   "text": "Automatické odstranění - při odchodu z pacienta do kartotéky či čekárny se uživateli zobrazuje dotaz, zda má být pacient odstraněn z čekárny. Při volbě ANO pacient z čekárny zmizí, při volbě NE pacient v čekárně zůstane.",
@@ -263,9 +285,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "9b072c8ebe20"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "3ff1f43dd25c"
+              },
               "content": [
                 {
                   "text": "Evidence stavů - Cílem Evidence stavů je zachytit k jednotlivým pacientům v čekárně stavovou informaci, ze které je patrné, zda již bylo zahájeno ošetřování nebo zda již byli kompletně vyšetřeni. V horní liště čekárny se na navíc nachází checkboxy, pomocí kterých lze filtrovat příslušné stavy pacientů v čekárně a tlačítko Změna stavu, pomocí něhož se mění stav pacienta manuálně.",
@@ -279,6 +307,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "60ca3f714416"
+      },
       "content": [
         {
           "text": "Sledovat historii",
@@ -297,6 +328,59 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4e8f08b78c9b"
+      },
+      "content": [
+        {
+          "text": "Sledovat externí objednávky",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " zapne upozornění na objednávky, které do kalendáře nezadalo odpovědné pracoviště. ",
+          "type": "text"
+        },
+        {
+          "text": "Objednávky vztahující se k datu od",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " určuje, od kterého data se externí objednávky sledují. Podrobnosti viz ",
+          "type": "text"
+        },
+        {
+          "text": "Sledování externích objednávek",
+          "type": "text",
+          "marks": [
+            {
+              "type": "link",
+              "attrs": {
+                "href": "https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/728465409"
+              }
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "a7fe50cd7cf0"
+      },
       "content": [
         {
           "text": "Státní svátky ",
@@ -314,12 +398,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "b2e9d393086e"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "3ab6875e3b77"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e99e2e726223"
+              },
               "content": [
                 {
                   "text": "Nezobrazovat – den se v kalendáři zobrazuje jako běžný pracovní den. V online objednávání je možné se na tento den objednat.",
@@ -331,9 +424,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "8290cd37bc68"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "34413d4e895e"
+              },
               "content": [
                 {
                   "text": "Pouze zobrazovat – den v kalendáři se zobrazuje jako běžný pracovní den, pouze v záhlaví je zobrazena informace o státním svátku. V online objednávání je možné se na tento den objednat.",
@@ -345,9 +444,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "096db340c2cb"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "f8ef1ef3d02d"
+              },
               "content": [
                 {
                   "text": "Volné dny – den se v kalendáři zobrazuje jako volný den, v online kalendáři není možné se na daný den objednat.",
@@ -361,6 +466,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "568028d4c96d"
+      },
       "content": [
         {
           "text": "Neprůhledné pozadí objednávek/záznamů",
@@ -393,13 +501,17 @@
             "id": "31bfe705-4fb9-4b92-ba0d-05528ee4ddce",
             "collection": "contentId-77365253",
             "type": "file",
+            "localId": "49c5780317f2",
             "height": 138
           }
         }
       ]
     },
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "attrs": {
+        "localId": "cc4169f2be13"
+      }
     }
   ],
   "version": 1

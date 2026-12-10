@@ -1,7 +1,7 @@
 ---
 title: "Objednávání, kalendáře, notifikace"
-version: 3
-updated_at: 2026-06-16
+version: 4
+updated_at: 2026-12-10
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/45842437
 ---
 
@@ -22,6 +22,8 @@ V okně Objednávky lze měnit přednastavený typ objednávky, den i čas objed
 V záložce **Seznam** je možné dohledat objednávky ve formě filtrovatelného přehledu, nerealizované objednávky a jiné záznamy z kalendáře.
 
 ![Snímka obrazovky 2026-06-16 110217.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Objednávání, kalendáře, notifikace/assets/Snímka obrazovky 2026-06-16 110217.png>)
+Nepřečtené externí objednávky jsou v seznamu zvýrazněny tučně, viz [[Sledování externích objednávek]].
+
 Po výběru konkrétního pacienta z kartotéky se zobrazí možnost **Objednávky pacienta**, přehled všech jeho budoucích objednávek.
 
 ![Snímka obrazovky 2026-06-16 124311.png](<../../../pages/FONS GALEN/Objednávání, komunikace a notifikace/Objednávání, kalendáře, notifikace/assets/Snímka obrazovky 2026-06-16 124311.png>)

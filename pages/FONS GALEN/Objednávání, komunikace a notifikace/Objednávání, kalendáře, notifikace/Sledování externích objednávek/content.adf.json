@@ -1,0 +1,793 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "24bfa931a16b"
+      },
+      "content": [
+        {
+          "text": "Funkce upozorní odpovědné pracoviště kalendáře na objednávky, které do jeho kalendáře zadal někdo jiný – například jiné pracoviště, recepce, operátor call centra, objednávka přes API nebo z Portálu pacienta.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "121390a16156"
+      },
+      "content": [
+        {
+          "text": "Co je externí objednávka",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "abb85dfb0b5d"
+      },
+      "content": [
+        {
+          "text": "Interní je jen objednávka, kterou vytvořil uživatel přihlášený na ",
+          "type": "text"
+        },
+        {
+          "text": "odpovědném pracovišti kalendáře",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Všechny ostatní objednávky jsou externí:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "895d376e4786"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d3b3ce9ab449"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "eafd14c868c6"
+              },
+              "content": [
+                {
+                  "text": "objednávka z jiného pracoviště, které má ke kalendáři právo přístupu,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "388159ab3c8d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c3c5cf6d3b0d"
+              },
+              "content": [
+                {
+                  "text": "objednávka z recepce,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b8035d00da83"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "da9fa3d05893"
+              },
+              "content": [
+                {
+                  "text": "objednávka od operátora CC,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "eb3e16ee2cd0"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "92f99b58ca9f"
+              },
+              "content": [
+                {
+                  "text": "objednávka přes API,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c004e4882885"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "bc1c2d3769ce"
+              },
+              "content": [
+                {
+                  "text": "objednávka z Portálu pacienta,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b831300535fc"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ca79f8ac7eab"
+              },
+              "content": [
+                {
+                  "text": "objednávka vytvořená systémem.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "2565ac43308d"
+      },
+      "content": [
+        {
+          "text": "Jako nepřečtená se objednávka zobrazí nejen při externím vytvoření, ale i při externí změně nebo stornu. ",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "186ce083607b"
+      },
+      "content": [
+        {
+          "text": "Zapnutí sledování",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "c9cd91411d8d"
+      },
+      "content": [
+        {
+          "text": "V ",
+          "type": "text"
+        },
+        {
+          "text": "Nastavení kalendáře",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": " na záložce ",
+          "type": "text"
+        },
+        {
+          "text": "Obecné",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": " zaškrtněte ",
+          "type": "text"
+        },
+        {
+          "text": "Sledovat externí objednávky",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a vyplňte pole ",
+          "type": "text"
+        },
+        {
+          "text": "Objednávky vztahující se k datu od",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Při zapnutí se předvyplní dnešní datum. Upozornění se týkají jen externích objednávek vytvořených, změněných nebo stornovaných od tohoto data.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "f490aa85da36"
+      },
+      "content": [
+        {
+          "text": "Sledování lze zapnout jen u kalendáře, který má vyplněné odpovědné pracoviště.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 802,
+            "alt": "image-20261210-090647.png",
+            "id": "de179fa5-0aca-4ac3-a915-d4de00a0c4f1",
+            "collection": "contentId-728465409",
+            "type": "file",
+            "localId": "ffa6ff4aa4c2",
+            "height": 581
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "0c3aa9ce4557"
+      },
+      "content": [
+        {
+          "text": "Počet u tlačítka Objednat",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "7ab0813f591c"
+      },
+      "content": [
+        {
+          "text": "U tlačítka ",
+          "type": "text"
+        },
+        {
+          "text": "Objednat",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " v hlavní liště se zobrazuje červené kolečko s počtem nepřečtených externích objednávek. Počítají se aktivní kalendáře, jejichž odpovědné pracoviště je to, na kterém jste přihlášeni, a které mají sledování zapnuté. Když nejsou žádné nepřečtené objednávky, kolečko se nezobrazí.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 794,
+            "alt": "image-20261210-090853.png",
+            "id": "d289d5f3-17a3-4566-a19f-497ed9ba4da6",
+            "collection": "contentId-728465409",
+            "type": "file",
+            "localId": "23ba1bfefd7b",
+            "height": 66
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "b84e6480d6cd"
+      },
+      "content": [
+        {
+          "text": "Seznam objednávek",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "d9367811d1df"
+      },
+      "content": [
+        {
+          "text": "V Kalendáři na záložce ",
+          "type": "text"
+        },
+        {
+          "text": "Seznam → Objednávky",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": ":",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "0cdfb2960358"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "4a15ab6f85e3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "bf0eaad5a3f2"
+              },
+              "content": [
+                {
+                  "text": "nepřečtená externí objednávka je zobrazena ",
+                  "type": "text"
+                },
+                {
+                  "text": "tučně",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ",",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0cde7d6c31f1"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "90f26642f945"
+              },
+              "content": [
+                {
+                  "text": "sloupec ",
+                  "type": "text"
+                },
+                {
+                  "text": "Vytvořil",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " ukazuje pracoviště nebo způsob vzniku a v závorce autora, např. ",
+                  "type": "text"
+                },
+                {
+                  "text": "Interna (Novák Jan)",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ", ",
+                  "type": "text"
+                },
+                {
+                  "text": "Recepce (Nováková Jana)",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ", ",
+                  "type": "text"
+                },
+                {
+                  "text": "Portál pacienta",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": ",",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "14a5e050d652"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c05aeccd539c"
+              },
+              "content": [
+                {
+                  "text": "sloupec ",
+                  "type": "text"
+                },
+                {
+                  "text": "Datum vytvoření",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ",",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d2f31734a22c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "4f0dc932f57c"
+              },
+              "content": [
+                {
+                  "text": "filtr ",
+                  "type": "text"
+                },
+                {
+                  "text": "Vytvořil",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a zaškrtávací pole ",
+                  "type": "text"
+                },
+                {
+                  "text": "Jen nepřečtené",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1530,
+            "alt": "image-20261210-091105.png",
+            "id": "35cd166c-fc65-4318-b0b9-2fb2d4086c53",
+            "collection": "contentId-728465409",
+            "type": "file",
+            "localId": "ba824f43b4c7",
+            "height": 412
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "3ec60ea643e0"
+      },
+      "content": [
+        {
+          "text": "Označení jako přečtené",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "4ff8d3ecd332"
+      },
+      "content": [
+        {
+          "text": "Klikněte pravým tlačítkem na objednávku a zvolte ",
+          "type": "text"
+        },
+        {
+          "text": "Označit jako přečtené",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " (nebo ",
+          "type": "text"
+        },
+        {
+          "text": "Označit jako nepřečtené",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": "). Označit lze i více objednávek najednou – vyberte je pomocí Ctrl nebo Shift a klikněte pravým tlačítkem. Volbu vidí jen uživatelé přihlášení na odpovědném pracovišti kalendáře. Označení platí pro všechny uživatele kalendáře.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1534,
+            "alt": "image-20261210-091204.png",
+            "id": "03897d00-17da-481e-824a-083925c56d19",
+            "collection": "contentId-728465409",
+            "type": "file",
+            "localId": "38f36a95ae89",
+            "height": 410
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "6352f00c80ae"
+      },
+      "content": [
+        {
+          "text": "Upozornění",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "a43b21f3e26f"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "844ff542c130"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7b1400ecc5c4"
+              },
+              "content": [
+                {
+                  "text": "Seznam zobrazuje jen kalendáře zaškrtnuté v liště a řídí se svými filtry (datum, rezervace, stornované záznamy). Počet u tlačítka Objednat proto může být vyšší než počet řádků v seznamu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c4e4c64cab36"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "2d4817ed89b5"
+              },
+              "content": [
+                {
+                  "text": "Objednávku, kterou některé API smaže místo storna, sledování nezachytí.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "e80d5a893251"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c252b6675f98"
+              },
+              "content": [
+                {
+                  "text": "Zrušení storna vytvoří novou objednávku. Ve sloupci Vytvořil se proto zobrazí ten, kdo storno zrušil.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "3404f1eecfa3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "421438e8e2d8"
+              },
+              "content": [
+                {
+                  "text": "Sledování se týká jen objednávek. Záznamy v kalendáři (záložky Ostatní záznamy a Všechny záznamy) se nesledují.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

@@ -1,20 +1,20 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-09
+generated: 2026-12-10
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **9. 12. 2026**  ·  Celkem stránek: **350**  ·  Poslední sync z Confluence: 2026-12-09
+> **10. 12. 2026**  ·  Celkem stránek: **351**  ·  Poslední sync z Confluence: 2026-12-10
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **9** |
+| 🔥 | Do 3 dnů | **12** |
 | ♨️ | Do 14 dnů | **11** |
-| 🌿 | Do 30 dnů | **2** |
-| 📄 | Do 90 dnů | **35** |
+| 🌿 | Do 30 dnů | **1** |
+| 📄 | Do 90 dnů | **34** |
 | 🗄️ | Starší než 3 měsíce | **293** |
 | ❓ | Bez data | **0** |
 
@@ -110,7 +110,7 @@ generated: 2026-12-09
   - 🗄️ **[[Objednávání, komunikace a notifikace]]** `v3` · 18. 5. 2026
     - 🗄️ **[[Notifikace pacientů ohledně zpracování laboratorních výsledků]]** `v1` · 26. 8. 2025
       - 🗄️ [[Další úpravy spojené s funkcionalitou]] `v1` · 26. 8. 2025
-    - 🌿 **[[Nároky]]** `v4` · 9. 11. 2026
+    - 📄 **[[Nároky]]** `v4` · 9. 11. 2026
       - 🗄️ **[[Generování nároků z očkování]]** `v1` · 10. 7. 2025
         - 🗄️ [[Konfigurace a vznik nároků]] `v1` · 10. 7. 2025
       - 🗄️ **[[Generování nároků z vyšetření]]** `v2` · 10. 7. 2025
@@ -121,7 +121,8 @@ generated: 2026-12-09
         - 🗄️ [[Zobrazení nároků pacienta v záložce Historie]] `v1` · 10. 7. 2025
       - 🗄️ [[Modul Nároky]] `v2` · 10. 7. 2025
       - 📄 [[Obecné fungování nároků]] `v2` · 18. 9. 2026
-    - 🗄️ **[[Objednávání, kalendáře, notifikace]]** `v3` · 16. 6. 2026
+    - 🔥 **[[Objednávání, kalendáře, notifikace]]** `v4` · 10. 12. 2026
+      - 🔥 [[Sledování externích objednávek]] `v2` · 10. 12. 2026
       - 🗄️ [[Vyhledání termínu v kalendáři]] `v1` · 18. 6. 2026
     - 🗄️ **[[Portál pacienta]]** `v1` · 21. 3. 2025
       - 🗄️ [[Hlídací pes_ Automatické upozornění na volné termíny pro pacienty|Hlídací pes: Automatické upozornění na volné termíny pro pacienty]] `v1` · 19. 1. 2026
@@ -202,7 +203,7 @@ generated: 2026-12-09
           - 🗄️ [[Export dat pro Power BI (dávkový)]] `v2` · 19. 6. 2026
           - 🗄️ [[Průběžný export dat (RabbitMQ)]] `v3` · 19. 6. 2026
         - 🗄️ **[[Nastavení kalendářů]]** `v1` · 22. 7. 2025
-          - 🗄️ [[Nastavení kalendáře]] `v1` · 22. 7. 2025
+          - 🔥 [[Nastavení kalendáře]] `v3` · 10. 12. 2026
           - 🗄️ [[Skupiny kalendářů]] `v1` · 22. 7. 2025
         - 🗄️ **[[Správa API]]** `v1` · 21. 7. 2025
           - 🗄️ [[Zabezpečení API]] `v1` · 2. 4. 2026
@@ -224,7 +225,7 @@ generated: 2026-12-09
           - 🗄️ **[[UI konfigurace]]** `v4` · 10. 12. 2025
             - 🗄️ **[[Info panel pacienta]]** `v2` · 11. 12. 2025
               - 🗄️ [[Info panel pacienta v Nástrojích]] `v1` · 19. 3. 2026
-              - 📄 [[Registrace a evidence pacienta na pracovištích]] `v2` · 10. 9. 2026
+              - 🗄️ [[Registrace a evidence pacienta na pracovištích]] `v2` · 10. 9. 2026
             - 🗄️ [[Záložka UI konfigurace]] `v3` · 29. 1. 2026
           - 🗄️ [[Předepsání eReceptu pod jiným IČP]] `v1` · 17. 9. 2025
           - 🗄️ [[Smluvní výkony]] `v2` · 10. 12. 2025
@@ -348,7 +349,7 @@ generated: 2026-12-09
       - 🗄️ [[Potvrzení o datu porodu]] `v1` · 9. 9. 2025
       - 🗄️ [[Potřebná nastavení]] `v3` · 5. 12. 2025
       - 🗄️ [[Vyřazení dávky (stav „Vyřazená“)]] `v3` · 29. 7. 2026
-    - 📄 [[Centrová léčba]] `v3` · 10. 9. 2026
+    - 🗄️ [[Centrová léčba]] `v3` · 10. 9. 2026
     - 🔥 [[Poukaz FT]] `v4` · 7. 12. 2026
     - 🗄️ [[Příkaz ke zdravotnímu transportu]] `v2` · 21. 7. 2025
     - 🔥 [[RDG žádanky]] `v2` · 7. 12. 2026

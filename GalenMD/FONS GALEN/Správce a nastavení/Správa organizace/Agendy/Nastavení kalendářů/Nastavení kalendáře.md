@@ -1,13 +1,13 @@
 ---
 title: "Nastavení kalendáře"
-version: 1
-updated_at: 2025-07-22
+version: 3
+updated_at: 2026-12-10
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/77365253
 ---
 
 # Nastavení kalendáře
 
-![image-20250722-134857.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Nastavení kalendářů/Nastavení kalendáře/assets/image-20250722-134857.png>)
+![image-20261210-091500.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Nastavení kalendářů/Nastavení kalendáře/assets/image-20261210-091500.png>)
 **Aktivní** deaktivuje kalendář
 **Odpovědné pracoviště** určuje, na kterém pracovišti je možné do kalendáře objednávat. Další pracoviště je možné přidat/odebrat vpravo v části **Právo přístupu** – u každého pracoviště je možné nastavit, zda do kalendáře nahlíží nebo ho edituje (zaškrtnutím checkboxu „Editace“). Odpovědné pracoviště nemusí být vyplněné, pak bude kalendář dostupný na všech pracovištích.
 **Uživatel** do bloku mohou objednávat všichni uživatelé, jméno lékaře se může využít při vytváření šablony notifikace
@@ -27,6 +27,8 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/77365253
 - Evidence stavů - Cílem Evidence stavů je zachytit k jednotlivým pacientům v čekárně stavovou informaci, ze které je patrné, zda již bylo zahájeno ošetřování nebo zda již byli kompletně vyšetřeni. V horní liště čekárny se na navíc nachází checkboxy, pomocí kterých lze filtrovat příslušné stavy pacientů v čekárně a tlačítko Změna stavu, pomocí něhož se mění stav pacienta manuálně.
 
 **Sledovat historii** zapne sledování změn v objednávkách/záznamech v kalendáři
+
+**Sledovat externí objednávky** zapne upozornění na objednávky, které do kalendáře nezadalo odpovědné pracoviště. **Objednávky vztahující se k datu od** určuje, od kterého data se externí objednávky sledují. Podrobnosti viz [[Sledování externích objednávek]].
 
 **Státní svátky**
 
