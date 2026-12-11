@@ -1,18 +1,18 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-10
+generated: 2026-12-11
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **10. 12. 2026**  ·  Celkem stránek: **351**  ·  Poslední sync z Confluence: 2026-12-10
+> **11. 12. 2026**  ·  Celkem stránek: **351**  ·  Poslední sync z Confluence: 2026-12-11
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **12** |
-| ♨️ | Do 14 dnů | **11** |
+| 🔥 | Do 3 dnů | **7** |
+| ♨️ | Do 14 dnů | **16** |
 | 🌿 | Do 30 dnů | **1** |
 | 📄 | Do 90 dnů | **34** |
 | 🗄️ | Starší než 3 měsíce | **293** |
@@ -171,7 +171,7 @@ generated: 2026-12-10
     - 🗄️ [[Novinky ve verzi k 8. 9. 2026]] `v2` · 7. 9. 2026
     - 🗄️ [[Novinky ve verzi k 9. 9. 2025]] `v4` · 23. 9. 2025
   - 🗄️ **[[Správce a nastavení]]** `v4` · 15. 5. 2026
-    - 🔥 **[[Design]]** `v2` · 7. 12. 2026
+    - ♨️ **[[Design]]** `v2` · 7. 12. 2026
       - 🗄️ [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v5` · 9. 3. 2026
       - 📄 [[Prohlídky]] `v12` · 5. 11. 2026
       - 🗄️ [[Předlohy tisku]] `v4` · 19. 6. 2025
@@ -210,7 +210,7 @@ generated: 2026-12-10
         - 🗄️ [[Lázně]] `v1` · 18. 6. 2025
         - 🗄️ [[Operační sály]] `v1` · 21. 7. 2025
         - 🗄️ [[PACS]] `v1` · 21. 7. 2025
-        - 🔥 [[Podřízené společnosti]] `v5` · 7. 12. 2026
+        - ♨️ [[Podřízené společnosti]] `v5` · 7. 12. 2026
         - 🗄️ [[Pokladny]] `v1` · 21. 7. 2025
         - 🗄️ [[Pozitivní PZT]] `v7` · 21. 7. 2025
         - 🗄️ [[Preferovaná preskripce]] `v1` · 21. 7. 2025
@@ -245,7 +245,7 @@ generated: 2026-12-10
       - 🗄️ [[Návod na přidání pojišťovny a smluvních výkonů]] `v1` · 26. 8. 2025
       - 🗄️ [[Oprávnění]] `v4` · 4. 2. 2026
       - 🗄️ [[Smlouvy]] `v4` · 31. 10. 2025
-    - 🔥 **[[Vyúčtování]]** `v3` · 7. 12. 2026
+    - ♨️ **[[Vyúčtování]]** `v3` · 7. 12. 2026
       - 🗄️ [[Import KDávek]] `v3` · 29. 6. 2026
       - 🗄️ [[Vyúčtování – hromadné úpravy výkonů]] `v1` · 21. 7. 2025
       - 🗄️ [[Zúčtovací zprávy]] `v2` · 18. 6. 2026
@@ -350,9 +350,9 @@ generated: 2026-12-10
       - 🗄️ [[Potřebná nastavení]] `v3` · 5. 12. 2025
       - 🗄️ [[Vyřazení dávky (stav „Vyřazená“)]] `v3` · 29. 7. 2026
     - 🗄️ [[Centrová léčba]] `v3` · 10. 9. 2026
-    - 🔥 [[Poukaz FT]] `v4` · 7. 12. 2026
+    - ♨️ [[Poukaz FT]] `v4` · 7. 12. 2026
     - 🗄️ [[Příkaz ke zdravotnímu transportu]] `v2` · 21. 7. 2025
-    - 🔥 [[RDG žádanky]] `v2` · 7. 12. 2026
+    - ♨️ [[RDG žádanky]] `v2` · 7. 12. 2026
 - 🗄️ **[[MDCL API]]** `v2` · 8. 7. 2025
   - 🗄️ [[API_ Adresy|API: Adresy]] `v1` · 8. 7. 2025
   - 🗄️ [[API_ Kontakty pacienta|API: Kontakty pacienta]] `v1` · 8. 7. 2025
