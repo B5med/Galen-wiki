@@ -201,6 +201,210 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "82c7553a01dd"
+      },
+      "content": [
+        {
+          "text": "Storno pokladního dokladu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "type": "hardBreak"
+        },
+        {
+          "text": "Pokladní doklad nelze přepsat ani smazat, opravuje se stornem. Při stornu (tlačítko ",
+          "type": "text"
+        },
+        {
+          "text": "Stornovat",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " v seznamu pokladních dokladů) se původní doklad převede do stavu ",
+          "type": "text"
+        },
+        {
+          "text": "Stornován",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a systém automaticky vytvoří ",
+          "type": "text"
+        },
+        {
+          "text": "nový záporný doklad",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " na stejnou částku s aktuálním datem a časem. Ve sloupci ",
+          "type": "text"
+        },
+        {
+          "text": "Stornovaný dokl.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " je u něj uvedeno číslo původního dokladu.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "a44596d6-a0b7-4c93-8b27-cd0ddd4ef3d5"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "52f27daf-7d21-4e86-ab62-e6b173c8a778"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "236df58c7543"
+              },
+              "content": [
+                {
+                  "text": "Platí pro všechny pokladny (s EET i bez EET) a pro příjmové i výdajové doklady.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "102719ab-3ae4-42e6-8309-efd027742697"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7fe0037b3f05"
+              },
+              "content": [
+                {
+                  "text": "Storno je vždy celé a každý doklad lze stornovat jen jednou.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "98a39925-f2aa-4f50-9980-2769810f54ba"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d4368634b3cf"
+              },
+              "content": [
+                {
+                  "text": "U příjmového dokladu se vytvoří i záporné závazky, takže se vyrovná dluh pacienta. Faktura uhrazená stornovaným dokladem se vrátí do stavu Pořízená (sama se nestornuje).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ffb7a5e4-030a-498a-b74f-f9ada8c81d2c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "162cfa8706f3"
+              },
+              "content": [
+                {
+                  "text": "Původní doklad zůstává ve stavu pokladny ve svém období, záporný doklad se započte ke dni storna. Uzavřené období se tak stornem nezmění.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "99a4c1c3-976d-46df-97fd-a9675884c3f7"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "82b0bdc48617"
+              },
+              "content": [
+                {
+                  "text": "Je-li pokladna uzavřena uzávěrkou až do aktuálního okamžiku, storno není možné.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "329e41a3-7393-423a-b516-2f5a5d573394"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "78be66aafdef"
+              },
+              "content": [
+                {
+                  "text": "Na EET pokladně se záporný doklad odešle do EET, pokud byl do EET odeslán i původní doklad (viz stránka EET 2.0).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "version": 1

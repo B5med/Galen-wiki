@@ -1,7 +1,7 @@
 ---
 title: "Modul finance"
-version: 3
-updated_at: 2026-05-13
+version: 4
+updated_at: 2026-12-11
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/50167847
 ---
 
@@ -28,3 +28,13 @@ Oddíl faktury je strukturován stejně jako oddíl Pokladny. Lze filtrovat Fakt
 ### **Pohledávky**
 
 V oddíle pohledávky najdeme všechny vystavené doklady, které nejsou ještě zaplacené. Pohledávky lze v na tomto místě také jednotlivě nebo hromadně zaplatit.
+
+**Storno pokladního dokladu**
+Pokladní doklad nelze přepsat ani smazat, opravuje se stornem. Při stornu (tlačítko **Stornovat** v seznamu pokladních dokladů) se původní doklad převede do stavu **Stornován** a systém automaticky vytvoří **nový záporný doklad** na stejnou částku s aktuálním datem a časem. Ve sloupci **Stornovaný dokl.** je u něj uvedeno číslo původního dokladu.
+
+- Platí pro všechny pokladny (s EET i bez EET) a pro příjmové i výdajové doklady.
+- Storno je vždy celé a každý doklad lze stornovat jen jednou.
+- U příjmového dokladu se vytvoří i záporné závazky, takže se vyrovná dluh pacienta. Faktura uhrazená stornovaným dokladem se vrátí do stavu Pořízená (sama se nestornuje).
+- Původní doklad zůstává ve stavu pokladny ve svém období, záporný doklad se započte ke dni storna. Uzavřené období se tak stornem nezmění.
+- Je-li pokladna uzavřena uzávěrkou až do aktuálního okamžiku, storno není možné.
+- Na EET pokladně se záporný doklad odešle do EET, pokud byl do EET odeslán i původní doklad (viz stránka EET 2.0).
