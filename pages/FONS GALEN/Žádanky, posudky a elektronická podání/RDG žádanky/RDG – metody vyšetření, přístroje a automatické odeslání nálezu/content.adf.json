@@ -1,0 +1,4470 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "adbecc836b7c"
+      },
+      "content": [
+        {
+          "text": "RDG modul FONS Galen umí vybrat v RDG žádance ",
+          "type": "text"
+        },
+        {
+          "text": "metodu vyšetření",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", podle které se doplní přístroj, Klasifikace ČRK a výkony, a ",
+          "type": "text"
+        },
+        {
+          "text": "automaticky odeslat RDG nález",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " žadateli eZprávou nebo do dočasného úložiště (DÚ).",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "localId": "2d21d7cdd713"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "701a430cadc5"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "cd1fca53fb2c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3f6a5dbf92ab"
+                  },
+                  "content": [
+                    {
+                      "text": "Funkce",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5c1ffd585c24"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "97ad9b40688f"
+                  },
+                  "content": [
+                    {
+                      "text": "Kde ji najdete",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5bb13bd4fb0e"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "66ecb8438dd1"
+                  },
+                  "content": [
+                    {
+                      "text": "Kdo ji nastavuje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "13293abe3ef1"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6a15a9a92ae3"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b926b621a6cf"
+                  },
+                  "content": [
+                    {
+                      "text": "Číselník Přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5f00a389c35a"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f2a2433a5879"
+                  },
+                  "content": [
+                    {
+                      "text": "Nástroje → Číselníky → Přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "c233d2e3252b"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "1e3421d6873d"
+                  },
+                  "content": [
+                    {
+                      "text": "pracoviště (své přístroje), Správce (společné přístroje)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "74da4dc4a065"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "8bbc5a0ad9e6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "ff23df6e0947"
+                  },
+                  "content": [
+                    {
+                      "text": "Šablony RDG metod",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "68b459d570cc"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "22b93cb40a01"
+                  },
+                  "content": [
+                    {
+                      "text": "Nástroje → Šablony → RDG metody",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "eabf2e305ffd"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "87b983bb05ff"
+                  },
+                  "content": [
+                    {
+                      "text": "uživatel (osobní), pracoviště, Správce (šablony společnosti)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "96abd8056b53"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "882b99e7f062"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a51640df1c40"
+                  },
+                  "content": [
+                    {
+                      "text": "Metody vyšetření v žádance",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6ebee54b3767"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "25392a920d82"
+                  },
+                  "content": [
+                    {
+                      "text": "RDG žádanka → sekce Vyšetření",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "863db36791b9"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b98dcf624d38"
+                  },
+                  "content": [
+                    {
+                      "text": "lékař / radiologický asistent",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "dfbfb5099c75"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "faa197058df4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "5cf5b29bd89d"
+                  },
+                  "content": [
+                    {
+                      "text": "Automatické odeslání nálezu",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fc5468187db8"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "6aed22a86b87"
+                  },
+                  "content": [
+                    {
+                      "text": "Číselníky → Spolupracující lékaři",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "7ed5df5d6e7c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "415fdf192ccc"
+                  },
+                  "content": [
+                    {
+                      "text": "pracoviště",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "096d6d58f52c"
+      },
+      "content": [
+        {
+          "text": "Předpoklady:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "501c8a52ce8a"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "3e9813ff0c9b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6dce2a780ab1"
+              },
+              "content": [
+                {
+                  "text": "Záložky Přístroje a RDG metody se zobrazí jen pracovišti, které má zapnutou Radiodiagnostiku. Ve Správci se řídí nastavením společnosti.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "089ec128216d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1bc4dfe5033c"
+              },
+              "content": [
+                {
+                  "text": "Automatické odeslání eZprávou vyžaduje zapnuté eZprávy společnosti, odeslání do DÚ zapnuté dočasné úložiště a vyplněné IČO spolupracujícího lékaře.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "5022fe14467d"
+      },
+      "content": [
+        {
+          "text": "Doporučený postup při zavádění:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " 1. založit přístroje → 2. založit šablony RDG metod → 3. nastavit automatické odesílání u spolupracujících lékařů → 4. používat metody v žádankách.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "62c3bedc599e"
+      },
+      "content": [
+        {
+          "text": "1. Číselník Přístroje",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "8e6d2acab32d"
+      },
+      "content": [
+        {
+          "text": "V číselníku Přístroje se vedou přístroje (kód a název), které se pak vybírají v šablonách RDG metod a v RDG žádance. Najdete ho v ",
+          "type": "text"
+        },
+        {
+          "text": "Nástroje → Číselníky → Přístroje",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " (za záložkou Sledování defektů).",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "feefa0b00cbb"
+      },
+      "content": [
+        {
+          "text": "Druhy přístrojů:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "73465421a2a1"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "2a3434098aae"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "f9fafd6dfcca"
+              },
+              "content": [
+                {
+                  "text": "Přístroj pracoviště",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – patří jednomu pracovišti. Pracoviště ho zakládá, upravuje a maže samo.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "4d21097be530"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "86667335f271"
+              },
+              "content": [
+                {
+                  "text": "Společný přístroj",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – je k dispozici všem pracovištím společnosti. Zakládá, upravuje a maže ho ",
+                  "type": "text"
+                },
+                {
+                  "text": "jen Správce",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (Správce → modul Nástroje).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "94bf4f84f87c"
+      },
+      "content": [
+        {
+          "text": "Přidání přístroje",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "7cb7b5cfaa57",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "18247347c65f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "93c51a2e9f5a"
+              },
+              "content": [
+                {
+                  "text": "Otevřete Nástroje → Číselníky → Přístroje.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0d91b391e0d5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "cecca991a945"
+              },
+              "content": [
+                {
+                  "text": "Klikněte na ",
+                  "type": "text"
+                },
+                {
+                  "text": "+",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Přibude nový řádek.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "3c5695dc1a40"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "2a920638e348"
+              },
+              "content": [
+                {
+                  "text": "Vyplňte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kód",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (povinný, nejvýš 20 znaků) a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Název",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (povinný, nejvýš 255 znaků).",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9b5314649715"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "08461017bde7"
+              },
+              "content": [
+                {
+                  "text": "Na pracovišti se přístroj uloží k aktuálnímu pracovišti. Ve Správci vyberte ve sloupci ",
+                  "type": "text"
+                },
+                {
+                  "text": "Pracoviště",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " pracoviště; když ho necháte prázdné, vznikne společný přístroj pro všechna pracoviště.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "82e4701287b7"
+      },
+      "content": [
+        {
+          "text": "Kód musí být jedinečný: stejný kód nesmí mít jiný přístroj na stejném pracovišti ani žádný společný přístroj. Jinak se zobrazí hláška ",
+          "type": "text"
+        },
+        {
+          "text": "„Kód přístroje {kód} už v číselníku existuje.“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1912,
+            "alt": "image-20261214-071408.png",
+            "id": "7885c146-14be-4430-8ab6-455aa0e2b270",
+            "collection": "contentId-734101505",
+            "type": "file",
+            "localId": "0f70a96da7fe",
+            "height": 412
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "71397ff63c3c"
+      },
+      "content": [
+        {
+          "text": "Co vidí pracoviště a co Správce",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "localId": "7115529c4046"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "521caf59f7e2"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "70016f62815c"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "0de6f7591c6b"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "820b661ede14"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "164dda47f2a8"
+                  },
+                  "content": [
+                    {
+                      "text": "Pracoviště",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "88d569639bc3"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "32e4e0af0af9"
+                  },
+                  "content": [
+                    {
+                      "text": "Správce",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "6cfc4f1e2193"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fd3914e05e37"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "95a8cea8491f"
+                  },
+                  "content": [
+                    {
+                      "text": "Které přístroje vidí",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "477fc5a585ea"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a17e79eefade"
+                  },
+                  "content": [
+                    {
+                      "text": "své a společné",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "684ff59aa783"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "856e1bab2f78"
+                  },
+                  "content": [
+                    {
+                      "text": "všechny přístroje společnosti",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "7501c77d23db"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "3e030917a601"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "4304df6b2dcd"
+                  },
+                  "content": [
+                    {
+                      "text": "Sloupec Pracoviště",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "15790b5dbaa6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "76faa2e527c3"
+                  },
+                  "content": [
+                    {
+                      "text": "skrytý",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "d0f82ff0817b"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "7a853adad629"
+                  },
+                  "content": [
+                    {
+                      "text": "zobrazený, lze měnit",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "68ef156048ac"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6ac8ece0def2"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "488840108a64"
+                  },
+                  "content": [
+                    {
+                      "text": "Společné přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "a70ed5a10bfa"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "de39fafdbc6b"
+                  },
+                  "content": [
+                    {
+                      "text": "jen ke čtení (šedé)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "3b49be06e9a2"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "ae25ef0cd751"
+                  },
+                  "content": [
+                    {
+                      "text": "lze měnit i mazat",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "e31908805352"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "87c7960574ba"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "c7d458fa0c30"
+                  },
+                  "content": [
+                    {
+                      "text": "Přesun přístroje na jiné pracoviště nebo na společný",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fa0a7e26e82d"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "e458daeab01a"
+                  },
+                  "content": [
+                    {
+                      "text": "ne",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "adf3f9080af4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "64f8d02c5bd5"
+                  },
+                  "content": [
+                    {
+                      "text": "ano (smazáním pracoviště)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "e4e87adf932b"
+      },
+      "content": [
+        {
+          "text": "Společný přístroj má na pracovišti šedé buňky. Po najetí myší se zobrazí: ",
+          "type": "text"
+        },
+        {
+          "text": "„Společný přístroj pro všechna pracoviště. Upravit nebo smazat jej lze jen v modulu Správce.“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": " Při pokusu o změnu nebo smazání se zobrazí ",
+          "type": "text"
+        },
+        {
+          "text": "„Společný přístroj (bez pracoviště) lze upravit nebo smazat jen v modulu Správce.“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "028290a1b956"
+      },
+      "content": [
+        {
+          "text": "Smazání přístroje",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3af7b2e5937a"
+      },
+      "content": [
+        {
+          "text": "Vyberte řádek a klikněte na ",
+          "type": "text"
+        },
+        {
+          "text": "−",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ".",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "e37059ea114a"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b6375de34f06"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "26f0cbdb098d"
+              },
+              "content": [
+                {
+                  "text": "Přístroj není v žádné šabloně RDG metody",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – systém se zeptá „Opravdu smazat vybraný záznam?“, Ano přístroj smaže.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "885f1628e631"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e2abf4c47d7a"
+              },
+              "content": [
+                {
+                  "text": "Přístroj je v šabloně RDG metody",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (jakéhokoli rozsahu) – smazat ho nelze. Zobrazí se: ",
+                  "type": "text"
+                },
+                {
+                  "text": "„Přístroj {kód} – {název} je použit v šablonách RDG metod: {kódy}, a proto jej nelze smazat. Nejprve smažte tyto metody v Nástroje → Šablony → RDG metody, poté lze přístroj smazat.“",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " Vypíše se nejvýš 5 kódů metod a „a další (n)“. Místo smazání metody stačí v šabloně vybrat jiný přístroj.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "19b3b82c52de"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "aeb218bd239c"
+              },
+              "content": [
+                {
+                  "text": "Přístroj je jen v uložených žádankách",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – smazání to nebrání. Žádanka si přístroj pamatuje a u kódu přístroje zobrazí „(smazán z číselníku)“.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "1d6ea64cfa11"
+      },
+      "content": [
+        {
+          "text": "Pracoviště nevidí šablony jiných pracovišť ani osobní šablony kolegů, proto hláška může jmenovat metodu, kterou nenajde. Ve Správci jsou vidět všechny.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "226b3168ea19"
+      },
+      "content": [
+        {
+          "text": "2. Šablony RDG metod",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3d242ea589ab"
+      },
+      "content": [
+        {
+          "text": "Šablona RDG metody říká, jaký přístroj, jaké kódy Klasifikace ČRK a jaké výkony se do žádanky doplní, když uživatel vybere metodu. Najdete je v ",
+          "type": "text"
+        },
+        {
+          "text": "Nástroje → Šablony → RDG metody",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " (za záložkou Kategorie upozornění).",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "2564fa3cd10f"
+      },
+      "content": [
+        {
+          "text": "Vlevo je seznam šablon (Kód, Název, Pracoviště, Uživatel), vpravo detail vybrané šablony.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "4583183da72d"
+      },
+      "content": [
+        {
+          "text": "Rozsah šablony",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "localId": "046ee952b619"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "c8a1db356646"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "2e87444048a2"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f6e62e0a77db"
+                  },
+                  "content": [
+                    {
+                      "text": "Rozsah",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5ac63d2fa6ce"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "9602581ffdcc"
+                  },
+                  "content": [
+                    {
+                      "text": "Pro koho platí",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "615904ba76ce"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "121b1df10c80"
+                  },
+                  "content": [
+                    {
+                      "text": "Kdo ji zakládá a mění",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "86acea8014c8"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "2057f411114f"
+                  },
+                  "content": [
+                    {
+                      "text": "Jaký přístroj lze vybrat",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "803fbf1112e6"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "808e64f282e8"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "747ca6fdbc0e"
+                  },
+                  "content": [
+                    {
+                      "text": "Společnost",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6ef176b74dda"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b228326f7697"
+                  },
+                  "content": [
+                    {
+                      "text": "všechna pracoviště a všichni uživatelé",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "2438867f7a54"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b1c3165d42ad"
+                  },
+                  "content": [
+                    {
+                      "text": "jen Správce (Správce → modul Nástroje)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "0820ebdf3684"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "6c98070433f4"
+                  },
+                  "content": [
+                    {
+                      "text": "jen společné přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "090c3630f08c"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "bba5fe867b01"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f9bc3232ecff"
+                  },
+                  "content": [
+                    {
+                      "text": "Pracoviště",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "19a73aa851bb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "80e2df57ab01"
+                  },
+                  "content": [
+                    {
+                      "text": "uživatelé vybraného pracoviště",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "06c60f168ccb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "b2d5db591b8e"
+                  },
+                  "content": [
+                    {
+                      "text": "pracoviště (své šablony), Správce",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "36198f710335"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "443cc81a554b"
+                  },
+                  "content": [
+                    {
+                      "text": "přístroje pracoviště šablony a společné",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "7bdb17c04d93"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "605d3d40210f"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "d771233c035f"
+                  },
+                  "content": [
+                    {
+                      "text": "Osobní",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "330272d6c2e1"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a4e9790d9ec3"
+                  },
+                  "content": [
+                    {
+                      "text": "jen vybraný uživatel",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "91428bd38542"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "08ef44945468"
+                  },
+                  "content": [
+                    {
+                      "text": "uživatel (své šablony), Správce",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "e5c2b97c9307"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "2944bf2d6a5b"
+                  },
+                  "content": [
+                    {
+                      "text": "přístroje aktuálního pracoviště a společné; ve Správci libovolný",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "aea920dbbdd5"
+      },
+      "content": [
+        {
+          "text": "Na pracovišti seznam ukazuje šablony společnosti, šablony aktuálního pracoviště a vlastní osobní šablony. Šablony společnosti jsou tu jen ke čtení (i pro uživatele s rolí Správce) a u nich se zobrazí ",
+          "type": "text"
+        },
+        {
+          "text": "„Šablona s rozsahem Společnost – jen ke čtení. Upravit ji lze jen v modulu Správce.“",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": " Ve Správci jsou vidět všechny šablony a filtry Pracoviště a Uživatel.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "9d5e67d25b58"
+      },
+      "content": [
+        {
+          "text": "Založení šablony",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "372c950f7392",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "7ed15e080285"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "a9398db10491"
+              },
+              "content": [
+                {
+                  "text": "Klikněte na ",
+                  "type": "text"
+                },
+                {
+                  "text": "+",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " nad seznamem.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a4fd341d1eac"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1536897cdcb1"
+              },
+              "content": [
+                {
+                  "text": "Zvolte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Rozsah",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a podle něj ",
+                  "type": "text"
+                },
+                {
+                  "text": "Pracoviště",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " nebo ",
+                  "type": "text"
+                },
+                {
+                  "text": "Uživatele",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (předvyplní se aktuální). U rozsahu Společnost se zobrazí „Šablona platí pro všechna pracoviště a všechny uživatele společnosti.“",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "73712620be73"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e9ef70133250"
+              },
+              "content": [
+                {
+                  "text": "Vyplňte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kód",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Název",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " metody. Kód musí být jedinečný v rámci rozsahu; stejný kód může mít například šablona pracoviště i osobní šablona.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "10caa3cdc930"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "42d2a6331b6a"
+              },
+              "content": [
+                {
+                  "text": "Vyberte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kód přístroje",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " z číselníku Přístroje (psaním kódu nebo tlačítkem ⌄). ",
+                  "type": "text"
+                },
+                {
+                  "text": "Přístroj",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (název) se doplní sám.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b7af50e31bea"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e705c25e954a"
+              },
+              "content": [
+                {
+                  "text": "V sekci ",
+                  "type": "text"
+                },
+                {
+                  "text": "Klasifikace ČRK",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " přidejte tlačítkem + kódy ČRK.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b74d55de7b81"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b14b02faf3da"
+              },
+              "content": [
+                {
+                  "text": "V sekci ",
+                  "type": "text"
+                },
+                {
+                  "text": "Výkony",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " přidejte výkony a u každého ",
+                  "type": "text"
+                },
+                {
+                  "text": "Poč.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (1 až 99, výchozí 1), případně ",
+                  "type": "text"
+                },
+                {
+                  "text": "Hlav.Dg.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a ",
+                  "type": "text"
+                },
+                {
+                  "text": "Řádk.Dg.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "bfbce0ef7838"
+      },
+      "content": [
+        {
+          "text": "Kód ČRK, výkon a diagnózy se vybírají z číselníků platných k dnešnímu dni; název se doplní sám. Každý kód ČRK a každý výkon smí být v šabloně jen jednou.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1910,
+            "alt": "image-20261214-071742.png",
+            "id": "98f52b41-14ef-49f5-9579-102f416be746",
+            "collection": "contentId-734101505",
+            "type": "file",
+            "localId": "6e98e55c8dc9",
+            "height": 662
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "f044c8167a08"
+      },
+      "content": [
+        {
+          "text": "Uložení",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "8551144cd587"
+      },
+      "content": [
+        {
+          "text": "Šablona se ukládá celá najednou: při výběru jiné šablony, při založení nové, při Aplikovat / Zrušit filtru a při odchodu ze Šablon. Šablonu s chybou nejde opustit; při odchodu ze Šablon se zobrazí „Metoda obsahuje chyby a nebude uložena. Opravdu odejít?“",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "228ca9b0982c"
+      },
+      "content": [
+        {
+          "text": "Uložení neblokují, ale upozorní:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "bb1db3b105a6"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "6141a4e4b235"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "de1e27523015"
+              },
+              "content": [
+                {
+                  "text": "„Vyplňte prosím Kód přístroje – metoda bez přístroje se v žádance nenabízí.“",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "fd49559446c3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "a9a26bf2e27b"
+              },
+              "content": [
+                {
+                  "text": "„Metoda nemá přiřazené výkony.“",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "455e7e495ff8"
+      },
+      "content": [
+        {
+          "text": "Pokud přístroj po změně rozsahu nebo pracoviště šabloně nepasuje, uložení zobrazí „Vybraný přístroj nelze u šablony s tímto rozsahem použít. Vyberte jiný přístroj.“",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "3f6f1effd4ec"
+      },
+      "content": [
+        {
+          "text": "Smazání šablony",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "760199fb700b"
+      },
+      "content": [
+        {
+          "text": "Vyberte šablonu a klikněte na ",
+          "type": "text"
+        },
+        {
+          "text": "−",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Po potvrzení „Opravdu smazat vybraný záznam? Smažou se i navázané výkony.“ se šablona smaže i s kódy ČRK a výkony. Uložené žádanky se nemění, metodu si pamatují. Šablonu společnosti smaže jen Správce.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "d4d8f204d92d"
+      },
+      "content": [
+        {
+          "text": "3. Metody vyšetření v RDG žádance",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "82019e04c635"
+      },
+      "content": [
+        {
+          "text": "V RDG žádance vyberete metodu vyšetření a systém podle její šablony doplní přístroj, kódy Klasifikace ČRK a výkony. Sekce ",
+          "type": "text"
+        },
+        {
+          "text": "Metody vyšetření",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " je v části Vyšetření, pod Poznámkou a nad Expozičními hodnotami.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "f86d147865b6"
+      },
+      "content": [
+        {
+          "text": "Tabulka má sloupce ",
+          "type": "text"
+        },
+        {
+          "text": "Kód metody",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ",
+          "type": "text"
+        },
+        {
+          "text": "Název metody",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ",
+          "type": "text"
+        },
+        {
+          "text": "Počet",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ",
+          "type": "text"
+        },
+        {
+          "text": "Kód přístroje",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " a ",
+          "type": "text"
+        },
+        {
+          "text": "Přístroj",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ". Název metody a Přístroj se doplňují samy.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "d0ed038489f4"
+      },
+      "content": [
+        {
+          "text": "Přidání metody",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "f31aa4ca7a8b",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "62e6114d27ae"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1c227073a435"
+              },
+              "content": [
+                {
+                  "text": "Klikněte na ",
+                  "type": "text"
+                },
+                {
+                  "text": "+",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " v liště tabulky. Přibude prázdný řádek.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "75781808e03d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "1697e5009e80"
+              },
+              "content": [
+                {
+                  "text": "Do buňky ",
+                  "type": "text"
+                },
+                {
+                  "text": "Kód metody",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " začněte psát kód. Našeptávač nabídne až 20 metod podle začátku kódu; vyberte šipkami a Enterem nebo myší. Druhá možnost: tlačítko ",
+                  "type": "text"
+                },
+                {
+                  "text": "⌄",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " otevře okno ",
+                  "type": "text"
+                },
+                {
+                  "text": "Výběr metody",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "6d740519c94b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e371911fbc0a"
+              },
+              "content": [
+                {
+                  "text": "Metoda se přidá až po potvrzení celého kódu. Našeptávač kód sám nedoplňuje: Enter po pouhém začátku kódu zobrazí ",
+                  "type": "text"
+                },
+                {
+                  "text": "„Metoda s kódem „{kód}“ nebyla nalezena. Vyberte metodu tlačítkem ⌄.“",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " a nic nepřidá.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1907,
+            "alt": "image-20261214-072029.png",
+            "id": "2bca89d9-c14d-45c7-bfa0-dfc86ea47be7",
+            "collection": "contentId-734101505",
+            "type": "file",
+            "localId": "537906a1483b",
+            "height": 1013
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "ba20aaf021df"
+      },
+      "content": [
+        {
+          "text": "Okno Výběr metody",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " ukazuje Kód, Název, Kód přístroje, Přístroj, Všechny výkony a kódy ČRK metody (oddělené čárkou). Filtr hledá v Názvu a Přístroji. Metodu vyberete dvojklikem nebo OK.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1833,
+            "alt": "image-20261214-072314.png",
+            "id": "4ceadf9a-f49b-4baa-ad3e-575f520f83a5",
+            "collection": "contentId-734101505",
+            "type": "file",
+            "localId": "a095a18c13bf",
+            "height": 760
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "49c1b537f5cc"
+      },
+      "content": [
+        {
+          "text": "Které metody se nabízejí:",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " šablony společnosti, šablony pracoviště žádanky a osobní šablony přihlášeného uživatele, které mají přístroj (společný nebo pracoviště žádanky). Když pracoviště žádnou takovou šablonu nemá, zobrazí se „Pro toto pracoviště nejsou k dispozici žádné metody. Šablony metod se zakládají v Konfiguraci, Šablony, RDG metody.“ Mají-li dvě šablony stejný kód (různý rozsah), otevře se okno Výběr metody jen s nimi.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "3f62b7f91ad8"
+      },
+      "content": [
+        {
+          "text": "Co se po výběru metody stane",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "c8b45c453951",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "49f8948694f5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b8ad824f732e"
+              },
+              "content": [
+                {
+                  "text": "Žádanka se uloží a do tabulky se vloží metoda s přístrojem ze šablony.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "14d6fe1026c3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "4a8c78ebcbc3"
+              },
+              "content": [
+                {
+                  "text": "Na záložku ",
+                  "type": "text"
+                },
+                {
+                  "text": "Klasifikace ČRK",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " se doplní kódy ČRK šablony. Kód, který v žádance už je, se nezdvojí.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0dc66106fe15"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "2abd7a0607d9"
+              },
+              "content": [
+                {
+                  "text": "Doplní se výkony s dnešním datem: počet = Poč. ze šablony × Počet řádku, diagnózy ze šablony, jinak diagnóza ze žádanky. Když stejný výkon (stejný kód, datum a diagnózy) na žádance už je, jen se mu zvýší počet.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d65350ffe438"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "30459cf0911a"
+              },
+              "content": [
+                {
+                  "text": "Je-li žádanka ve stavu Nová a doplnil se aspoň jeden výkon, žádanka se převezme (stav Přijatá) a při napojení na PACS se zařadí k odeslání.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c97bb43722bc"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "15044d671ea9"
+              },
+              "content": [
+                {
+                  "text": "Zobrazí se záložka Klasifikace ČRK s informací, co se doplnilo. Když některý výkon doplnit nešlo, zobrazí se záložka Výkony s upozorněním. Skrytá sekce Klasifikace se na této žádance sama otevře.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "e633b324efe1"
+      },
+      "content": [
+        {
+          "text": "Výkon se nedoplní, když není na pracovišti nasmlouván, neprojde některým pravidlem vykazování nebo by jeho počet přesáhl 99. Ostatní výkony a kódy ČRK se doplní.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "63fe9a224ecc"
+      },
+      "content": [
+        {
+          "text": "Změny a mazání",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "localId": "1eff28489214"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "87f56fc1ac3f"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "62ed0b2cb92f"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "2c3667d1a7c2"
+                  },
+                  "content": [
+                    {
+                      "text": "Akce",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "47128d811414"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "620ab43d5b8a"
+                  },
+                  "content": [
+                    {
+                      "text": "Jak",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "b21fd1d1ed71"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "0ca76c8c942b"
+                  },
+                  "content": [
+                    {
+                      "text": "Co se stane",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "7be0cf249f30"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "0a359236bff5"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3f9858b94fdc"
+                  },
+                  "content": [
+                    {
+                      "text": "Změna Počtu",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "4bc0efedcdc4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "06290026aafe"
+                  },
+                  "content": [
+                    {
+                      "text": "přepsáním buňky Počet (1 až 99)",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "3b38085899ad"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "4e6ab3dc00e3"
+                  },
+                  "content": [
+                    {
+                      "text": "přepočítají se výkony z této metody; ručně upravené a vyúčtované výkony se nemění",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "88341863134c"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "7bc7ee2e55cb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "40d18ca013d1"
+                  },
+                  "content": [
+                    {
+                      "text": "Změna metody",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "9f0876eb7814"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "aa163cff6426"
+                  },
+                  "content": [
+                    {
+                      "text": "přepsáním kódu nebo tlačítkem ⌄ v řádku",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "64deb505f2cb"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3fd2c733fc39"
+                  },
+                  "content": [
+                    {
+                      "text": "bez dotazu; výkony a ČRK původní metody zůstanou a doplní se nové",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "c5da1dba2516"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "532bf7dfce7d"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "ae361fd1918f"
+                  },
+                  "content": [
+                    {
+                      "text": "Změna přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "da85ef9e828b"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a0b71a99d286"
+                  },
+                  "content": [
+                    {
+                      "text": "výběrem jiného Kódu přístroje",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "b3cc0ac15999"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "5721c66f4311"
+                  },
+                  "content": [
+                    {
+                      "text": "název přístroje se doplní, výkony se nemění",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "b0468a6d7cc2"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "3b5fa9fcddbd"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a2cf36f31528"
+                  },
+                  "content": [
+                    {
+                      "text": "Smazání metody",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "1f67e823bb29"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "fecb29c2d309"
+                  },
+                  "content": [
+                    {
+                      "text": "vybrat řádek a kliknout na ",
+                      "type": "text"
+                    },
+                    {
+                      "text": "−",
+                      "type": "text",
+                      "marks": [
+                        {
+                          "type": "strong"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "fc2875fa3340"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f1a28d65d542"
+                  },
+                  "content": [
+                    {
+                      "text": "bez dotazu se smaže jen řádek; výkony a ČRK zůstanou",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "c581544856d7"
+      },
+      "content": [
+        {
+          "text": "Metodu maže jen tlačítko −. Pozor: při změně metody, která má stejné výkony jako původní, se jejich počet sečte a je potřeba ho opravit ručně na záložce Výkony.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "08237338bf56"
+      },
+      "content": [
+        {
+          "text": "Skrývání sekcí žádanky",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "008bfe34a645"
+      },
+      "content": [
+        {
+          "text": "Sekce Identifikace žadatele, Požadované vyšetření, Klasifikace, Vyšetření, Nález a Metody vyšetření jde skrýt a znovu zobrazit ikonou ",
+          "type": "text"
+        },
+        {
+          "text": "▾ / ▸",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " u nadpisu. Hlavička žádanky se neskrývá.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "73949a597bf0"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a90370ccad9f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "03d6490ac0dc"
+              },
+              "content": [
+                {
+                  "text": "Stav každé sekce si systém pamatuje pro uživatele a použije ho při dalším otevření žádanky.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "aa11ffc0a707"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "eaa685c7f837"
+              },
+              "content": [
+                {
+                  "text": "S Metodami vyšetření se skrývají i Expoziční hodnoty. Skrytá sekce ukazuje počet metod, například „Metody vyšetření (2)“.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "172f86fdbe5c"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8e8b12fc9e99"
+              },
+              "content": [
+                {
+                  "text": "Mezi levou a pravou částí žádanky je posuvník; nastavený poměr šířek se zapamatuje. ",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "2d1e088b5b69"
+      },
+      "content": [
+        {
+          "text": "4. Automatické odeslání RDG nálezu žadateli",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "6342f8b42bef"
+      },
+      "content": [
+        {
+          "text": "Dokončený RDG nález se může žadateli odeslat sám, eZprávou nebo do dočasného úložiště (DÚ). Nastavuje se u žadatele v číselníku spolupracujících lékařů.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "f6e099a88bb1"
+      },
+      "content": [
+        {
+          "text": "Nastavení u spolupracujícího lékaře",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "orderedList",
+      "attrs": {
+        "localId": "1b734fc3bae0",
+        "order": 1
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ae91a4ccb0c3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "ae7eab6f4b20"
+              },
+              "content": [
+                {
+                  "text": "Otevřete ",
+                  "type": "text"
+                },
+                {
+                  "text": "Nástroje → Číselníky → Spolupracující lékaři",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " a kartu lékaře.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "78dac3b78435"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "e478aebf4979"
+              },
+              "content": [
+                {
+                  "text": "Ve skupině ",
+                  "type": "text"
+                },
+                {
+                  "text": "Automatické odesílání RDG nálezu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " (pod Pracoviště radiodiagnostiky) zaškrtněte ",
+                  "type": "text"
+                },
+                {
+                  "text": "eZprávou",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ", ",
+                  "type": "text"
+                },
+                {
+                  "text": "do dočasného úložiště (DÚ)",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " nebo obojí. Vysvětlení je v tooltipu ikony „i“ u nadpisu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8d13dda70601"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "077d870d11a4"
+              },
+              "content": [
+                {
+                  "text": "Kartu uložte.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "3b3c0a8b4bf0"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "78f9041dc5af"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6227e1fb4af0"
+              },
+              "content": [
+                {
+                  "text": "Volba je vidět, jen když má společnost eZprávy nebo DÚ zapnuté. Bez obou se skupina nezobrazí.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "f6482a76d47d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8902255c45ce"
+              },
+              "content": [
+                {
+                  "text": "DÚ jde zaškrtnout jen s vyplněným IČO.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Bez IČO se zobrazí okno „Pro automatické odesílání do dočasného úložiště (DÚ) je potřeba vyplnit IČO.“ a volba zůstane nezaškrtnutá. Smazání IČO zaškrtnutí DÚ zruší.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "300603133dbc"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6735457f3b9c"
+              },
+              "content": [
+                {
+                  "text": "Seznam lékařů má sloupce eZpráva a DÚ.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c1c8c9204b3e"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "363d1b2ced48"
+              },
+              "content": [
+                {
+                  "text": "Odesílají se jen nálezy s datem nálezu ode dne zaškrtnutí kanálu.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Starší žádanky se automaticky neodešlou. Když volbu odškrtnete, uložíte a znovu zaškrtnete, počítá se nový den.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 615,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 615,
+            "alt": "image-20261214-072653.png",
+            "id": "93a1d7e7-e0cd-44fa-aa89-14e32fb69fc8",
+            "collection": "contentId-734101505",
+            "type": "file",
+            "localId": "b9a9e64f916a",
+            "height": 706
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "304afbc53cce"
+      },
+      "content": [
+        {
+          "text": "Kdy se nález odešle",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "cb7d1fc0213e"
+      },
+      "content": [
+        {
+          "text": "Nález se odešle, když jsou splněné všechny podmínky:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "d72935e4975f"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "e5e75cca876b"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "2472228c70be"
+              },
+              "content": [
+                {
+                  "text": "žádanka je ve stavu ",
+                  "type": "text"
+                },
+                {
+                  "text": "Popsaná",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ", má text nálezu, datum nálezu a zaškrtnuté ",
+                  "type": "text"
+                },
+                {
+                  "text": "Nález dokončen",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ",",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "9189ac1a4b38"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "d062ae28fe9e"
+              },
+              "content": [
+                {
+                  "text": "IČP žadatele je mezi aktivními spolupracujícími lékaři pracoviště, které žádanku provádí, a lékař má kanál zaškrtnutý,",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "eafe1f747eb5"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b2e579e8b7ad"
+              },
+              "content": [
+                {
+                  "text": "datum nálezu je stejné nebo pozdější než den zaškrtnutí kanálu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "b5084a78ead2"
+      },
+      "content": [
+        {
+          "text": "Odeslání proběhne po ",
+          "type": "text"
+        },
+        {
+          "text": "uložení",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " detailu žádanky (Uložit, OK, odchod z detailu) nebo po ",
+          "type": "text"
+        },
+        {
+          "text": "elektronickém podpisu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " v detailu či v seznamu žádanek. Odesílá jen pracoviště, které žádanku provádí.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "c664a4f78567"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0e2327036003"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6baab9bc981b"
+              },
+              "content": [
+                {
+                  "text": "Každým kanálem jednou.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Opravený nález se automaticky znovu neodešle; opravu pošlete ručně tlačítkem ",
+                  "type": "text"
+                },
+                {
+                  "text": "Odeslat",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ".",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "a4d70893b050"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "b68fc4d8146c"
+              },
+              "content": [
+                {
+                  "text": "Na podpis se nečeká.",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Do DÚ odejde podepsaný dokument s nálezem, pokud už existuje, jinak PDF z tisku nálezu. Chcete-li do DÚ poslat podepsanou verzi, podepište nález tlačítkem EZD dřív, než ho uložíte.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c6845e68cb40"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "74f7c8c0e015"
+              },
+              "content": [
+                {
+                  "text": "eZpráva má předmět „Žádanka RDG ze dne …“ a v těle text nálezu, stejně jako při ručním odeslání.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "8507d58cb50f"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "f0e333d8b283"
+              },
+              "content": [
+                {
+                  "text": "Uložení tlačítkem stavu odeslání nespustí; nález odejde při dalším uložení nebo odchodu z detailu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "a4f131a06d57"
+      },
+      "content": [
+        {
+          "text": "Co uživatel uvidí",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "fbc8f7086ca6"
+      },
+      "content": [
+        {
+          "text": "Po uložení se zobrazí jedna hláška:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "attrs": {
+        "layout": "default",
+        "localId": "50abb4d71d79"
+      },
+      "content": [
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "e488d79d9197"
+          },
+          "content": [
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "6b3f153762f2"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f4f65c5aba9f"
+                  },
+                  "content": [
+                    {
+                      "text": "Situace",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableHeader",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "8f1e6f3c6b65"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "7ca18926c07b"
+                  },
+                  "content": [
+                    {
+                      "text": "Hláška",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "ead70780249e"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "681460c21605"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "2a597f802f49"
+                  },
+                  "content": [
+                    {
+                      "text": "Odesláno",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "db76d08eab9f"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "825602f1e270"
+                  },
+                  "content": [
+                    {
+                      "text": "Žádanka uložena (stav Popsaná). RDG nález byl automaticky odeslán žadateli: eZprávou, do DÚ.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "c39857f52e1c"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "8e08b237c431"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "d3f8898ffec1"
+                  },
+                  "content": [
+                    {
+                      "text": "Už odesláno dříve",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5fcfe6b5dc3e"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "a583e77cd065"
+                  },
+                  "content": [
+                    {
+                      "text": "… Nález už byl automaticky odeslán – znovu se automaticky neodesílá …",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "4bd49b830115"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "0849f5eebaf4"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "8ab7ea05b927"
+                  },
+                  "content": [
+                    {
+                      "text": "Žadatel nemá nic zaškrtnuté",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "06e3eb4ae54a"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "9ae20b41b19b"
+                  },
+                  "content": [
+                    {
+                      "text": "… Nález nebyl automaticky odeslán – žadatel nemá nastaveno automatické odesílání. Odešlete nález ručně nebo jej vytiskněte.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "6f99aec34e16"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "a8d7edc544b6"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "d01aa4826445"
+                  },
+                  "content": [
+                    {
+                      "text": "Žadatel není mezi spolupracujícími lékaři",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "f287edf19ec2"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "55d3816205d9"
+                  },
+                  "content": [
+                    {
+                      "text": "… žadatel s IČP {icp} není mezi spolupracujícími lékaři pracoviště.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tableRow",
+          "attrs": {
+            "localId": "8971292303a0"
+          },
+          "content": [
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "5c3ef0691c67"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "3774b67e1649"
+                  },
+                  "content": [
+                    {
+                      "text": "Chyba odeslání",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableCell",
+              "attrs": {
+                "colspan": 1,
+                "rowspan": 1,
+                "localId": "ac04c4d3ce38"
+              },
+              "content": [
+                {
+                  "type": "paragraph",
+                  "attrs": {
+                    "localId": "f4759037d7c7"
+                  },
+                  "content": [
+                    {
+                      "text": "Nález nebyl automaticky odeslán {kanálem}: {důvod}. Odeslání se zopakuje při dalším uložení žádanky.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "68a6f42a17cb"
+      },
+      "content": [
+        {
+          "text": "Hláška se nezobrazí, když pracoviště automatické odesílání nepoužívá (žádný lékař nemá kanál zaškrtnutý) nebo když jde o starou žádanku s datem nálezu před dnem zaškrtnutí. Po podpisu se hláška „už odesláno“ nezobrazuje.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "0ed62c3efc48"
+      },
+      "content": [
+        {
+          "text": "5. Časté dotazy",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "97f5cb5bb15f"
+      },
+      "content": [
+        {
+          "text": "Metoda se v žádance nenabízí.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Zkontrolujte, že šablona má přístroj a že je to přístroj společný nebo přístroj pracoviště žádanky. Osobní šablona se nabízí jen svému autorovi, šablona pracoviště jen na daném pracovišti.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "010fa32c13c6"
+      },
+      "content": [
+        {
+          "text": "Výkon se po výběru metody nedoplnil.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Výkon není na pracovišti nasmlouvaný, neprošel pravidlem vykazování nebo by jeho počet přesáhl 99. Důvod je v upozornění na záložce Výkony.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "2fffd2e2c202"
+      },
+      "content": [
+        {
+          "text": "Po smazání metody zůstaly výkony.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Tak to má být. Smazání i změna metody výkony a Klasifikaci ČRK nemažou; nepotřebné výkony smažte na záložce Výkony.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "541acd1c270e"
+      },
+      "content": [
+        {
+          "text": "Nejde smazat přístroj.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Přístroj je použitý v šablonách RDG metod. Nejdřív smažte tyto metody v Nástroje → Šablony → RDG metody.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "6ecbd7be1c34"
+      },
+      "content": [
+        {
+          "text": "Nejde upravit společný přístroj nebo šablonu s rozsahem Společnost.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Společné záznamy se spravují jen v modulu Správce.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "319bc3549347"
+      },
+      "content": [
+        {
+          "text": "Nález se žadateli neodeslal.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Zkontrolujte, že žadatel je mezi aktivními spolupracujícími lékaři pracoviště a má kanál zaškrtnutý, že nález je dokončený a že datum nálezu není starší než den zaškrtnutí kanálu. Pro DÚ musí mít lékař vyplněné IČO.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3ce9f6213c74"
+      },
+      "content": [
+        {
+          "text": "Po opravě nálezu má žadatel starou verzi.",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " Automaticky se každým kanálem odesílá jen jednou. Opravu pošlete ručně tlačítkem Odeslat.",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

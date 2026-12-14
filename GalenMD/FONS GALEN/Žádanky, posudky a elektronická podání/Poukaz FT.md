@@ -1,7 +1,7 @@
 ---
 title: "Poukaz FT"
-version: 4
-updated_at: 2026-12-07
+version: 5
+updated_at: 2026-12-14
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/61440018
 ---
 
@@ -31,33 +31,32 @@ Ikona *Poukazy FT* v hlavním panelu modulu *Ordinace*je dostupná i bez výběr
 
 Okno s evidovanými poukazy obsahuje základní filtrace (v levé části) a seznam již evidovaných poukazů (v pravé části).
 
-![image-20261020-121657.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20261020-121657.png>)
+![image-20261214-153510.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20261214-153510.png>)
 
 ## **Vytváření poukazu**
 
 Do vytvářeného poukazu se nakopírují základní identifikační údaje z kartotéky. Dále je nutné zadat několik povinných informací, které jsou ve formuláři označeny červenou hvězdičkou. Zejména se jedná o:
 
 - Přiřazen na prac.:  pracoviště (odr. 902), na které je poukaz FT přiřazen a bude terapii realizovat
-
-- Platnost poukazu do: Výchozí hodnota se vypočítá jako datum vystavení + *Výchozí platnost poukazu,*kterou si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
-
+- Typ dokumentace je přednastaven na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.
 - Počet návštěv: návštěvy, během kterých mají být předepsané výkony realizovány, výchozí hodnotu si pracoviště nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+- Vystaven: datum vystavení poukazu lékařem
+- Evidováno k: datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.
 - Zahájení terapie do: vypočítá se jako datum vystavení + *Výchozí doba do zahájení a* udává datum, do kterého musí být proveden a vykázán výkon na daný poukaz, výchozí počet dní si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+
+- Platnost do: Výchozí hodnota se vypočítá jako datum vystavení + *Výchozí platnost poukazu,*kterou si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+- Identifikátor eŽádanky – vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola *Změny vykazování od 1. 1. 2027* na stránce Vyúčtování.
 
 - Požadovaná adresa poskytování péče: vyplňuje se v případě, že se jedná o domácí péči, jinak je možné ponechat prázdné
 
 - Informace o předepisujícím lékaři (zejména IČP a odbornost) - výběr z číselníku
 
 - Diagnóza
-- Evidováno k: datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.
-
-Pole Typ dokumentace je přednastaveno na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.
-
-**Identifikátor eŽádanky** – vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola *Změny vykazování od 1. 1. 2027* na stránce Vyúčtování.
+-
 
 U některých polí (např. adresa, předepisující lékař, …) je možné využít informace z navázaných objektů. K tomu slouží ikona černého trojúhelníku vedle příslušného pole.
 
-![image-20250701-084356.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20250701-084356.png>)
+![image-20261214-153712.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20261214-153712.png>)
 Dále je zapotřebí vyplnit seznam požadovaných výkonů. K tomu slouží editovatelná tabulka ve spodní části dialogu.
 
 ![image-20250701-084420.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20250701-084420.png>)
