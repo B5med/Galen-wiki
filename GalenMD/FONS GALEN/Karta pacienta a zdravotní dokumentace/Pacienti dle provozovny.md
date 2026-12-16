@@ -1,7 +1,7 @@
 ---
 title: "Pacienti dle provozovny"
-version: 3
-updated_at: 2026-03-03
+version: 4
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/108757007
 ---
 
@@ -76,7 +76,7 @@ V kartotéce je položka „Zobrazit jen provozovnu“ a výběr ze seznamu pr
 
 V seznamu je dostupná také volba „Nepřiřazení“. Po jejím zvolení se zobrazí pacienti, kteří nejsou přiřazeni k žádné provozovně.
 
-![image-20250901-075149.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20250901-075149.png>)
+![image-20261215-112152.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20261215-112152.png>)
 V kartotéce je možné přiřazovat/vyřazovat pacienty k provozovně a to následujícím způsobem:
 
 **Přiřazení**
@@ -114,14 +114,14 @@ Po kliknutí na tlačítko je uživatel přesměrován do karty pacienta, kde m�
 
 Na kartě pacienta je vidět aktuálně přiřazená provozovna. Provozovny lze na kartě pacienta přiřazovat nebo vyřazovat.
 
-![image-20250901-075238.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20250901-075238.png>)
+![image-20261215-112417.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20261215-112417.png>)
 Přiřazení pacienta je za pomocí tlačítka Přiřadit k provozovně a vyřazení tlačítkem Vyřadit z provozovny. Postup pro přiřazení/vyřazení je stejný, jako je v kartotéce.
 
 ## Dashboard
 
 V dashbordu lze zobrazovat data dle provozovny. Jako výchozí je zobrazena provozovna definovaná v uživatelském nastavení. Provozovny lze přepínat výběrem ze seznamu provozoven v položce „Zobrazit jen provozovnu“.
 
-![image-20250901-075304.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20250901-075304.png>)
+![image-20261215-124647.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20261215-124647.png>)
 
 ## Recepce
 
@@ -129,7 +129,7 @@ V dashbordu lze zobrazovat data dle provozovny. Jako výchozí je zobrazena pr
 
 V recepci v informacích o pacientovi je vidět položka „Přiřazen k provozovně:“ včetně názvu provozovny. Pokud pacient není přidělen k žádné provozovně, položka se nezobrazuje.
 
-![image-20250901-075327.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20250901-075327.png>)
+![image-20261215-125131.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Pacienti dle provozovny/assets/image-20261215-125131.png>)
 
 ## Nastavení kalendáře pro provozovnu
 

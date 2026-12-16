@@ -1,7 +1,7 @@
 ---
 title: "Zkratky a formátování v dekurzu"
-version: 5
-updated_at: 2026-07-07
+version: 6
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/53444609
 ---
 
@@ -18,7 +18,7 @@ Výchozí způsob zápisu nového záznamu (formátovaný text, nebo prostý tex
 ![image-20260707-095304.png](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Zkratky a formátování v dekurzu/assets/image-20260707-095304.png>)
 Ikona „Formátovat text" pro ruční přepnutí formátování je dostupná vždy, bez ohledu na stav této volby – uživatel si tedy může formát kdykoliv změnit i u záznamu, který byl založen s jiným výchozím nastavením.
 
-![](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Zkratky a formátování v dekurzu/assets/image-20250623-081804.png>)
+![image-20261215-133048.png](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Zkratky a formátování v dekurzu/assets/image-20261215-133048.png>)
 Po kliknutí na ikonu „Formátovat text" se zobrazí panel ikon pro formátování textu pomocí něhož bude možné v editačním poli upravovat formát textu stejným způsobem jako v lékařské zprávě.
 
-![](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Zkratky a formátování v dekurzu/assets/image-20250623-081821.png>)
+![image-20261215-133129.png](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Zkratky a formátování v dekurzu/assets/image-20261215-133129.png>)

@@ -1,7 +1,7 @@
 ---
 title: "Externí přístup"
-version: 3
-updated_at: 2026-10-01
+version: 4
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/616202241
 ---
 
@@ -15,7 +15,7 @@ Správce -> Správa organizace -> Agendy -> Externí přístup
 
 Pokud přístup není ještě vytvořen, tak se může vytvořit nový přes tlačítko, popřípadě upravit existující. Pokud by měl někdo pod jedním počítačem registrováno více portů. Tak se vždy bere ten první vytvořený v databázi.
 
-![image-20260313-093618.png](<../../../pages/FONS GALEN/Správce a nastavení/Externí přístup/assets/9cc991ba-c289-44aa-97f8-4df31a1ba848>)
+![image-20261215-095639.png](<../../../pages/FONS GALEN/Správce a nastavení/Externí přístup/assets/image-20261215-095639.png>)
 Při vytváření je potřeba definovat počítač, nastavit port (je potřeba zvolit takový, který není ještě používán v rámci *Windows*) a zvolit typy přístupu, které budou zpřístupněny.
 
 ![image-20260313-120549.png](<../../../pages/FONS GALEN/Správce a nastavení/Externí přístup/assets/27f09fe1-b29b-4d5e-94c8-7534b1fb3e5c>)

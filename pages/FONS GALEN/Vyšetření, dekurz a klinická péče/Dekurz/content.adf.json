@@ -2,7 +2,10 @@
   "type": "doc",
   "content": [
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "attrs": {
+        "localId": "3a3d90903eee"
+      }
     },
     {
       "type": "mediaSingle",
@@ -20,6 +23,7 @@
             "id": "6517f7fe-d681-436c-a8dd-27fb6a6a85c9",
             "collection": "contentId-52690949",
             "type": "file",
+            "localId": "dd1105b223a5",
             "height": 43
           }
         }
@@ -27,6 +31,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "eaf4d74d46bc"
+      },
       "content": [
         {
           "text": "Pro vytvoření zápisu v dekurzu u vybraného pacienta v kartotéce klikneme na dolní liště na tlačítko Dekurz nebo lze v kartotéce dvojklikem nad kartou pacienta.  ",
@@ -36,6 +43,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "52355924fa17"
+      },
       "content": [
         {
           "text": "U pacientů, kteří již v ordinaci byli a mají v dekurzu záznam, je pod nápisem Dekurz uvedeno datum poslední návštěvy.",
@@ -45,6 +55,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "256c50309db7"
+      },
       "content": [
         {
           "text": "Dekurz:",
@@ -56,25 +69,29 @@
       "type": "mediaSingle",
       "attrs": {
         "layout": "center",
-        "width": 481,
+        "width": 640,
         "widthType": "pixel"
       },
       "content": [
         {
           "type": "media",
           "attrs": {
-            "width": 481,
-            "alt": "image-20250623-081508.png",
-            "id": "61257e83-3659-43b1-888b-5eca8c39ba3a",
+            "width": 640,
+            "alt": "image-20261215-132833.png",
+            "id": "8a09fe3a-59de-41ec-9bd3-ef344641ddd8",
             "collection": "contentId-52690949",
             "type": "file",
-            "height": 75
+            "localId": "82e03247ce30",
+            "height": 100
           }
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d4498048ab15"
+      },
       "content": [
         {
           "text": "Dekurz je zobrazen jako nekonečný papír, po záznamech se dá rolovat. Poslední záznam je dole. Okno dekurzu je rozdělené na dvě části. Do levé části se pod datum a volitelně diagnózy píše vlastní text dekurzu, v pravé části se zobrazují formuláře, jako je např. medikace, žádanky, neschopenky apod.",
@@ -84,6 +101,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "0703377f44f6"
+      },
       "content": [
         {
           "text": "Rozdělení dekurzu",
@@ -98,6 +118,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "bc329cfbbb08"
+      },
       "content": [
         {
           "text": "Dekurz je možné rozdělit na několik návštěv. Kliknutím na pravé tlačítko myši na řádek s dátumem návštěvy lze vytvořit další návštěvu.  ",
@@ -121,6 +144,7 @@
             "id": "fab4f97d-1990-41bf-bfcc-e3d8452e1223",
             "collection": "contentId-52690949",
             "type": "file",
+            "localId": "5b2b4989cf58",
             "height": 23
           }
         }
@@ -128,18 +152,24 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "0623e1148adf"
+      },
       "content": [
         {
-          "text": "Lze vytvořit pouze 1 dekurz typu Kurativa a 1 dekurz typu PLS pro každé zaměstnání zvlášť. Aktivní je vždy pouze jeden dekurz, na který se vytváří a ukladají medikace, formuláře, eNeschopenka, laboratorní výsledky, atp. rovnakého typu dokumentace, který je na dekurzu.",
+          "text": "Lze vytvořit pouze 1 dekurz typu Kurativa a 1 dekurz typu PLS pro každé zaměstnání zvlášť. Aktivní je vždy pouze jeden dekurz, na který se vytváří a ukládají medikace, formuláře, eNeschopenka, laboratorní výsledky, atp. stejného typu dokumentace, který je na dekurzu.",
           "type": "text"
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6f28f38a26cf"
+      },
       "content": [
         {
-          "text": "Pokud je přidán další dekurz, predchozí se „uzavře“ a stává se neaktivním, ale je možné jej opět, přes pravé tlačítko myši, aktivovat. Při existenci více typů dekurzů je možné zvolit, který dekurz se má vytisknout.",
+          "text": "Pokud je přidán další dekurz, předchozí se „uzavře“ a stává se neaktivním, ale je možné jej opět, přes pravé tlačítko myši, aktivovat. Při existenci více typů dekurzů je možné zvolit, který dekurz se má vytisknout.",
           "type": "text"
         }
       ]
@@ -148,25 +178,29 @@
       "type": "mediaSingle",
       "attrs": {
         "layout": "center",
-        "width": 364,
+        "width": 640,
         "widthType": "pixel"
       },
       "content": [
         {
           "type": "media",
           "attrs": {
-            "width": 364,
-            "alt": "image-20250623-081548.png",
-            "id": "8d01e272-5f19-4608-9e09-f767e569eea5",
+            "width": 640,
+            "alt": "image-20261215-132924.png",
+            "id": "db029628-5a7b-4546-9f18-329ab1a5595b",
             "collection": "contentId-52690949",
             "type": "file",
-            "height": 144
+            "localId": "914b73ca7d43",
+            "height": 253
           }
         }
       ]
     },
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "attrs": {
+        "localId": "6cb64646ab26"
+      }
     }
   ],
   "version": 1

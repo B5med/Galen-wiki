@@ -1,7 +1,7 @@
 ---
 title: "Registrace a evidence pacienta na pracovištích"
-version: 2
-updated_at: 2026-09-10
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/584220674
 ---
 
@@ -53,4 +53,4 @@ V kartotéce pacienta se v pravém panelu zobrazí:
 
 Díky tomu má recepce rychlejší a přesnější přehled o tom, ke kterému konkrétnímu lékaři/pracovišti pacienta objednat, a to i na pracovištích s více lékaři stejné odbornosti (např. více gynekologů).
 
-![image-20260910-130917.png](<../../../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Pracoviště/UI konfigurace/Info panel pacienta/Registrace a evidence pacienta na pracovištích/assets/image-20260910-130917.png>)
+![image-20261215-084813.png](<../../../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Pracoviště/UI konfigurace/Info panel pacienta/Registrace a evidence pacienta na pracovištích/assets/image-20261215-084813.png>)

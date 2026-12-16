@@ -1,7 +1,7 @@
 ---
 title: "UI konfigurace"
-version: 4
-updated_at: 2025-12-10
+version: 5
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/191037441
 ---
 
@@ -9,7 +9,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/191037441
 
 Pokud se postavíme na IČP (příklad Demo Dětská ordin...) rozbalí se nám pravý sloupec s tlačítkem UI konfigurace.
 
-![image-20250618-112643.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Pracoviště/UI konfigurace/assets/image-20250618-112643.png>)
+![image-20261215-084538.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Pracoviště/UI konfigurace/assets/image-20261215-084538.png>)
 
 ![image-20250618-112654.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Pracoviště/UI konfigurace/assets/image-20250618-112654.png>)
 

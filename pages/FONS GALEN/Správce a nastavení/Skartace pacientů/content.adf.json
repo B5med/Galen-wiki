@@ -29,7 +29,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "54cdf3ce914f"
       },
       "content": [
         {
@@ -45,6 +46,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "aff2c4c28649"
+      },
       "content": [
         {
           "text": "Skartace ve FONS Galen je řešena formou pseudonymizací osobních údajů pacientů uchovávaných v databázi. Systém zároveň zajišťuje logování provedených pseudonymizací.  ",
@@ -54,6 +58,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "594f425b6821"
+      },
       "content": [
         {
           "text": "Princip generování identity",
@@ -72,6 +79,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9ee72c7d374c"
+      },
       "content": [
         {
           "text": "Princip generování identity se odvíjí dle toho, zda je skartována dokumentace za pracoviště nebo za celou společnost a zda se skartuje celá dokumentace nebo dokumentace typu kurativa nebo PLS. ",
@@ -81,6 +91,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "428de53e100f"
+      },
       "content": [
         {
           "text": "Při skartaci za jedno pracoviště nebo pro jednotlivé typy dokumentace - je vygenerována zcela nová identita, na kterou je převázána dokumentace pacienta vzniklá na pracovišti nebo jednotlivý typ dokumentace, pro které provádíme skartaci. ",
@@ -90,6 +103,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "20d672821be4"
+      },
       "content": [
         {
           "text": "Kontrola: Systém zkontroluje, jestli pro skartovaného pacienta existuje dokumentace na jiném pracovišti nebo jiný typ dokumentace. Pokud taková dokumentace neexistuje, nevytváří se nová identita, ale pacient se rovnou přepisuje, tzn. skartace je realizována jako za všechna pracoviště. ",
@@ -99,6 +115,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8a5fc8b76683"
+      },
       "content": [
         {
           "text": "Při skartaci celé společnosti (za všechna pracoviště) a celé dokumentace – je vygenerována nová identita, kterou jsou přepsány údaje pacienta. ",
@@ -108,6 +127,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "11fce7464e04"
+      },
       "content": [
         {
           "text": "Při procesu skartování je každému pacientovi vygenerováno GUID číslo, toto číslo je uloženo do čísla pojištěnce a zároveň je použito u přepisu položek. ",
@@ -118,7 +140,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "b07c204d6e66"
       },
       "content": [
         {
@@ -134,6 +157,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3024f403560b"
+      },
       "content": [
         {
           "text": "Obrazovka Pacienti navržení ke skartaci slouží k vytvoření seznamu pacientů, kteří mají být skartováni. Obrazovka se skládá z lišty se záložkami (Návrhy, Záznamy, Skartovat, Tisk), ovládacích tlačítek, filtru a tabulky pacientů navržených ke skartaci. ",
@@ -143,6 +169,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a343a5e79533"
+      },
       "content": [
         {
           "text": "Záložky (tlačítka)",
@@ -161,12 +190,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "c6833bfeba8d"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "14eb3a504102"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "207acad70c9a"
+              },
               "content": [
                 {
                   "text": "Návrhy – tlačítko slouží k zobrazení obrazovky Pacienti navržení ke skartaci ",
@@ -178,9 +216,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "a86be6ff003a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "4f8e73ee0d44"
+              },
               "content": [
                 {
                   "text": "Záznamy - tlačítko slouží k zobrazení obrazovky Záznamy o skartaci (logy skartace) ",
@@ -192,9 +236,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "6c40b2f5f841"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "f051534d243f"
+              },
               "content": [
                 {
                   "text": "Skartovat – tlačítko slouží ke skartaci vybraných záznamů z tabulky pacientů navržených ke skartaci ",
@@ -206,9 +256,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "4f56f97e0a75"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "8b28fb1708bc"
+              },
               "content": [
                 {
                   "text": "Tisk – tlačítko slouží k vytištění tabulky navržených záznamů ke skartaci. ",
@@ -222,6 +278,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "5b8d6d9b132f"
+      },
       "content": [
         {
           "text": "Ovládací tlačítka",
@@ -240,6 +299,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "eec33cd42a44"
+      },
       "content": [
         {
           "text": "Generovat – tlačítko slouží k hromadnému vygenerování pacientů navržených ke skartaci za určitých podmínek, např. vygenerování pacientů bez dokumentace ",
@@ -249,6 +311,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "b71e824b1177"
+      },
       "content": [
         {
           "text": "Importovat – tlačítko slouží k importu souboru se seznamem pacientů navržených ke skartaci ",
@@ -258,6 +323,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9579df6c92ff"
+      },
       "content": [
         {
           "text": "Plus – tlačítko slouží pro přidání nového pacienta do tabulky pacientů navržených ke skartaci ",
@@ -267,6 +335,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "5aa58cff8631"
+      },
       "content": [
         {
           "text": "Mínus – tlačítko slouží pro smazání vybraného pacienta z tabulky pacientů navržených ke skartaci ",
@@ -276,6 +347,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d25d2bc84755"
+      },
       "content": [
         {
           "text": "Filtr",
@@ -294,6 +368,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "cfbb19c90529"
+      },
       "content": [
         {
           "text": "Umožňuje vyhledávat v seznamu pacientů navržených ke skartaci za pomocí: ",
@@ -303,12 +380,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "2c2910d33093"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "fb86494e68fb"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "05a0a7e7708b"
+              },
               "content": [
                 {
                   "text": "Pracoviště ",
@@ -320,9 +406,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "7d6f1b33e15b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b41658bb84b8"
+              },
               "content": [
                 {
                   "text": "Pacient – lze vyhledávat dle jména, příjmení, čísla pojištěnce ",
@@ -336,6 +428,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8e7ef4e4b052"
+      },
       "content": [
         {
           "text": "Do filtru lze zadat jen část textu (např. 92) a stisknout tlačítko ",
@@ -358,6 +453,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "868152e37ae2"
+      },
       "content": [
         {
           "text": " Pro potvrzení filtru slouží tlačítko ",
@@ -393,6 +491,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8f7979ef2387"
+      },
       "content": [
         {
           "text": "Tabulka ",
@@ -411,12 +512,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "569ee8248e65"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "45e7d2b93c9a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2cb83c21faa3"
+              },
               "content": [
                 {
                   "text": "Checkbox – slouží k výběru pacienta a jeho následné skartaci za pomocí tlačítka Skartovat ",
@@ -428,9 +538,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "359f9662688a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b3ed23b45100"
+              },
               "content": [
                 {
                   "text": "Příjmení ",
@@ -442,9 +558,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "0e91ac99b45f"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a390ed7bea41"
+              },
               "content": [
                 {
                   "text": "Jméno ",
@@ -456,9 +578,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "062612513f7e"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2611ca87e79c"
+              },
               "content": [
                 {
                   "text": "Č. pojištěnce ",
@@ -470,9 +598,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "26f120d6655e"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "59eabde3833d"
+              },
               "content": [
                 {
                   "text": "Pracoviště – pracoviště, pro které bude provedena skartace pacienta ",
@@ -484,9 +618,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "68a240256542"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "93bab441a987"
+              },
               "content": [
                 {
                   "text": "Pozn.: Pokud není pracoviště vyplněno, skartace bude provedena za všechna pracoviště. ",
@@ -498,9 +638,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "81c4e78d9260"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "84d1d55c9d78"
+              },
               "content": [
                 {
                   "text": "Skartovat ",
@@ -512,9 +658,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "b1c4d124c45f"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "3d92eebeea50"
+              },
               "content": [
                 {
                   "text": "Typ dokumentace ",
@@ -526,9 +678,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "035bb6be6dd5"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "c5ebf54c6a1d"
+              },
               "content": [
                 {
                   "text": "Poznámka ",
@@ -542,6 +700,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "fe864a5652c1"
+      },
       "content": [
         {
           "text": "Dokumentace navržená ke skartaci: ",
@@ -560,18 +721,22 @@
         {
           "type": "media",
           "attrs": {
-            "width": 1142,
-            "alt": "image-20250701-082652.png",
-            "id": "40389c45-520b-44c8-b878-3a6b1f5bb1e6",
+            "width": 1024,
+            "alt": "image-20261215-094929.png",
+            "id": "c17ac9d8-0a08-496f-9c42-24c4a8ffa0f5",
             "collection": "contentId-61079557",
             "type": "file",
-            "height": 131
+            "localId": "d32b0866e22b",
+            "height": 117
           }
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c8d838235c9e"
+      },
       "content": [
         {
           "text": "Obrazovka Záznamy o skartaci",
@@ -590,6 +755,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3cc07cbc6307"
+      },
       "content": [
         {
           "text": "Záložky",
@@ -608,12 +776,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "3b09bdeb7fa0"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f6c65c658056"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ef734f1791e0"
+              },
               "content": [
                 {
                   "text": "Návrhy – tlačítko slouží k zobrazení obrazovky Pacienti navržení ke skartaci ",
@@ -625,9 +802,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5f79d3116552"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2334215ff091"
+              },
               "content": [
                 {
                   "text": "Záznamy - tlačítko slouží k zobrazení obrazovky Záznamy o skartaci (logy skartace) ",
@@ -641,6 +824,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4115ee220540"
+      },
       "content": [
         {
           "text": "Filtr",
@@ -659,6 +845,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9e036e78cfc2"
+      },
       "content": [
         {
           "text": "Umožňuje vyhledávat v záznamech o skartaci za pomocí: ",
@@ -668,6 +857,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "53c8b72cca3a"
+      },
       "content": [
         {
           "text": "Pacient – lze vyhledávat dle jména, příjmení, čísla pojištěnce ",
@@ -677,6 +869,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "24e15d665b03"
+      },
       "content": [
         {
           "text": "Do filtru lze zadat jen část textu (např. 92) a stisknout tlačítko aplikovat. Systém v takové případě vyhledá pacienty s číslem pojištěnce začínajícím na 92.  ",
@@ -686,12 +881,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "b18d76978729"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "481b9f1c619a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "6d87972f8e64"
+              },
               "content": [
                 {
                   "text": "Pracoviště ",
@@ -703,9 +907,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "bcf049d78a51"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "9b6842c80f2c"
+              },
               "content": [
                 {
                   "text": "Uživatel ",
@@ -717,9 +927,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "cb9acd40e9f7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a7949a8532ce"
+              },
               "content": [
                 {
                   "text": "Datum ",
@@ -733,6 +949,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9d7182bc778e"
+      },
       "content": [
         {
           "text": "Pro potvrzení filtru slouží tlačítko ",
@@ -768,6 +987,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4850435f7075"
+      },
       "content": [
         {
           "text": "Tabulka ",
@@ -786,12 +1008,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "7befdb8d1bb9"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "8936d36d8e53"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "17f7621a8ddf"
+              },
               "content": [
                 {
                   "text": "Datum – datum, kdy byl záznam skartován ",
@@ -803,9 +1034,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "de338470ae0a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "78263b31c9d7"
+              },
               "content": [
                 {
                   "text": "Příjmení ",
@@ -817,9 +1054,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "42f183cf140a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "004822699313"
+              },
               "content": [
                 {
                   "text": "Jméno ",
@@ -831,9 +1074,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "e627bdd3d5c7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ce343d12d8f8"
+              },
               "content": [
                 {
                   "text": "Číslo pojištěnce ",
@@ -845,9 +1094,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "541603ebaba4"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bf2dfa3ee5b4"
+              },
               "content": [
                 {
                   "text": "Pracoviště – pracoviště, pro které byla provedena skartace ",
@@ -859,9 +1114,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "a67e98f5b346"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ed7e89d916b8"
+              },
               "content": [
                 {
                   "text": "Pozn.: Pokud není pracoviště vyplněno, skartace byla provedena za všechna pracoviště. ",
@@ -873,9 +1134,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "33c75537b67b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "f7df62f6b3bd"
+              },
               "content": [
                 {
                   "text": "Uživatel – uživatel, který skartaci provedl ",
@@ -889,6 +1156,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "e6edf0ba2905"
+      },
       "content": [
         {
           "text": "Poznámka ",
@@ -908,10 +1178,11 @@
           "type": "media",
           "attrs": {
             "width": 965,
-            "alt": "image-20250701-082727.png",
-            "id": "d9aa7b5c-529d-4de6-9c32-002150f31afc",
+            "alt": "image-20261215-095227.png",
+            "id": "c163a469-da96-4f39-aa93-23c7639e3631",
             "collection": "contentId-61079557",
             "type": "file",
+            "localId": "b2736f250153",
             "height": 107
           }
         }
@@ -920,7 +1191,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "1916ea8a7d18"
       },
       "content": [
         {
@@ -936,12 +1208,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "6b851d6bf2c4"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "3275b9662220"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "c3aab3b9493f"
+              },
               "content": [
                 {
                   "text": "Modul Správce lze zapnout: ",
@@ -953,9 +1234,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "80316dba21f6"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b154a8964a6e"
+              },
               "content": [
                 {
                   "text": "Přihlášení do FONS Galen ",
@@ -967,9 +1254,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "73cef490b6d1"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "560fa8389a12"
+              },
               "content": [
                 {
                   "text": "Zvolit modul Správce ",
@@ -981,9 +1274,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "cb70973fe82b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "940360e0c213"
+              },
               "content": [
                 {
                   "text": "Zvolit modul Správa organizace ",
@@ -995,9 +1294,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "4ad08eb22463"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "05540070431c"
+              },
               "content": [
                 {
                   "text": "Přejít na záložku Uživatelé ",
@@ -1009,9 +1314,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "269b4a5b2d45"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2d1ca0776016"
+              },
               "content": [
                 {
                   "text": "Vyhledat ze seznamu uživatele, kterému má být zapnut modul Skartace, a otevřít jeho detail. ",
@@ -1023,9 +1334,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "6c88d0084429"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "7d5e4a224016"
+              },
               "content": [
                 {
                   "text": "V části Dostupnost modulů zatrhnout možnost Skartace. ",
@@ -1037,9 +1354,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "e3a0e1b63026"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "1f23ed1effd9"
+              },
               "content": [
                 {
                   "text": "Změny potvrdit tlačítkem ",
@@ -1066,6 +1389,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c467d0ad12af"
+      },
       "content": [
         {
           "text": "Postup vypnutí modulu správce je obdobný, jen v bodě 6 je možnost Skartace odtrhnuta. ",
@@ -1075,6 +1401,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "fa327f6fc4ce"
+      },
       "content": [
         {
           "text": "Přidat pacienta na seznam navržené dokumentace se skartaci",
@@ -1093,6 +1422,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a267957cba8e"
+      },
       "content": [
         {
           "text": "Postup:",
@@ -1111,12 +1443,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "8939f21ff572"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "8e7b2f247be5"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "4551c0b2132b"
+              },
               "content": [
                 {
                   "text": "Stisknout tlačítko ",
@@ -1141,9 +1482,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "3fa16c8a593c"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "c2d72580f24d"
+              },
               "content": [
                 {
                   "text": "Po stisku tlačítka se zobrazí okno Nový návrh ke skartaci.",
@@ -1171,6 +1518,7 @@
             "id": "5c217f5c-ce80-4cce-a006-6649f5dd68f4",
             "collection": "contentId-61079557",
             "type": "file",
+            "localId": "67d8ab2266b4",
             "height": 482
           }
         }
@@ -1178,12 +1526,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "e9ec658438f4"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2d3ea1b0c5d6"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "98cdd7fed753"
+              },
               "content": [
                 {
                   "text": "Vyplnit číslo pojištěnce a výběr potvrdit tlačítkem ",
@@ -1208,9 +1565,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f6cbf7a5222a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "3254806bd271"
+              },
               "content": [
                 {
                   "text": "Při správném zadání údajů se doplní Jméno a Příjmení pacienta. ",
@@ -1222,9 +1585,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "33ba65a0cf9c"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "c87d9a83420a"
+              },
               "content": [
                 {
                   "text": "Rozkliknout šipku směřující dolů a vybrat, co má být skartováno – Vše nebo Dle lhůty. ",
@@ -1236,9 +1605,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "479853959de7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ffdcf955ca17"
+              },
               "content": [
                 {
                   "text": "Rozkliknout šipku směřující dolů a vybrat typ dokumentace, pro které má být skartace provedena. ",
@@ -1250,9 +1625,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "bab61a4e9213"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "77c80fa117b4"
+              },
               "content": [
                 {
                   "text": "Rozkliknout šipku směřující dolů a vyhledat pracoviště, pro které má být skartace provedena. ",
@@ -1264,9 +1645,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "7c026de8feef"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "7d34d21fe2c5"
+              },
               "content": [
                 {
                   "text": "Pokud nevyberete žádnou možnost, bude skartace provedena pro všechna pracoviště. ",
@@ -1278,9 +1665,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ff07b58eea19"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2249c432254f"
+              },
               "content": [
                 {
                   "text": "Vyplnit poznámku ke skartaci (není nutná). ",
@@ -1292,9 +1685,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "65d64bad60d6"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a856db936c57"
+              },
               "content": [
                 {
                   "text": "Výběr potvrdit tlačítkem ",
@@ -1321,6 +1720,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "e306d9f45d7c"
+      },
       "content": [
         {
           "text": "Po potvrzení lze pacienta dohledat v seznamu dokumentace navržené ke skartaci. ",
@@ -1330,6 +1732,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "7918a7b6da80"
+      },
       "content": [
         {
           "text": "Skartovat pacienty lze z obrazovky Pacienti navržení ke skartaci. ",
@@ -1339,6 +1744,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "93145d1a9172"
+      },
       "content": [
         {
           "text": "Postup:",
@@ -1357,12 +1765,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "d21beb80990a"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "3dac03b6ff95"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "d2a26bb221af"
+              },
               "content": [
                 {
                   "text": "Vybrat pacienty ke skartaci zatržením checkboxu v tabulce vedle příjmení pacienta. ",
@@ -1374,9 +1791,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "fdcdeaab2bf9"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "4941188c8e58"
+              },
               "content": [
                 {
                   "text": "Pro výběr všech pacientů z tabulky lze zatrhnout checkbox v záhlaví tabulky. ",
@@ -1388,9 +1811,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "eee8ea4e45d6"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e560f9f54a77"
+              },
               "content": [
                 {
                   "text": "Stisknout tlačítko ",
@@ -1415,9 +1844,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "4d1b34153dcf"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2cdd6cf4d4cc"
+              },
               "content": [
                 {
                   "text": "Po stisku tlačítka se zobrazí okno Skartovat vybranou dokumentaci. ",
@@ -1445,6 +1880,7 @@
             "id": "5cb5ebb3-a882-4994-a5d7-0c794add2011",
             "collection": "contentId-61079557",
             "type": "file",
+            "localId": "5b6e77733d81",
             "height": 482
           }
         }
@@ -1452,12 +1888,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "40a3f9466174"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "c40e4718b882"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "0b3b28322ead"
+              },
               "content": [
                 {
                   "text": "Samotný proces skartace spustit tlačítkem ",
@@ -1482,9 +1927,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "6f90c6d0d192"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "53cdc6f08001"
+              },
               "content": [
                 {
                   "text": "Potvrdit tlačítkem ",
@@ -1509,9 +1960,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "9507495850ae"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "124cb31832cc"
+              },
               "content": [
                 {
                   "text": "Po skončení procesu skartace zavřít okno tlačítkem ",
@@ -1538,6 +1995,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "e2996c8a02c2"
+      },
       "content": [
         {
           "text": "Uložení do souboru a načtení ze souboru se používá zejména při postupné skartaci za jednotlivá pracoviště pro zachování vazby mezi identitami.  ",
@@ -1547,6 +2007,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6b96ec7298a6"
+      },
       "content": [
         {
           "text": "Uložení do souboru",
@@ -1565,6 +2028,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "7573a83dc6eb"
+      },
       "content": [
         {
           "text": "Po skartaci je uživateli nabídnuta možnost uložit si csv soubor, ve kterém je uchována vazba mezi pacientem a jeho „novou“ identitou.  ",
@@ -1574,6 +2040,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "1c04e5904c03"
+      },
       "content": [
         {
           "text": "Načíst ze souboru",
@@ -1592,6 +2061,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d1d7429c82b8"
+      },
       "content": [
         {
           "text": "Při spuštění procesu skartace je uživateli nabídnuta možnost načíst csv soubor. Pokud je v tomto souboru pacient, který má být skartován, převáže se jeho dokumentace na fiktivního pacienta, na kterého byla již dokumentace tohoto pacienta převedena.  ",
@@ -1601,6 +2073,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "bf230e43d2c3"
+      },
       "content": [
         {
           "text": "Důvodem, proč zachovávat stejnou vazbu, jsou statistiky. V případě, že nebude zachována stejná vazba, bude ve statistikách jeden pseudonymizovaný pacient vystupovat jako dva.",
@@ -1611,7 +2086,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "f33f2e6c5cd2"
       },
       "content": [
         {
@@ -1627,6 +2103,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9d7c8823aa0c"
+      },
       "content": [
         {
           "text": "Při procesu skartace systém zkontroluje, jestli má pacient vykázaný výkon, který nebyl vyúčtován na pojišťovnu. Pokud systém takový výkon objeví, zobrazí se uživateli dialogové okno „Pacient Jan Novák (RČ 9051237895) má vykázané výkony, který nebyly odeslány na pojišťovnu. Přejete si pacienta přesto skartovat?“ ",
@@ -1636,6 +2115,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "0db00335902e"
+      },
       "content": [
         {
           "text": "Ano",
@@ -1654,6 +2136,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9dd56ee77d9f"
+      },
       "content": [
         {
           "text": "Ne",
@@ -1673,7 +2158,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "b7a695970853"
       },
       "content": [
         {
@@ -1693,6 +2179,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d4be4c6a9ffa"
+      },
       "content": [
         {
           "text": "Import dokumentace do návrhu dokumentace ke skartaci lze provést stiskem tlačítka ",
@@ -1715,6 +2204,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "5cf05a1952e5"
+      },
       "content": [
         {
           "text": "Struktura importovaného souboru: ",
@@ -1724,12 +2216,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "06444264c6f4"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2601c9ebfbdd"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "d9efcc91761a"
+              },
               "content": [
                 {
                   "text": "Číslo pojištěnce – povinný údaj ",
@@ -1741,9 +2242,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "017db14c9982"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "5e82d38f2590"
+              },
               "content": [
                 {
                   "text": "Jméno pojištěnce – povinný údaj ",
@@ -1755,9 +2262,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "722177313115"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "644da3fe2a48"
+              },
               "content": [
                 {
                   "text": "Příjmení pojištěnce – povinný údaj ",
@@ -1769,9 +2282,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "7bd24b5258df"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ee3a0387fdab"
+              },
               "content": [
                 {
                   "text": "Pracoviště – vyplňovaná hodnota je IČP ",
@@ -1783,9 +2302,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "6c3270d7a455"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e5ac5199fde3"
+              },
               "content": [
                 {
                   "text": "Poznámka ",
@@ -1799,6 +2324,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "35b2daa6c0c0"
+      },
       "content": [
         {
           "text": "Importovaný soubor bude obsahovat hlavičku (= 1. řádek), která nebude importována. ",
@@ -1808,6 +2336,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "7bd0b52f9481"
+      },
       "content": [
         {
           "text": "Systém při importu vyhledá pacienta v souboru ve FONS Galen a pokud jej najde, zapíše jej do seznamu dokumentace navrhované ke skartaci.  ",
@@ -1817,6 +2348,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "703b79f323b5"
+      },
       "content": [
         {
           "text": "V případě chyby při importu se zobrazí informační okno s popisem chyby a se souřadnicemi, kde se chyba nachází.   ",
@@ -1827,7 +2361,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "4174b63fbfed"
       },
       "content": [
         {
@@ -1847,6 +2382,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "af63f9909ce9"
+      },
       "content": [
         {
           "text": "Hromadné vygenerování návrhů dokumentace lze provést stiskem tlačítka ",
@@ -1869,6 +2407,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4fcab91cafa1"
+      },
       "content": [
         {
           "text": "Postup: ",
@@ -1879,14 +2420,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "1db1d632ff20",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "e18476b49cf2"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "81586fe19c48"
+              },
               "content": [
                 {
                   "text": "Stisknout tlačítko ",
@@ -1913,6 +2461,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d4aa56ede1d3"
+      },
       "content": [
         {
           "text": "Po stisku tlačítka se zobrazí okno Generovat návrhy ke skartaci. ",
@@ -1936,6 +2487,7 @@
             "id": "8ce2c14f-401b-4aff-9f6c-218a1efecada",
             "collection": "contentId-61079557",
             "type": "file",
+            "localId": "0db0e7bebce8",
             "height": 614
           }
         }
@@ -1944,14 +2496,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "0cbf8988da39",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "d94f2e488caa"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "58696446890d"
+              },
               "content": [
                 {
                   "text": "Vybrat typ generování – Pacient bez dokumentace nebo Pacient s posledním zápisem v dekurzu před více než x dny nebo Dle skartačních lhůt ",
@@ -1965,12 +2524,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "7f60b98ac08c"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "1b776ae715e1"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a2697a36e6fb"
+              },
               "content": [
                 {
                   "text": "Pacient bez dokumentace – budou vygenerováni pacienti, kteří nemají žádný záznam v dekurzu a nemají vyplněnou žádnou anamnézu.  ",
@@ -1982,9 +2550,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "c0c74bb55f50"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b6ecc16a8ed3"
+              },
               "content": [
                 {
                   "text": "Upozornění: V případě, že lékař vytvoří vyšetření (medikaci, formulář,…), ale do dekurzu nenapíše žádný záznam, bude tento pacient také navržen ke skartaci. ",
@@ -1996,9 +2570,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "8dc4a1b6088e"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "fbf009d47629"
+              },
               "content": [
                 {
                   "text": "Pacient s posledním zápisem v dekurzu před více než x dny – budou vygenerování pacienti, u kterých nebyl proveden žádný zápis do dekurzu po více než zadaný počet dnů ",
@@ -2010,9 +2590,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "d03b8753748a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "69a3690d7bdf"
+              },
               "content": [
                 {
                   "text": "Dle skartačních lhůt ",
@@ -2027,14 +2613,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "39484a67365e",
         "order": 3
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "bdcaf342ab2f"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "5aa3e32ec15e"
+              },
               "content": [
                 {
                   "text": "V případě výběru možnosti „Pacient s posledním zápisem v dekurzu před více než x dny“ doplnit počet dnů. ",
@@ -2046,9 +2639,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f2e7e0f82669"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "0f84b61ed812"
+              },
               "content": [
                 {
                   "text": "V případě výběru možnosti „Dle skartačních lhůt“ je možné generovat návrhy pro dokumentaci typu kurativa, PLS nebo vše. ",
@@ -2062,6 +2661,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "66b8bfafcc9e"
+      },
       "content": [
         {
           "text": "Rozhodným datem pro vygenerování záznamu ke skartaci jsou různá data, konkrétně: ",
@@ -2071,12 +2673,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "e1a05cc424bc"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "643a74811642"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "55e8a38aa26b"
+              },
               "content": [
                 {
                   "text": "V5 - ostatní ambulantní péče - od data dokumentu",
@@ -2088,9 +2699,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "167fead84ae0"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "9242d2035dd7"
+              },
               "content": [
                 {
                   "text": "V10 - dispenzarizace - od data dokumentu ",
@@ -2102,9 +2719,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "24fd9efd424a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ff8ef187b7b4"
+              },
               "content": [
                 {
                   "text": "S10 - 10 let od úmrtí pacienta s uznanou nemocí z povolání - od úmrtí  nebo registrovaný pacient - od data dokumentu ",
@@ -2116,9 +2739,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ec758ffb6286"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "135e82b8dca4"
+              },
               "content": [
                 {
                   "text": "V15 - 15 let od data uznání ohrožení nemocí z povolání - od data dokumentu  nebo 15 let od ukončení zaměstnání osoby vykonávající rizikovou práci podle zákona o ochraně veřejného zdraví - od ukončení zaměstnání posledního zaměstnání ",
@@ -2130,9 +2759,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "945840a5f7ac"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "9e94f0b67104"
+              },
               "content": [
                 {
                   "text": "V10 - 10 let od ukončení zaměstnání osoby vykonávající práci zařazenou podle zákona o ochraně veřejného zdraví do kategorie první nebo druhé - od ukončení posledního zaměstnání nebo 10 let od vzniku ostatních pracovních úrazů - od data dokumentu ",
@@ -2144,9 +2779,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "b07718ed095a"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e47d0a43939a"
+              },
               "content": [
                 {
                   "text": "V40 - 40 let od ukončení zaměstnání osoby vykonávající rizikovou práci ve smyslu jiného právního předpisu - od ukončení zaměstnání posledního zaměstnání ",
@@ -2158,9 +2799,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f671a14ebfef"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "9e94962380a7"
+              },
               "content": [
                 {
                   "text": "S30 - u zaměstnance kategorie A",
@@ -2212,9 +2859,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "93743877e8be"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "56f44db4f1e1"
+              },
               "content": [
                 {
                   "text": "V30 - 30 let od vzniku pracovního úrazu spojeného s hospitalizací přesahující 5 kalendářních dnů nebo 10 let po úmrtí osoby, která utrpěla takový úraz - od data dokumentu ",
@@ -2228,6 +2881,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "37fb3517f4bb"
+      },
       "content": [
         {
           "text": " ",
@@ -2238,14 +2894,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "7ef57690674e",
         "order": 5
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ba0c7b6d9622"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "aad56536371e"
+              },
               "content": [
                 {
                   "text": "Rozkliknout šipku směřující dolů a vyhledat pracoviště, pro které má být skartace provedena. ",
@@ -2259,12 +2922,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "e36b9b8fa807"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2a5b205a232e"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "1cad4cebd594"
+              },
               "content": [
                 {
                   "text": "Pokud nevyberete žádnou možnost, bude podmínka aplikována na všechna pracoviště a skartace bude také navržena pro všechna pracoviště. ",
@@ -2279,14 +2951,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "78132150d6ea",
         "order": 6
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "970dfaaea1d1"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "7f413808a79a"
+              },
               "content": [
                 {
                   "text": "Vyplnit poznámku ke skartaci (není nutná). ",
@@ -2298,9 +2977,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "6d7e83ef6327"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bd94839b20bb"
+              },
               "content": [
                 {
                   "text": "Výběr potvrdit tlačítkem ",
@@ -2328,7 +3013,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "1503b60a77f5"
       },
       "content": [
         {
@@ -2344,6 +3030,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "fee522445da1"
+      },
       "content": [
         {
           "text": "Vytisknout seznam navržených pacientů ke skartaci lze stiskem tlačítka ",
@@ -2366,6 +3055,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c348f5e1ce8f"
+      },
       "content": [
         {
           "text": " ",

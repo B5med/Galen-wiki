@@ -1,7 +1,7 @@
 ---
 title: "PACS"
-version: 1
-updated_at: 2025-07-21
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75694321
 ---
 
@@ -44,7 +44,7 @@ Pro nastavení integrace s prohlížečem PACS snímků jsou klíčové následu
 
 Systém na prohlížení snímků je možné provolat pomocí tlačítka **Zobrazit v PACS**, které je přítomné v modulu RDG žádanek.
 
-![image-20250701-105820.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/PACS/assets/image-20250701-105820.png>)
+![image-20261215-085538.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/PACS/assets/image-20261215-085538.png>)
 
 ## **Provolání prohlížeče na úrovni pacienta**
 
@@ -56,4 +56,4 @@ Systém je možné z úrovně pacienta provolat následujícím způsobem:
 
 3. Vybrat položku PACS.
 
-![image-20250701-105847.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/PACS/assets/image-20250701-105847.png>)
+![image-20261215-085832.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/PACS/assets/image-20261215-085832.png>)

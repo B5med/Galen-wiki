@@ -28,6 +28,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9f4e836ebeba"
+      },
       "content": [
         {
           "text": "V modulu Vyúčtování lze také provádět hromadné úpravy výkonů, které uživatelům ulehčí práci při nutnosti změny u více výkonů současně. Správce -> Vyúčtování -> Hromadné úpravy ",
@@ -37,6 +40,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "2e7916c6acf0"
+      },
       "content": [
         {
           "text": "Ve třech základních záložkách ",
@@ -47,14 +53,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "42e8df9c9642",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "3a7d4feb4d41"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "f2a97a99e247"
+              },
               "content": [
                 {
                   "text": "Vytvoření výkonů ",
@@ -66,9 +79,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f27c482dd156"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bdd9bc5c0ee4"
+              },
               "content": [
                 {
                   "text": "Úprava a odstranění výkonů ",
@@ -80,9 +99,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "05456593724e"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2509ff592580"
+              },
               "content": [
                 {
                   "text": "Přehled operací ",
@@ -110,6 +135,7 @@
             "id": "db430f8e-d2a2-4d20-9cff-cce3a7aa111d",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "e625d0b2890e",
             "height": 726
           }
         }
@@ -117,6 +143,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c35398ee43b6"
+      },
       "content": [
         {
           "text": "lze dle zadaných kritérií ve filtru hromadně vytvořit výkony nové, nebo je možné u stávajících výkonů provést úpravy ve smyslu změny výkonů na výkony jiné, lze také změnit počet vykázaných výkonů, hlavní nebo řádkovou diagnózu nebo navázat či smazat ZUM s možností použití pomocného výkonu. Změny výkonů se zde řídí stejnými pravidly jako v editoru výkonů v kartotéce, tzn. Jsou dodržena platná pravidla, která platí pro svázané výkony, zakázané výkony, zakázané kombinace, frekvenční omezení.",
@@ -126,6 +155,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "fa9b68a47de9"
+      },
       "content": [
         {
           "text": "Dodržení zmíněných pravidel lze zkontrolovat v záložce kontrola Výkonů: ",
@@ -144,18 +176,22 @@
         {
           "type": "media",
           "attrs": {
-            "width": 1074,
-            "alt": "image-20250618-132134.png",
-            "id": "200177ce-2254-4940-9018-314193769761",
+            "width": 1024,
+            "alt": "image-20261215-094241.png",
+            "id": "24088b21-9919-454b-a190-412ad357375b",
             "collection": "contentId-75792551",
             "type": "file",
-            "height": 449
+            "localId": "99964961f65c",
+            "height": 428
           }
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "80b8cb48a020"
+      },
       "content": [
         {
           "text": "V záložce Přehled operací vidíme provedené změny s určením přesného data a času operace, názvu operace a s určením Stavu. Nechybí ani popis průběhu operace a případný popis s přesným určením, proč operace neproběhla dle zadání. ",
@@ -166,7 +202,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "56b83636c039"
       },
       "content": [
         {
@@ -182,6 +219,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a1dbc48ff4d7"
+      },
       "content": [
         {
           "text": "Funkcionalita, která slouží k hromadnému vytváření, upravování či odstraňování výkonů pro uživatelem definovanou skupiny pacientů, se nachází v modulu Vyúčtování. ",
@@ -205,6 +245,7 @@
             "id": "d128d70a-db15-46e2-9675-5dbb6e7c1d37",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "48244d3a6e1d",
             "height": 282
           }
         }
@@ -213,7 +254,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "e53f584da9de"
       },
       "content": [
         {
@@ -229,6 +271,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "0dbbf6aaa902"
+      },
       "content": [
         {
           "text": "V prvním kroku je nezbytné definovat skupinu uživatelů, popřípadě jejich výkonů, nad nimiž budou provedeny požadované operace. Skupina je definovaná pomocí filtrů, který jsou děleny do kategorií - Základní, Registrace, Výkony a Dg. Pro zobrazení výsledků filtrování je nutné kliknout na tlačítko Aplikovat. ",
@@ -252,6 +297,7 @@
             "id": "5c1e7cad-c74e-4b20-b78d-f455dca89d60",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "959cc39ef183",
             "height": 639
           }
         }
@@ -260,7 +306,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "c966c4089622"
       },
       "content": [
         {
@@ -276,6 +323,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "1ab876eb0986"
+      },
       "content": [
         {
           "text": "Uživatel po kliknutí na tlačítko Vytvořit nebo Vytvořit u všech a následném výběru pracoviště, pod které budou výkony vykázány, přejde do okna, kde definuje datum vykázání, výkon, hlavní a řádkovou diagnózu, pracoviště a odpovědného lékaře. ",
@@ -299,6 +349,7 @@
             "id": "65c85f4c-9e81-4db1-84eb-6834ac0d82c2",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "e45aa6514168",
             "height": 150
           }
         }
@@ -306,6 +357,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "f410cbfb6e3d"
+      },
       "content": [
         {
           "text": "Tlačítkem Z+ lze k příslušným výkonům připojit ZUM. Při výběru ZUMu se uživateli zobrazuje položka Množství pro jednoho pacienta, která je editovatelná. Dále potom Počet pacientů, což odpovídá vzorku, nad kterým provádíme danou operaci. Položka Celkové množství je následně součinem dvou předchozích položek. ",
@@ -329,6 +383,7 @@
             "id": "424c0f64-8570-4006-9158-3f9104fa6e82",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "3f639b3e976b",
             "height": 55
           }
         }
@@ -336,6 +391,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4391b461cbc9"
+      },
       "content": [
         {
           "text": "Jestliže vybírám ZUM, který má vazbu na sklad, nemůže být celkové množství vyšší než množství, které je skladem. Při hromadné zadání ZUM nelze kombinovat sortimenty z více skladů. ",
@@ -359,6 +417,7 @@
             "id": "7283eeb9-0768-4a95-a51d-18d713232f39",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "0a20e26460f7",
             "height": 57
           }
         }
@@ -366,6 +425,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "31300d98403b"
+      },
       "content": [
         {
           "text": "Zaškrtnutím checkboxu povolit pomocný výkon se zajistí, že v situacích, kdy je pro vytvoření ZUM nutné dle metodiky vytvořit pomocný výkon 01999 nebo 09215, se tento výkon automaticky vykáže. ",
@@ -376,7 +438,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "463dccc438fd"
       },
       "content": [
         {
@@ -392,6 +455,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "99e51a7b05f2"
+      },
       "content": [
         {
           "text": "Uživatel se po kliknutí na tlačítko Upravit nebo Upravit všechny u všech dostane do okna, kde zaškrtnutím příslušného checkboxu volí jednu či více úprav, které chce provést. ",
@@ -401,11 +467,24 @@
     },
     {
       "type": "layoutSection",
+      "attrs": {
+        "localId": "511abd74c94c"
+      },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "layoutColumn",
           "attrs": {
-            "width": 50.0
+            "width": 50.0,
+            "localId": "dbbe7cc3c28f"
           },
           "content": [
             {
@@ -424,6 +503,7 @@
                     "id": "0ca89778-20af-467f-93f8-da8b1caf60a6",
                     "collection": "contentId-75792551",
                     "type": "file",
+                    "localId": "99d9afd92e42",
                     "height": 633
                   }
                 }
@@ -434,11 +514,15 @@
         {
           "type": "layoutColumn",
           "attrs": {
-            "width": 50.0
+            "width": 50.0,
+            "localId": "5f7aa96ff056"
           },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ccf05330b03e"
+              },
               "content": [
                 {
                   "text": "Po zatrhnutí checkboxu se objeví pole, kam uživatel zadá hodnotu, na kterou chce danou položku změnit. ",
@@ -453,7 +537,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "46f1c9c755b9"
       },
       "content": [
         {
@@ -469,6 +554,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9d0283f560a3"
+      },
       "content": [
         {
           "text": "Odstranění výkonů lze spustit pomocí tlačítek Odstranit nebo Odstranit všechny. Před samotným odstraněním ovšem musí ještě uživatel určit, zda v případě, že některý z odstraňovaných výkonů obsahuje ZUM s vazbou na sklad, má být tato látka nebo prostředek po odstranění příslušného výkonu vrácena na sklad. ",
@@ -492,6 +580,7 @@
             "id": "c44ec702-81e0-4654-9166-a03270dfada3",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "19da41b23796",
             "height": 281
           }
         }
@@ -500,7 +589,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "006f05e7d466"
       },
       "content": [
         {
@@ -516,6 +606,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4d2603a626f1"
+      },
       "content": [
         {
           "text": "Jelikož se zadané operace zpracovávají na serveru, může uživatel během zpracování vykonávat kteroukoliv jinou činnost v Galenu nebo dokonce může Galen vypnout. K zjištění podrobností o dané úloze se následně lze vrátit v záložce Přehled operací. Jednotlivé záznamy se zde uchovávají vždy 7 dní od ukončení dané operace. V levé části obrazovky se objevuje přehled operací: ",
@@ -539,6 +632,7 @@
             "id": "10bbabe2-6710-496b-8a9a-dd7e3afef81f",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "b5c753b93af3",
             "height": 308
           }
         }
@@ -546,6 +640,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "06c1a021b8e0"
+      },
       "content": [
         {
           "text": "V pravé části se poté zobrazuje detail vybrané operace: ",
@@ -569,6 +666,7 @@
             "id": "49402cf3-7e2b-4f9b-913d-5b88cdf4410d",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "604da334934c",
             "height": 378
           }
         }
@@ -577,14 +675,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "c2119bfa4577",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2f404e384cc4"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "8ef986ec035b"
+              },
               "content": [
                 {
                   "text": "Tento ukazatel indikuje, v jakém stavu se daná operace nachází. ",
@@ -599,14 +704,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "ac6d133be581",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ed6de3d4e926"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e2ecc2771d5b"
+              },
               "content": [
                 {
                   "text": "Jestliže daná operace stále běží, je možné ji pomocí tlačítka Zastavit ukončit. Opětovné spuštění ovšem není již možné. ",
@@ -621,14 +733,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "deb7bec5300c",
         "order": 3
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ddc0dd0047f2"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "99a302765cd0"
+              },
               "content": [
                 {
                   "text": "V této části uživatel definuje, jaké typy zpráv chce v detailním přehled zobrazovat. ",
@@ -643,14 +762,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "fa7f18984d04",
         "order": 4
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "8591924e6c65"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "0fd84b4e881d"
+              },
               "content": [
                 {
                   "text": "Detailní přehled uživatele informuje o jednotlivých dílčích krocích operace. Tento přehled se v průběhu běhu operace pravidelně aktualizuje. Přehled lze i exportovat do požadovaného formátu stisknutím ikonky: ",
@@ -664,6 +790,7 @@
                     "id": "377c5bd2-6f12-408b-b47e-d0d3ddd2a982",
                     "collection": "contentId-75792551",
                     "type": "image",
+                    "localId": "7b9a3238f124",
                     "height": 79
                   }
                 },
@@ -680,7 +807,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "1a2a22ff1833"
       },
       "content": [
         {
@@ -696,6 +824,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "11250f8eab8a"
+      },
       "content": [
         {
           "text": "Byla vytvořena nová funkcionalita pro předávání informací k opravám výkonů, která slouží k vygenerování zprávy o zadání chybných výkonů a její automatické zobrazení uživatelům na příslušném IČP, kde byl původní chybný výkon zadán. ",
@@ -705,6 +836,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "95c1f6036250"
+      },
       "content": [
         {
           "text": "Funkcionalitu lze zapnout na parametru společnosti (checkbox „Předávat informace k opravám výkonů“). ",
@@ -714,6 +848,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c196ac86565e"
+      },
       "content": [
         {
           "text": "V modulu Vyúčtování – záložka Doklady lze nyní při novém vyúčtování specifikovat chybu a uvést poznámku, která se zobrazí lékaři. ",
@@ -737,6 +874,7 @@
             "id": "8d3f8cbb-877c-4240-8e4b-161b07916b26",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "842baf48ec3a",
             "height": 499
           }
         }
@@ -744,6 +882,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9d4cdc6910a7"
+      },
       "content": [
         {
           "text": "Na existenci položky k opravě je poté lékař upozorněn pomocí standardního oznámení při přihlášení do aplikace: ",
@@ -767,6 +908,7 @@
             "id": "e933e9ce-2336-4431-9807-180dfc95ee1c",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "41552cbec973",
             "height": 360
           }
         }
@@ -774,6 +916,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "2db3a1159f55"
+      },
       "content": [
         {
           "text": "Všechny položky vyúčtování k opravě lze zobrazit v Dashboardu, odkud je možné přímým proklikem ze seznamu pacientů vstoupit do výkonů: ",
@@ -797,6 +942,7 @@
             "id": "594c44fb-7de3-4da1-ae5d-0d4f0c80e6d6",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "d1e094f02fd1",
             "height": 725
           }
         }
@@ -804,6 +950,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "4593ea2ecc5d"
+      },
       "content": [
         {
           "text": "Ve výkonech jsou tyto položky k opravě označeny stavem opravy \"Předáno k opravě\": ",
@@ -827,6 +976,7 @@
             "id": "f9f1af69-4379-4b64-a01d-36b31d2182de",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "52f899f94756",
             "height": 727
           }
         }
@@ -834,6 +984,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "bd7241d9f3ba"
+      },
       "content": [
         {
           "text": "Jakmile lékař provede požadovanou opravu, změní stav opravy na \"Opraveno\": ",
@@ -857,6 +1010,7 @@
             "id": "92344cb8-bff4-4e0b-82c6-a0c1abbff4f0",
             "collection": "contentId-75792551",
             "type": "file",
+            "localId": "d3ff9a5dd481",
             "height": 724
           }
         }
@@ -864,6 +1018,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "b402cb949617"
+      },
       "content": [
         {
           "text": "Tímto způsobem jsou výkony předány k novému vyúčtování. ",
@@ -874,7 +1031,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "e3289cdf9b4a"
       },
       "content": [
         {
@@ -890,6 +1048,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "72ce2f1699d6"
+      },
       "content": [
         {
           "text": "Na základě požadavku byla vytvořena nová role Specialista vyúčtování. Jde opět jen o zpřístupnění stávající funkcionality týkající se konfigurace smluv se ZP. Konfigurace tohoto pracovníka je na uživateli ve zvláštních oprávněních checkbox – Specialista vyúčtování. Uživateli potom v modulu Vyúčtování přibude v horním modrém menu tlačítko Smlouvy. Pod tímto tlačítkem se nacházejí funkce konfigurace smluv se ZP. Jedná se opět o již hojně využívanou funkcionalitu, která byla dostupná v modulu Správa organizace.  ",

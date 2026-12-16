@@ -3,6 +3,9 @@
   "content": [
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "26d88a7164f7"
+      },
       "content": [
         {
           "text": "AIS Galen umožňuje sdílet s určitým pracovištěm (vybranou) dokumentaci pouze konkrétního pacienta.  ",
@@ -12,6 +15,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6e0a473ca9d3"
+      },
       "content": [
         {
           "text": "Uživatel daného pracoviště skrz „Přehled upozornění“ anebo po stisknutí (F3) požádá stisknutím  + jiné pracoviště v rámci stejné společnosti o sdílení vybrané dokumentace pacienta. ",
@@ -30,19 +36,23 @@
         {
           "type": "media",
           "attrs": {
-            "width": 1293,
-            "alt": "image-20250618-082305.png",
-            "id": "c041f546-3d3b-42b3-bc51-040321cf37be",
+            "width": 1024,
+            "alt": "image-20261215-132717.png",
+            "id": "9a55f57d-416f-4147-8808-b960c283a465",
             "collection": "contentId-48201742",
             "type": "file",
-            "height": 543
+            "localId": "f63f94fe4143",
+            "height": 430
           }
         },
         {
           "type": "caption",
+          "attrs": {
+            "localId": "712210d3e940"
+          },
           "content": [
             {
-              "text": "V žádosti je potřebné definovat typ dokumentace (všechno, nebo pouze vybraný typ dokumentace), adresáta, pacienta, o kterého dokumentaci se žádost týká, případně je možné vložit přílohu. ",
+              "text": "V žádosti je potřebné definovat typ dokumentace (všechno, nebo pouze vybraný typ dokumentace), adresáta, pacienta, o kterého dokumentaci se žádost týká, případně je možné vložit přílohu.",
               "type": "text"
             }
           ]
@@ -65,6 +75,7 @@
             "id": "0fabedc9-2b62-4b58-9a53-641c88caebb8",
             "collection": "contentId-48201742",
             "type": "file",
+            "localId": "d597f3afa0e6",
             "height": 682
           }
         }
@@ -72,6 +83,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "f7e2abfe1f90"
+      },
       "content": [
         {
           "text": "Po zadání žádosti přijde Echo zpráva, na základě které (ale i bez žádosti) je možné danému pracovišti nastavit sdílení vybrané dokumentace daného pacienta.  ",
@@ -81,6 +95,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "50ced9bbaa38"
+      },
       "content": [
         {
           "text": " Funkcionalitu „Sdílené dokumentace“ lze nastavit na svislé modré liště v záložce Historie pacienta.",
@@ -104,6 +121,7 @@
             "id": "410bd572-6947-460f-923a-1dcd403618bc",
             "collection": "contentId-48201742",
             "type": "file",
+            "localId": "6cfb9552659d",
             "height": 728
           }
         }
@@ -111,6 +129,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "9334699ecadc"
+      },
       "content": [
         {
           "text": "Sdílet dokumentaci pacienta je možné k „n“ pracovištím. Pokud už je s nějakým pracovištěm sdílení nastaveno, není možné stejné pracoviště znovu přidat. Je možné pouze editovat stávající sdílení. ",
@@ -120,6 +141,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "1bdb89cba6d1"
+      },
       "content": [
         {
           "text": "Sdílení dokumentace je také možné smazat. ",
@@ -143,13 +167,17 @@
             "id": "6498e58e-d117-4238-99cb-c4c78c6c55ef",
             "collection": "contentId-48201742",
             "type": "file",
+            "localId": "e0cd1b006e41",
             "height": 269
           }
         }
       ]
     },
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "attrs": {
+        "localId": "fb2efd917a15"
+      }
     }
   ],
   "version": 1

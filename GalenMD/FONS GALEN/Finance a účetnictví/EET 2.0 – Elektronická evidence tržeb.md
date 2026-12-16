@@ -1,7 +1,7 @@
 ---
 title: "EET 2.0 – Elektronická evidence tržeb"
-version: 12
-updated_at: 2026-12-04
+version: 13
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/708935684
 ---
 
@@ -83,20 +83,20 @@ Nastavení provádí uživatel s přístupem do režimu Správce ve čtyřech kr
 
 Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.
 
-## Krok 1: Číslo evidenční jednotky na pracovišti
+## Krok 1: Kontrola DIČ společnosti/podřízené společnosti
 
-**Režim Správce → Správa společnosti → Struktura → Společnost → IČZ → Pracoviště**
+**Režim Správce → Správa organizace → Struktura → Společnost**
 
-1. Otevřete pracoviště, na kterém budete přijímat platby.
-2. Do pole **Číslo evidenční jednotky** zadejte číslo z DIS+ (1 až 9 číslic).
-3. Uložte.
-
-![02_pracoviste_pole_cislo_evidencni_jednotky.png](<../../../pages/FONS GALEN/Finance a účetnictví/EET 2.0 – Elektronická evidence tržeb/assets/02_pracoviste_pole_cislo_evidencni_jednotky.png>)
-- Pole je povinné, pokud má pracoviště pokladnu EET. Dokud na něm EET pokladna je, číslo nelze smazat.
+1. Otevřete nastavení společnosti nebo podřízené společnosti
+2. Zkontrolujte, za máte správně vyplněné DIČ (ve tvaru CZ+IČO nebo CZ+rodné číslo, s číslem DIČ žádáte o certifikát).
 
 ## Krok 2: Pokladní certifikát
 
-Certifikát (.p12 + heslo) nahrajete na jedno ze tří míst. Galen ho hledá v tomto pořadí: **Pokladna → Podřízená společnost → Společnost**. Jeden certifikát na společnosti tak stačí pro všechny její pokladny.
+Certifikát (.p12+heslo) lze nastavit na třech úrovních – na společnosti, na podřízené společnosti a na pokladně. Pro každou pokladnu se certifikát vybírá v tomto pořadí:
+
+- Pokladna – pokud má pokladna nastaven vlastní certifikát, použije se vždy ten.
+- Podřízená společnost – pokud pokladna vlastní certifikát nemá a její pracoviště patří pod podřízenou společnost, která má certifikát nastaven, použije se certifikát podřízené společnosti.
+- Společnost – v ostatních případech se použije certifikát společnosti.
 
 1. U zvoleného místa klikněte u řádku Certifikát na **Nastavit**.
 2. Vyberte soubor .p12 a zadejte heslo.
@@ -114,11 +114,12 @@ Galen při nahrání ověří heslo, platnost a vydavatele. Jiný soubor než po
 1. Checkbox **Pokladna EET**řídí ji eShop: je-li pro tuto pokladnu zakoupena služba EET, je zaškrtnutá a pokladnu lze pro EET nastavit. Po zrušení licence se volba odškrtne a nastavení EET na pokladně se zruší.
 2. Zkontrolujte, že je pokladna přiřazená ke správnému **Pracovišti** (odtud se bere číslo jednotky).
 3. Vyplňte **Označení pokladny** – v rámci evidenční jednotky musí být jedinečné.
-4. Pokud certifikát nemáte na společnosti, nahrajte ho zde (Certifikát → Nastavit).
-5. **Platební terminál:** volbu **Platby kartou eviduje do EET jiné zařízení** zaškrtněte jen tehdy, pokud váš terminál nebo pokladní aplikace banky sám odesílá tržby do EET 2.0. Jinak by se platba kartou zaevidovala dvakrát. Hotovost Galen eviduje vždy.
-6. V části **Kontrola údajů** zkontrolujte náhledy: Ev. jednotka (z pracoviště), EIČ a EIČ pověřeného (ze společnosti), EIČ certifikátu, Označení certifikátu, Platnost do.
+4. Vyplňte **Číslo evidenční jednotky**
+5. Pokud certifikát nemáte na společnosti, nahrajte ho zde (Certifikát → Nastavit).
+6. **Platební terminál:** volbu **Platby kartou eviduje do EET jiné zařízení** zaškrtněte jen tehdy, pokud váš terminál nebo pokladní aplikace banky sám odesílá tržby do EET 2.0. Jinak by se platba kartou zaevidovala dvakrát. Hotovost Galen eviduje vždy.
+7. V části **Kontrola údajů** zkontrolujte náhledy: Ev. jednotka (z pracoviště), EIČ a EIČ pověřeného (ze společnosti), EIČ certifikátu, Označení certifikátu, Platnost do.
 
-![04_dialog_pokladna_se_zaskrtnutou_volbou_po.png](<../../../pages/FONS GALEN/Finance a účetnictví/EET 2.0 – Elektronická evidence tržeb/assets/04_dialog_pokladna_se_zaskrtnutou_volbou_po.png>)
+![image-20261215-081238.png](<../../../pages/FONS GALEN/Finance a účetnictví/EET 2.0 – Elektronická evidence tržeb/assets/image-20261215-081238.png>)
 
 ## Společná pokladna – centrální příjem plateb (recepce)
 
@@ -131,7 +132,7 @@ Pokud platby za více pracovišť přijímá jedno místo, typicky recepce, mů�
 1. **Pracoviště recepce** –  EET pokladna **musí**být přiřazena pracovišti. Z něj Galen přebírá číslo evidenční jednotky a poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.
 
    Všechna pracoviště, za která recepce přijímá platby, musí patřit stejnému poplatníkovi (stejné DIČ).
-2. **Číslo evidenční jednotky** – u tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.
+2. **Číslo evidenční jednotky** – pokladny tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.
 3. **Právo přístupu** – na pokladně zaškrtněte všechny uživatele, kteří na recepci přijímají platby.
 
 **Příjem plateb:** recepce pracuje v modulu Recepce bez zvoleného pracoviště. V tomto režimu vidí všechny pokladny, ke kterým má právo přístupu, a přijímá platby za pacienty všech pracovišť. V dialogu Platba zvolí společnou EET pokladnu recepce. Tržba se do EET odešle pod číslem evidenční jednotky recepce.

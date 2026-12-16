@@ -1,7 +1,7 @@
 ---
 title: "Sklady"
-version: 3
-updated_at: 2025-11-21
+version: 4
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75595845
 ---
 
@@ -14,7 +14,7 @@ Podobně jako v záložce Pokladny Je možné založit jeden sklad nebo více sk
 ![image-20250618-113234.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sklady/assets/image-20250618-113234.png>)
 Dvojklikem na řádek se zvoleným skladem otevřeme konfigurační okno. Pokud má společnost aktivní funkci elektronických dodacích listů od Firmy Avenier, je nutné zapsat do nastavení skladu zákaznické číslo Avenier. Pokud již sklad není pracovišti používán, lze ho zneaktivnit (zneviditelnit pro uživatele) odkliknutím checkboxu Aktivní.
 
-![image-20250618-113248.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sklady/assets/image-20250618-113248.png>)
+![image-20261215-090137.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sklady/assets/image-20261215-090137.png>)
 ![image-20250618-113259.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sklady/assets/image-20250618-113259.png>)
 Je-li nastavený časový úsek Hlídat exspiraci kratší než (zadáme počet dní), systém upozorní na blížící se exspiraci dle zadaného počtu dní malým vykřičníkem v červeném poli v pravém horním rohu skladové karty.
 

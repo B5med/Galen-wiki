@@ -4,7 +4,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "d536c9dd31b3"
       },
       "content": [
         {
@@ -20,6 +21,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6d9c3603b5a1"
+      },
       "content": [
         {
           "text": "Tato funkcionalita slouží k provolávání systému určenému k prohlížení snímků uložených v systému PACS z AIS Galen. ",
@@ -30,7 +34,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "eae657e653f7"
       },
       "content": [
         {
@@ -50,6 +55,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3fd845928d66"
+      },
       "content": [
         {
           "text": "Nastavení parametrů může provádět uživatel s oprávněním Správce. K funkcionalitě se dostane následujícím způsobem:  ",
@@ -60,14 +68,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "59f8d981358a",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "65a8ec599855"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "37e3fb6d7239"
+              },
               "content": [
                 {
                   "text": "Na úrovni Správce otevřít modul ",
@@ -95,14 +110,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "ecdfc170e3e9",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "fe792f336a19"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "997fb84c569d"
+              },
               "content": [
                 {
                   "text": "Dále je nutné otevřít submodul ",
@@ -129,6 +151,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "5b0e303b0ad3"
+      },
       "content": [
         {
           "text": "Pro nastavení integrace s prohlížečem PACS snímků jsou klíčové následující položky: ",
@@ -152,6 +177,7 @@
             "id": "bd6e0fa2-4e18-4612-a013-c73db6e33962",
             "collection": "contentId-75694321",
             "type": "file",
+            "localId": "6ea8e30fcde0",
             "height": 672
           }
         }
@@ -160,14 +186,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "b6da020ba692",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f06df04552f8"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "de300927ba34"
+              },
               "content": [
                 {
                   "text": "V položce Aktivační událost je nezbytné zatrhnout checkbox Prohlížeč. ",
@@ -182,14 +215,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "403d7d2c28f2",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "354214f0e97f"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bb8481c8cb4b"
+              },
               "content": [
                 {
                   "text": "URL prohlížeče:",
@@ -213,14 +253,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "cf3063d00451",
         "order": 3
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "a16b18fb7295"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b5481983a191"
+              },
               "content": [
                 {
                   "text": "Parametry-pacient: ",
@@ -301,12 +348,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "6bbf84330abe"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "1cfff362a364"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "47abdebd4550"
+              },
               "content": [
                 {
                   "text": "pid a user jsou názvy parametrů, které jsou dané dokumentací prohlížejícího systému ",
@@ -320,12 +376,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "92745c32a2ff"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "459986e5b45b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a5b2484ad33c"
+              },
               "content": [
                 {
                   "text": "[",
@@ -377,12 +442,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "8e6f9abffd77"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2d5d0fe66e76"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "63bc8c0d018a"
+              },
               "content": [
                 {
                   "text": "Jednotlivé parametry je nutné oddělovat pomocí středníku ",
@@ -397,14 +471,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "82d05a4088e7",
         "order": 4
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "da176a9a358c"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "f71813ae4883"
+              },
               "content": [
                 {
                   "text": "Parametry-žádanka: ",
@@ -459,14 +540,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "d374fcb8582d",
         "order": 5
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "a106e154b3f2"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "090996ae7ada"
+              },
               "content": [
                 {
                   "text": "Certifikát prohlížeče",
@@ -490,14 +578,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "c5981ce74d8d",
         "order": 6
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "a8fe2f5b03a4"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a070c4b03dd1"
+              },
               "content": [
                 {
                   "text": "V dolní části konfiguračního okna následně uživatel volí, z jakých pracovišť je možné volat prohlížeč snímků. Na výběr jsou ale pouze pracoviště radiodiagnostiky. ",
@@ -512,13 +607,10 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "685bd8ccefed"
       },
       "content": [
-        {
-          "text": "  ",
-          "type": "text"
-        },
         {
           "text": "Provolání prohlížeče na úrovni RDG žádanky ",
           "type": "text",
@@ -532,6 +624,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "07aaa7a5c95f"
+      },
       "content": [
         {
           "text": "Systém na prohlížení snímků je možné provolat pomocí tlačítka ",
@@ -564,10 +659,11 @@
           "type": "media",
           "attrs": {
             "width": 910,
-            "alt": "image-20250701-105820.png",
-            "id": "584b0df0-7020-4e34-84ed-59aca5241e3a",
+            "alt": "image-20261215-085538.png",
+            "id": "3a5688a2-f260-4dea-8978-83d95dca9110",
             "collection": "contentId-75694321",
             "type": "file",
+            "localId": "b8a927414c73",
             "height": 452
           }
         }
@@ -576,7 +672,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "43d676fb46b1"
       },
       "content": [
         {
@@ -592,6 +689,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "39133304747c"
+      },
       "content": [
         {
           "text": "Systém je možné z úrovně pacienta provolat následujícím způsobem: ",
@@ -602,14 +702,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "9269fed5ec20",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5dec56319a71"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b260e5b36138"
+              },
               "content": [
                 {
                   "text": "Kliknout pravým tlačítkem myši na kartu vybraného pacienta. ",
@@ -624,14 +731,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "c76716e0b5d1",
         "order": 2
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "dcd0191194fb"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b9ae089a5d4a"
+              },
               "content": [
                 {
                   "text": "Zvolit položku Přístroje. ",
@@ -646,14 +760,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "2936e1a92cda",
         "order": 3
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "36a355bc2a43"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "d2a781ea0a83"
+              },
               "content": [
                 {
                   "text": "Vybrat položku PACS. ",
@@ -677,14 +798,21 @@
           "type": "media",
           "attrs": {
             "width": 909,
-            "alt": "image-20250701-105847.png",
-            "id": "a2a5adeb-8493-45e3-b0b8-faacdbd2ade8",
+            "alt": "image-20261215-085832.png",
+            "id": "f3dbd01c-b40c-40a8-9fe6-0eff7f911f19",
             "collection": "contentId-75694321",
             "type": "file",
+            "localId": "26a32977f02e",
             "height": 360
           }
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "083d1b5bad4c"
+      }
     }
   ],
   "version": 1

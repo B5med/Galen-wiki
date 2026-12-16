@@ -1,7 +1,7 @@
 ---
 title: "Kategorie upozornění"
-version: 1
-updated_at: 2025-07-21
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75366514
 ---
 
@@ -22,7 +22,7 @@ Správce může vytvářet šablony na rozsah:
 ![image-20250618-105200.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20250618-105200.png>)
 Upozornění je možné vytvořit po kliku na tlačítko + buď z hlavního bočního panelu (klávesovou zkratkou F3), nebo ze seznamu upozornění (po kliknutí na stávající ikonu oznámení Echo), nebo v kontextovém menu nad kartou pacienta.
 
-![image-20250618-105254.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20250618-105254.png>)
+![image-20261215-093817.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20261215-093817.png>)
 Následně se uživateli otevře okno, kde je možné vyplnit obsah upozornění.
 
 Modul: Nástroje – Šablony – Kategorie upozornění
@@ -40,7 +40,7 @@ Správce může vytvářet šablony na rozsah:
 ![image-20250618-105200.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20250618-105200.png>)
 Upozornění je možné vytvořit po kliku na tlačítko + buď z hlavního bočního panelu (klávesovou zkratkou F3), nebo ze seznamu upozornění (po kliknutí na stávající ikonu oznámení Echo), nebo v kontextovém menu nad kartou pacienta.
 
-![image-20250618-105254.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20250618-105254.png>)
+![image-20261215-093900.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20261215-093900.png>)
 Následně se uživateli otevře okno, kde je možné vyplnit obsah upozornění.
 
 ![image-20250618-105310.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Nástroje/Šablony/Kategorie upozornění/assets/image-20250618-105310.png>)

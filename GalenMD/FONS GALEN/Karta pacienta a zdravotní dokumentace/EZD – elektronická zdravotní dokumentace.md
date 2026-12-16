@@ -1,7 +1,7 @@
 ---
 title: "EZD – elektronická zdravotní dokumentace"
-version: 9
-updated_at: 2026-11-03
+version: 11
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/47546437
 ---
 
@@ -99,16 +99,16 @@ Při ukončení zaměstnání dochází po zadání datumu "Do" u pacienta k př
 
 1. Vybereme požadované zaměstnání + potvrdíme tlačítkem "Ok":
 
-![image-20250618-090923.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-090923.png>)
+![image-20261215-130823.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-130823.png>)
 2. Zobrazí se informace, zda si přejeme informaci o ukončení zaměstnání přenést do dekurzu. Pro provedení zvolíme v dialogovém okně volbu "Ano":
 
-![image-20250618-090947.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-090947.png>)
+![image-20261215-131007.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131007.png>)
 3. Následně dochází k náhledu dokumentu k podepsání. K podpisu dokumentu a k přenesení informace dochází kliknutím na tlačítko "Podepsat":
 
-![image-20250618-091013.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-091013.png>)
+![image-20261215-131216.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131216.png>)
 4. V dekurzu následně dochází k zápisu informace o ukončení zaměstnání. Zde je možné také dokument později zobrazit.
 
-![image-20250618-091033.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-091033.png>)
+![image-20261215-131327.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131327.png>)
 
 ## **Převod podepsaného dokumentu na papírovou autorizovanou konverzi**
 
@@ -117,7 +117,7 @@ Každý dokument, který byl podepsaný a uložený do archivu EZD, lze převés
 ![image-20250618-092909.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-092909.png>)
 Po kliknutí na Zobrazit se otevře náhled podepsaného dokumentu s tlačítkem uložit.
 
-![image-20250618-092937.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20250618-092937.png>)
+![image-20261215-131422.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131422.png>)
 Po kliknutí na Uložit si uživatel může zvolit, kam daný soubor z archivu uloží ve svém počítači, případně na flash disk apod. Po kliknutí jen na Odejít se dokument neuloží.
 
 ## **Stornování podepsaného dokumentu**
@@ -140,7 +140,7 @@ Detail nepodepsaných dokumentů EZD má dvě záložky: „Nepodepsané dokumen
 
 **Nepodepsané dokumenty** – zobrazuje jednotlivé dokumenty se sloupci Typ dokumentu, Datum, Pacient, Typ dokumentace a Podřízená společnost.
 
-![image-20261102-133320.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261102-133320.png>)
+![image-20261215-131515.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131515.png>)
 
 ## **Odeslání podepsaného dokumentu do archivu**
 
@@ -213,7 +213,7 @@ Zobrazuje pouze dokumenty, které byly do archivu odeslány. Pokud byl dokument 
 
 ### **Nepodepsané dokumenty dle pacientů**
 
-![image-20261103-091306.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261103-091306.png>)
+![image-20261215-131727.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131727.png>)
 Záložka zobrazuje nepodepsanou zdravotnickou dokumentaci seskupenou podle pacienta a dne. Každý pacient má za jeden den jeden řádek, bez ohledu na to, kolik dokumentů v ten den vzniklo. Slouží k rychlému přehledu o tom, u kterých pacientů zbývá dokumentaci podepsat, a k jejímu hromadnému podepsání.
 
 **Sloupce přehledu**
@@ -264,7 +264,7 @@ Počet podpisových úkonů se řídí odpovědným lékařem, typem dokumentace
 
 **Okno hromadného podpisu**
 
-![image-20261103-093120.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261103-093120.png>)
+![image-20261215-131909.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-131909.png>)
 V okně se postupně zobrazují jednotlivé dokumenty k podpisu. Dole se zobrazuje počet prohlédnutých dokumentů („Prohlédnuto x z n“). Tlačítko pro podpis je dostupné až poté, co uživatel dokumenty prošel až do konce a je co podepisovat.
 
 **Po podpisu**
@@ -330,8 +330,7 @@ Zámek se zobrazuje v:
 
 - **Dekurzu**
 
-   ![image-20260910-133035.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20260910-133035.png>)
-
+![image-20261215-132017.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20261215-132017.png>)
 - **Medikaci**
 
    ![image-20260910-133120.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/EZD – elektronická zdravotní dokumentace/assets/image-20260910-133120.png>)

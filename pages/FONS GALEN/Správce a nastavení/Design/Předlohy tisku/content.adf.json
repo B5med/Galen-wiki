@@ -42,6 +42,7 @@
             "id": "cedc0819-07a8-48de-9d86-4eeb9fe1b2d2",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "037570fefbe7",
             "height": 116
           }
         }
@@ -49,6 +50,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "3d3ab7cc523c"
+      },
       "content": [
         {
           "text": "Záložky Předlohy tisku slouží pro vytváření a editaci předloh tisku formulářů.",
@@ -87,7 +91,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "e6a256099787"
       },
       "content": [
         {
@@ -98,6 +103,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "ea8a75811c5f"
+      },
       "content": [
         {
           "text": "Uživatelé mohou předlohy pouze přidávat. Po stisknutí zeleného tlačítka Plus v části Předlohy se zobrazí okno na přidání nové předlohy.",
@@ -121,16 +129,23 @@
             "id": "48c0b687-9aed-4eaf-a7b7-2aa9b2a49a45",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "4ee7f35899a1",
             "height": 247
           }
         }
       ]
     },
     {
-      "type": "paragraph"
+      "type": "paragraph",
+      "attrs": {
+        "localId": "53efa1e2ecd3"
+      }
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "b47a707bc99e"
+      },
       "content": [
         {
           "text": "Zde je potřeba zadat mj. ",
@@ -167,6 +182,7 @@
             "id": "38bcb83f-5a29-496e-b52f-57d9feabba10",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "116314633484",
             "height": 154
           }
         }
@@ -174,6 +190,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "49f47d2d49e3"
+      },
       "content": [
         {
           "text": "Naopak ",
@@ -206,10 +225,11 @@
           "type": "media",
           "attrs": {
             "width": 994,
-            "alt": "image-20250618-132154.png",
-            "id": "9685da42-39e1-466b-8047-b44a7cac99ff",
+            "alt": "image-20261215-094519.png",
+            "id": "4d2a1fca-f158-4f76-a892-06ea32c0e328",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "9d2c2d04e03d",
             "height": 279
           }
         }
@@ -217,6 +237,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a2e8b7341433"
+      },
       "content": [
         {
           "text": "Danou předlohu lze omezit pouze pro vybranou ",
@@ -240,7 +263,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "86c370806857"
       },
       "content": [
         {
@@ -265,6 +289,7 @@
             "id": "e1f669ff-481e-4d9f-99fc-982511774790",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "c6a7f57e0235",
             "height": 98
           }
         }
@@ -272,6 +297,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "04baff067ab6"
+      },
       "content": [
         {
           "text": "Varianty lze vytvořit dvěma způsoby (oba způsoby pracují bez omezení, zda je jedná o předlohu uživatelskou či nikoliv):",
@@ -281,12 +309,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "a70616e15099"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "c796d01e10f3"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "8b213a4df1db"
+              },
               "content": [
                 {
                   "text": "stisknutím zeleného tlačítku Plus v části Varianty - vytvoří novou prázdnou variantu",
@@ -298,9 +335,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "64e37a9f708b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "6114a76b9cfd"
+              },
               "content": [
                 {
                   "text": "tlačítkem Kopie po označení jiné varianty – vytvoří identickou kopii označené varianty (tlačítko Kopie je aktivní pouze ve chvíli, kdy je vytvořena a označena jedna varianta). V případě, kdy je vytvářena kopie el. laboratorní žádanky, zkopírují se také její nastavení (mapovací soubor, cesta pro uložení eŽádanky na serveru).",
@@ -314,6 +357,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "c3fc7e0a9287"
+      },
       "content": [
         {
           "text": "Po stisku tlačítka kopie se zobrazí okno, ve kterém uživatel definuje, do jaké předlohy tisku se má nově vytvořená kopie varianty zařadit.",
@@ -337,6 +383,7 @@
             "id": "5848cd39-609a-4a8e-a4c1-4d83a91e197c",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "59c8c161d6eb",
             "height": 272
           }
         }
@@ -345,14 +392,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "cb115e82a04a",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5c329b152148"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "14192fc81786"
+              },
               "content": [
                 {
                   "text": "Do stejné předlohy",
@@ -371,9 +425,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "110abed1e4f0"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bd8e39e1a454"
+              },
               "content": [
                 {
                   "text": "Do nové předlohy",
@@ -392,9 +452,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "2d7f31d10036"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a9250cc419ff"
+              },
               "content": [
                 {
                   "text": "Do jiné existující předlohy",
@@ -415,6 +481,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "37405f33ec6b"
+      },
       "content": [
         {
           "text": "Tlačítko Zakázat pro uživatele slouží k tomu, aby mohla varianta, která není uživatelská, být skryta pro uživatele daného prostředí a společnosti.",
@@ -425,7 +494,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "1b028cb78c41"
       },
       "content": [
         {
@@ -450,6 +520,7 @@
             "id": "4400e4a6-6d4e-43e9-b942-743a0d5a31cc",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "ca11707a5e60",
             "height": 597
           }
         }
@@ -457,6 +528,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "200494d645fc"
+      },
       "content": [
         {
           "text": "V tomto okně se vytváří obsah formuláře",
@@ -466,12 +540,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "5cec0d88dfac"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "b0c3030f4dbd"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "d2238540985b"
+              },
               "content": [
                 {
                   "text": "Zveřejnit",
@@ -481,12 +564,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "c8681c474ec3"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "ece6aefd1a28"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "abb57f6870e9"
+                      },
                       "content": [
                         {
                           "text": "publikuje formulář na daném prostředí pro danou společnost",
@@ -498,9 +590,15 @@
                 },
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "4fb84aa3f097"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "61ab8187bc8b"
+                      },
                       "content": [
                         {
                           "text": "ke konkrétní variantě je možné přidat komentář (např. v čem spočívá změna oproti předešlé verzi), který se zobrazí v záložce historie",
@@ -516,9 +614,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "d1fd02c0a0be"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "6d138a5e0004"
+              },
               "content": [
                 {
                   "text": "Historie",
@@ -528,12 +632,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "853886fc88dc"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "0492b8074505"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "e0282c124229"
+                      },
                       "content": [
                         {
                           "text": "přehled zveřejněných verzí varianty",
@@ -545,9 +658,15 @@
                 },
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "fe0c2e51307f"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "09237ed84357"
+                      },
                       "content": [
                         {
                           "text": "po označení dané varianty je možné se k ní vrátit po stisknutí příslušného tlačítka",
@@ -563,9 +682,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5f5f3c3b8b34"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "10dfe849e952"
+              },
               "content": [
                 {
                   "text": "Obsah a Pozadí",
@@ -575,12 +700,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "59c5866a47cb"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "c8442bb8bee2"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "bbf3d896f81a"
+                      },
                       "content": [
                         {
                           "text": "slouží pro překlikávání mezi úpravou obsahu a pozadí formuláře",
@@ -596,9 +730,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "bffff81ba121"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "3a9801036447"
+              },
               "content": [
                 {
                   "text": "Checkbox Aktivní",
@@ -610,9 +750,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "edbd6aaee836"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "86eab80d4873"
+              },
               "content": [
                 {
                   "text": "Název",
@@ -622,12 +768,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "04248570fcbf"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "b189a8a91f86"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "188d98425d22"
+                      },
                       "content": [
                         {
                           "text": "název varianty dokumentu, pod kterým se zobrazuje uživatelům",
@@ -643,9 +798,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5de321aafce0"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e4fe1f5984a8"
+              },
               "content": [
                 {
                   "text": "Typ dokumentace",
@@ -655,12 +816,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "ee1fd2c6f8f8"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "e89223182463"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "ca16669142f4"
+                      },
                       "content": [
                         {
                           "text": "výběrové pole Typ dokumentace s možnostmi Kurativa a PLS. Vybraný typ dokumentace se uloží jako výchozí hodnota typu dokumentace pro daný formulář. Tuto výchozí hodnotu je v následné práci s formulářem u konkrétního pacienta možno změnit.",
@@ -676,9 +846,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "adda9ded2971"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "dc52ae95e69a"
+              },
               "content": [
                 {
                   "text": "Omezit pro odbornost",
@@ -690,9 +866,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "b482f4cca9db"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "80a3a1177719"
+              },
               "content": [
                 {
                   "text": "Nekopírovat do jiné varianty",
@@ -702,12 +884,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "0b7691cae6fb"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "dcd43a7260d7"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "d4681819bfa3"
+                      },
                       "content": [
                         {
                           "text": "dekurzu lze již vystavené formuláře metodou Drag&Drop kopírovat (již vystavený formulář lze přenést do aktuálního data a vytvořit formulář s identickým obsahem k danému dni). Pokud je tento checkbox zaškrtnut, nelze tuto funkcionalitu u daného formuláře použít.",
@@ -723,9 +914,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "44e5cf720f5f"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "ed68f3303492"
+              },
               "content": [
                 {
                   "text": "Vytvářet jen z vyšetření",
@@ -735,12 +932,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "bc7cd95061d5"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "df08cffc62ab"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "15c34c3296d3"
+                      },
                       "content": [
                         {
                           "text": "formulář se nebude nabízet uživatelům v oblasti Formuláře, bude dostupný pouze jako výstup konkrétního vyšetření",
@@ -756,9 +962,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "056a1ae3d960"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "a5906a3f75a6"
+              },
               "content": [
                 {
                   "text": "Pozadí",
@@ -768,12 +980,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "05151b730e0b"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "9d4a23f7d552"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "3541faf59180"
+                      },
                       "content": [
                         {
                           "text": "(…) zde je možné nahrát obrázek, který bude sloužit jako pozadí formuláře",
@@ -792,7 +1013,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "6bc2134a9c56"
       },
       "content": [
         {
@@ -803,6 +1025,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "19c3d42b761c"
+      },
       "content": [
         {
           "text": "Pomocí položky Parametr-seznam ",
@@ -816,6 +1041,7 @@
             "id": "af62481a-6996-4c41-b560-a8b715971c22",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "73931e4dc0c5",
             "height": 19
           }
         },
@@ -848,6 +1074,7 @@
             "id": "2f893c03-2aee-4527-8fec-7ada71745df6",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "f6f181e3b7e1",
             "height": 281
           }
         }
@@ -855,6 +1082,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "1f7bf999133a"
+      },
       "content": [
         {
           "text": "Takto zadané položky ve formuláři vypadají takto ",
@@ -868,6 +1098,7 @@
             "id": "0bd52098-0477-419a-9743-899afc5475f4",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "ea286f57e0e0",
             "height": 27
           }
         },
@@ -883,6 +1114,7 @@
             "id": "e09ff289-2065-44a5-8811-85230cae7217",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "a7e4f1e753d4",
             "height": 17
           }
         },
@@ -894,6 +1126,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "496398d5faa2"
+      },
       "content": [
         {
           "text": "Pomocí dalších vlastností lze nastavit:",
@@ -904,14 +1139,21 @@
     {
       "type": "orderedList",
       "attrs": {
+        "localId": "d3a89458c2e9",
         "order": 1
       },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "95bbad4249a0"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "e32b9229322b"
+              },
               "content": [
                 {
                   "text": "Rozestup mezi položkami – vlastnost Spacing.",
@@ -923,9 +1165,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "cf8cb77b10e6"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "3a51d57e6d93"
+              },
               "content": [
                 {
                   "text": "Orientaci položek – vlastnost Orientation (horizontální nebo vertikální).",
@@ -940,7 +1188,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "70a712b5d1d9"
       },
       "content": [
         {
@@ -951,6 +1200,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "befba25dcb74"
+      },
       "content": [
         {
           "text": "Pomocí položky Parametr-Combobox ",
@@ -964,6 +1216,7 @@
             "id": "c614c194-f5ac-4d11-982b-86e14120e005",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "b8116f4e1b58",
             "height": 19
           }
         },
@@ -989,6 +1242,7 @@
             "id": "c070df01-c636-4bec-b01f-4e71bea0d8ac",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "fc72df015f76",
             "height": 159
           }
         }
@@ -996,6 +1250,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6cc955e01061"
+      },
       "content": [
         {
           "text": "Ve formuláři pak vytvořená položka vypadá takto",
@@ -1009,6 +1266,7 @@
             "id": "9d4d7d66-344c-4983-a310-d496498da6e3",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "14da1864b85a",
             "height": 26
           }
         },
@@ -1034,6 +1292,7 @@
             "id": "6f1766f7-d890-41fc-89d5-6f521cd18039",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "49cb5362e710",
             "height": 78
           }
         }
@@ -1041,6 +1300,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "b4a7d5c6b65f"
+      },
       "content": [
         {
           "text": " resp. takto ",
@@ -1054,6 +1316,7 @@
             "id": "494e90b6-6b63-41ad-9744-c9b50330b5ac",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "ce1a3e775fd6",
             "height": 28
           }
         },
@@ -1069,6 +1332,7 @@
             "id": "214e370e-17f0-4f98-a31a-b2d233acee87",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "61a43a4cf8b1",
             "height": 16
           }
         },
@@ -1081,7 +1345,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "15d06a1f296e"
       },
       "content": [
         {
@@ -1092,6 +1357,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "cfd1b0c0c9e1"
+      },
       "content": [
         {
           "text": "Pomocí položky Parametr – Číselník ",
@@ -1105,6 +1373,7 @@
             "id": "14646e26-2ffd-498e-91aa-e824e837d59d",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "9137c22544ae",
             "height": 23
           }
         },
@@ -1130,6 +1399,7 @@
             "id": "a854df77-9574-4516-8e77-aaeea5cd34e0",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "99843e76e0d6",
             "height": 63
           }
         }
@@ -1137,6 +1407,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "93f50eb7dad0"
+      },
       "content": [
         {
           "text": "Zde uživatel zadá PropertyName (požadavky na něj jsou specifikovány v tooltipu) a vybere číselník, se kterým má položka/položky ve formuláři pracovat. Po výběru konkrétního číselníku se zobrazí nabídka sloupců daného číselníku, jejichž obsah se bude dotahovat do kolonek formuláře (platí 1 sloupec číselníku = 1 kolonka ve formuláři).",
@@ -1160,6 +1433,7 @@
             "id": "d96db9f1-a2b3-4c0f-ba63-5b6ab01ce7cf",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "ab2c253e2aee",
             "height": 114
           }
         }
@@ -1167,6 +1441,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8b9f22af0f77"
+      },
       "content": [
         {
           "text": "Sloupec (kolonka) Kód je povinný vždy. U této kolonky se ve formuláři zobrazuje šipka pro rozkliknutí a následný výběr položky z číselníku. Tuto kolonku je však možné pro tisk skrýt (tzn. zobrazí se ve formuláři, nikoli však v tisku) ve vlastnostech dané kolonky (HideForPrint = True).",
@@ -1176,6 +1453,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "25f222834bcd"
+      },
       "content": [
         {
           "text": "Po výběru sloupců/položek se vybrané položky přidají do formuláře do levého horního roku. Pouze položka kód se zobrazí v místě, kam byl umístěn parametr (ikona).",
@@ -1185,6 +1465,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "89e4fcfac6bd"
+      },
       "content": [
         {
           "text": "Po vložení položek z číselníku do formuláře je možné následně přidat další položku ze stejného číselníku. Stačí označit jednu ze stávajících položek ve formuláři, které k danému číselníku, ze kterého chce uživatel přidat další položku, a stisknout zelené tlačítko PLUS ",
@@ -1198,6 +1481,7 @@
             "id": "247e13ec-f6a6-48a5-ac85-76ad536136e1",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "0131d8854d27",
             "height": 27
           }
         },
@@ -1210,7 +1494,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "77b803943604"
       },
       "content": [
         {
@@ -1221,6 +1506,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a211f3df4733"
+      },
       "content": [
         {
           "text": "Do předlohy tisku lze vložit obrázek přetažením ikony ",
@@ -1234,6 +1522,7 @@
             "id": "5749d453-0c7d-413c-a5f2-b276862aebc5",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "6da7c64d97bf",
             "height": 22
           }
         },
@@ -1245,6 +1534,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d4688478b5cd"
+      },
       "content": [
         {
           "text": "V závislosti na tom, jestli se uživatel pohybuje ve vrstvě pro editaci obsahu ",
@@ -1258,6 +1550,7 @@
             "id": "1d8fc182-cc8f-460d-98d8-affe2237818d",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "81bfa559a9ff",
             "height": 64
           }
         },
@@ -1273,6 +1566,7 @@
             "id": "820b8c94-7858-4dd1-bead-5a6c94abae86",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "524d8ea6c038",
             "height": 62
           }
         },
@@ -1284,6 +1578,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "a4b71ab30d02"
+      },
       "content": [
         {
           "text": "Po umístění obrázku do předlohy tisku lze změnit jeho pozici nebo velikost.",
@@ -1294,7 +1591,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "5fa70b9b3bdb"
       },
       "content": [
         {
@@ -1305,6 +1603,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "647754b6dc09"
+      },
       "content": [
         {
           "text": "Upravovanou předlohu tisku je možné přiblížit posuvníkem, případně kolečkem myši. Zpět na hodnotu 100% je možné se vrátit po kliknutí na ikonu ",
@@ -1318,6 +1619,7 @@
             "id": "d907ade9-4aee-485c-bd06-eeb9fc9e3847",
             "collection": "contentId-49446938",
             "type": "image",
+            "localId": "65626fd498c3",
             "height": 20
           }
         },
@@ -1343,6 +1645,7 @@
             "id": "62fd3283-9640-454f-83d2-b884e4545ab7",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "c01f53668f4a",
             "height": 128
           }
         }
@@ -1351,7 +1654,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "2f7f5373a961"
       },
       "content": [
         {
@@ -1362,6 +1666,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "85082cc7949c"
+      },
       "content": [
         {
           "text": "Během procesu vytváření daného formuláře bude uživatel mít potřebu ověřovat, jak se daný formulář bude zobrazovat uživatelům. Formulář v tuto chvíli nepublikuje, ale pouze ukládá.",
@@ -1371,6 +1678,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "7e56e81f01ec"
+      },
       "content": [
         {
           "text": "Pro zobrazení nově vytvořeného formuláře mezi formuláři v nabídce pro uživatele je potřeba zaškrtnout checkbox „Načítat testovací definice“.",
@@ -1394,6 +1704,7 @@
             "id": "558da37f-0d93-4288-b8e2-3c9a20ffef7a",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "1aa855492c8a",
             "height": 98
           }
         }
@@ -1401,6 +1712,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "6dface153922"
+      },
       "content": [
         {
           "text": "Jakmile je daná varianta formuláře připravena k tomu, aby byla používána všemi uživateli, je možné ji publikovat.",
@@ -1410,12 +1724,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "eed736e84eeb"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "ecab669c957b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "bced64b3e919"
+              },
               "content": [
                 {
                   "text": "tlačítkem ",
@@ -1440,9 +1763,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "39dec821f308"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "8cae9ddf6366"
+              },
               "content": [
                 {
                   "text": "tlačítkem ",
@@ -1470,7 +1799,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2
+        "level": 2,
+        "localId": "ab99fc488cb8"
       },
       "content": [
         {
@@ -1495,6 +1825,7 @@
             "id": "6effb5fe-7809-44d4-b938-ace3b7a6df56",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "66131d66bf1a",
             "height": 74
           }
         }
@@ -1502,6 +1833,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8a5b17a91f93"
+      },
       "content": [
         {
           "text": "Záložka Obrázky slouží pro správu obrázků, které slouží jako pozadí formulářů.",
@@ -1512,7 +1846,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "39339e15b28d"
       },
       "content": [
         {
@@ -1523,12 +1858,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "27e62af8da0d"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "26127d9b3fb7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "42c5336eb210"
+              },
               "content": [
                 {
                   "text": "Zelené tlačítko Plus – slouží pro nahrání nového obrázku z disku počítače. Maximální velikost jednoho obrázku je omezena na 2MB.",
@@ -1540,9 +1884,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "855aea6bb1e7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "424ffb691b20"
+              },
               "content": [
                 {
                   "text": "Uživatelské",
@@ -1552,12 +1902,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "432f1609492d"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "dd38640702c3"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "3b584d30572f"
+                      },
                       "content": [
                         {
                           "text": "Nic – zobrazí všechny obrázky dostupné pro danou společnost na daném prostředí",
@@ -1569,9 +1928,15 @@
                 },
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "1588f718c2cc"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "d5c61694eb73"
+                      },
                       "content": [
                         {
                           "text": "Ano – obrázek byl nahrán uživatelem a je výhradně v jeho správě",
@@ -1583,9 +1948,15 @@
                 },
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "1cf0140b5a43"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "ffc90136f07b"
+                      },
                       "content": [
                         {
                           "text": "Ne – obrázek byl nahrán správcem FG",
@@ -1601,9 +1972,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "4625198c8010"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "7c1d3e63c565"
+              },
               "content": [
                 {
                   "text": "Jen aktivní – výchozí hodnota je zaškrtnuto, zobrazí pouze obrázky, které jsou označeny jako aktivní",
@@ -1615,9 +1992,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "22ecdfcd5469"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b25f1c61691c"
+              },
               "content": [
                 {
                   "text": "Typ – slouží pro lepší orientaci v nahraných obrázcích",
@@ -1627,12 +2010,21 @@
             },
             {
               "type": "bulletList",
+              "attrs": {
+                "localId": "d1f4a44d735a"
+              },
               "content": [
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "4dd045d5be20"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "166cae41b258"
+                      },
                       "content": [
                         {
                           "text": "Pozadí – předpokládá, že obrázek bude použit jako pozadí formuláře (ne však výhradně)",
@@ -1644,9 +2036,15 @@
                 },
                 {
                   "type": "listItem",
+                  "attrs": {
+                    "localId": "b1f997ec1857"
+                  },
                   "content": [
                     {
                       "type": "paragraph",
+                      "attrs": {
+                        "localId": "06f51af8eb9a"
+                      },
                       "content": [
                         {
                           "text": "Obrázek – předpokládá, že obrázek bude použit v obsahu formuláře",
@@ -1662,9 +2060,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "f6ba65152aeb"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "c653d822a353"
+              },
               "content": [
                 {
                   "text": "Využitá kapacita – celková kapacita pro nahrané obrázky je pro uživatele na dané společnosti 1GB.",
@@ -1679,7 +2083,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 3
+        "level": 3,
+        "localId": "4e036939be0b"
       },
       "content": [
         {
@@ -1704,6 +2109,7 @@
             "id": "a3d5cce8-69ab-467a-9954-4562548b6aa3",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "ad8501ece47b",
             "height": 28
           }
         }
@@ -1711,6 +2117,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "d21c34dff938"
+      },
       "content": [
         {
           "text": "Kromě zeleného tlačítka Plus, pomocí kterého je možné nahrát nový obrázek, je možné obrázky",
@@ -1721,7 +2130,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "ba7f1899862b"
       },
       "content": [
         {
@@ -1737,6 +2147,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "8b6914e043dc"
+      },
       "content": [
         {
           "text": "Po vybrání obrázku a stisknutí modrého tlačítka editovat se otevře nové okno, ve kterém je možné změnit to:",
@@ -1760,6 +2173,7 @@
             "id": "7cd2579f-a409-4514-9824-3b48b2dfd3d1",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "8db133793a5a",
             "height": 52
           }
         }
@@ -1767,12 +2181,21 @@
     },
     {
       "type": "bulletList",
+      "attrs": {
+        "localId": "4eb04bd5e484"
+      },
       "content": [
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "cd4b1bc38e48"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b08b1c0b248f"
+              },
               "content": [
                 {
                   "text": "zda je obrázek aktivní",
@@ -1784,9 +2207,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5c0a8f295a9b"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "2bb4e34a28a6"
+              },
               "content": [
                 {
                   "text": "název obrázku",
@@ -1798,9 +2227,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "5142b89a5ba7"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "b2cd8c7de34d"
+              },
               "content": [
                 {
                   "text": "přidat k obrázku poznámku (tato poznámka slouží jen pro toto okno, nikam jinam se nepřenáší)",
@@ -1812,9 +2247,15 @@
         },
         {
           "type": "listItem",
+          "attrs": {
+            "localId": "9bd26d59e893"
+          },
           "content": [
             {
               "type": "paragraph",
+              "attrs": {
+                "localId": "0dda06ad67e6"
+              },
               "content": [
                 {
                   "text": "změnit obrázek kliknutím na Vybrat soubor… Po kliknutí se zobrazí upozornění bez ohledu na to, zda ej obrázek použit jako podklad formuláře, či nikoli.",
@@ -1842,6 +2283,7 @@
             "id": "f0e681a0-402a-4aa9-a5ef-1639513e18ed",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "205212d2c46b",
             "height": 73
           }
         }
@@ -1850,7 +2292,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 4
+        "level": 4,
+        "localId": "b4ba85ca7eec"
       },
       "content": [
         {
@@ -1866,6 +2309,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "44d11630d887"
+      },
       "content": [
         {
           "text": "Obrázek je možné mazat stisknutím červeného tlačítka Mínus. Pokud obrázek není použit jako podklad formuláře, bude ihned smazán. Pokud je obrázek použit jako podklad formuláře, tak jej není možné mazat a zobrazí se informace:",
@@ -1889,6 +2335,7 @@
             "id": "99f1170d-b49e-4221-9dca-5b8d0fb77b9e",
             "collection": "contentId-49446938",
             "type": "file",
+            "localId": "7cf3a44b7b9d",
             "height": 87
           }
         }
@@ -1896,6 +2343,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "1cedbcd74cd0"
+      },
       "content": [
         {
           "text": "Obrázek se jako podklad do formuláře nahrává do konkrétní varianty formuláře v záložce Předlohy tisku.",

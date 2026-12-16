@@ -1,7 +1,7 @@
 ---
 title: "Registrace pacienta v Kartotéce"
-version: 2
-updated_at: 2026-12-09
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/457441282
 ---
 
@@ -17,7 +17,7 @@ V záložce *Kartotéka* se nachází seznam Vašich pacientů. Po výběru konk
 
 V případě, že chcete zaregistrovat pacienta bez vykázání registrační dávky na pojišťovnu (např. omylem odregistrovaný pacient nebo návrat z archivu), můžete tak udělat ve Správě kartoték. Vyberte daného pacienta a na pravé straně se zobrazí přehled registrací.
 
-![Snímka obrazovky 2026-06-16 142454.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Registrace pacienta v Kartotéce/assets/Snímka obrazovky 2026-06-16 142454.png>)
+![image-20261215-095313.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Registrace pacienta v Kartotéce/assets/image-20261215-095313.png>)
 Novou registraci vytvoříte kliknutím na plus. Aby nedošlo k vykázání dávky, je nutné zaškrtnout políčko *Migrace*.
 
 ![Snímka obrazovky 2026-06-16 141226.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Registrace pacienta v Kartotéce/assets/Snímka obrazovky 2026-06-16 141226.png>)

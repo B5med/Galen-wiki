@@ -1,13 +1,13 @@
 ---
 title: "Nastavení kalendáře"
-version: 3
-updated_at: 2026-12-10
+version: 4
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/77365253
 ---
 
 # Nastavení kalendáře
 
-![image-20261210-091500.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Nastavení kalendářů/Nastavení kalendáře/assets/image-20261210-091500.png>)
+![image-20261215-092616.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Nastavení kalendářů/Nastavení kalendáře/assets/image-20261215-092616.png>)
 **Aktivní** deaktivuje kalendář
 **Odpovědné pracoviště** určuje, na kterém pracovišti je možné do kalendáře objednávat. Další pracoviště je možné přidat/odebrat vpravo v části **Právo přístupu** – u každého pracoviště je možné nastavit, zda do kalendáře nahlíží nebo ho edituje (zaškrtnutím checkboxu „Editace“). Odpovědné pracoviště nemusí být vyplněné, pak bude kalendář dostupný na všech pracovištích.
 **Uživatel** do bloku mohou objednávat všichni uživatelé, jméno lékaře se může využít při vytváření šablony notifikace

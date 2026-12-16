@@ -1,7 +1,7 @@
 ---
 title: "Předlohy tisku"
-version: 4
-updated_at: 2025-06-19
+version: 5
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/49446938
 ---
 
@@ -24,7 +24,7 @@ Zde je potřeba zadat mj. **Druh formuláře**. Jedná se o číselník kategori
 ![image-20250618-132121.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Předlohy tisku/assets/image-20250618-132121.png>)
 Naopak **Oblast**je textovým polem, tzn. tu si uživatelé dané společnosti na daném prostředí definují sami (pro danou uživatelskou předlohu, nikoli pro všechny předlohy). Formuláře se pod danou oblast zařazují pouze na základě přesného názvu oblasti, a proto by se měl uživatel vyvarovat překlepům. Naopak tak lze pod oblast, která byla vytvořena ze strany FG, zařadit i uživatelskou předlohu. Oblasti uvozují jednotlivé sloupce pro třídění formulářů (LK, OSSZ, Ostatní, Pracovní, apod.).
 
-![image-20250618-132154.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Předlohy tisku/assets/image-20250618-132154.png>)
+![image-20261215-094519.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Předlohy tisku/assets/image-20261215-094519.png>)
 Danou předlohu lze omezit pouze pro vybranou **Odbornost**. Takto funkcionalita pracuje tak, že pokud má uživatel přístup na pracoviště s uvedenou odborností, uvidí tento formulář na jakémkoli pracovišti.
 
 ## Varianty

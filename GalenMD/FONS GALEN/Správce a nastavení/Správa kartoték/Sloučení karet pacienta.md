@@ -1,7 +1,7 @@
 ---
 title: "Sloučení karet pacienta"
-version: 2
-updated_at: 2026-05-13
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/399638530
 ---
 
@@ -23,6 +23,6 @@ Po výběru obou pacientů:
 1. Klikněte na tlačítko Analyzovat – systém zobrazí přehled dat, která se při sloučení nepřenesou.
 2. Klikněte na tlačítko Sloučit – dojde k trvalému sloučení duplicitních karet.
 
-![Snímka obrazovky 2026-04-30 104100.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Sloučení karet pacienta/assets/Snímka obrazovky 2026-04-30 104100.png>)
+![image-20261215-095154.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa kartoték/Sloučení karet pacienta/assets/image-20261215-095154.png>)
 > [!warning]
 > Při slučování pacientů, u kterých jsou vyplněny údaje na obou kartách, systém uživatele na tuto skutečnost upozorní.

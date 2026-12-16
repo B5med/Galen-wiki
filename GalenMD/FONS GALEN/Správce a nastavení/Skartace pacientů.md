@@ -1,7 +1,7 @@
 ---
 title: "Skartace pacientů"
-version: 1
-updated_at: 2025-07-01
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/61079557
 ---
 
@@ -69,7 +69,7 @@ Pro potvrzení filtru slouží tlačítko *Aplikovat* a pro zrušení filtru tla
 
 Dokumentace navržená ke skartaci:
 
-![image-20250701-082652.png](<../../../pages/FONS GALEN/Správce a nastavení/Skartace pacientů/assets/image-20250701-082652.png>)
+![image-20261215-094929.png](<../../../pages/FONS GALEN/Správce a nastavení/Skartace pacientů/assets/image-20261215-094929.png>)
 **Obrazovka Záznamy o skartaci** slouží k zobrazení údajů o skartované dokumentaci. Obrazovka se skládá z lišty se záložkami Návrhy a Záznamy, filtru a tabulky se záznamy.
 
 **Záložky**
@@ -103,7 +103,7 @@ Pro potvrzení filtru slouží tlačítko *Aplikovat* a pro zrušení filtru tla
 
 Poznámka
 
-![image-20250701-082727.png](<../../../pages/FONS GALEN/Správce a nastavení/Skartace pacientů/assets/image-20250701-082727.png>)
+![image-20261215-095227.png](<../../../pages/FONS GALEN/Správce a nastavení/Skartace pacientů/assets/image-20261215-095227.png>)
 
 ## **Zapnutí modulu Skartace**
 

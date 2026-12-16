@@ -1,7 +1,7 @@
 ---
 title: "Percentilové grafy krevního tlaku (pediatr)"
-version: 6
-updated_at: 2026-10-16
+version: 7
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/638517250
 ---
 
@@ -11,7 +11,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/638517250
 
 Záložka **Tlak** v grafu výsledků měření zobrazuje pro odbornost **Praktický lékař pro děti a dorost (002)** percentilová pásma systolického (STK) a diastolického (DTK) krevního tlaku. Hodnocení vychází z referenčních hodnot dle pohlaví, věku a výškového percentilu dítěte (Cor Vasa 2009).
 
-![image-20261016-083758.png](<../../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Historie pacienta/Percentilové grafy krevního tlaku (pediatr)/assets/image-20261016-083758.png>)
+![image-20261215-125432.png](<../../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Historie pacienta/Percentilové grafy krevního tlaku (pediatr)/assets/image-20261215-125432.png>)
 
 ## Kde funkci najdu
 

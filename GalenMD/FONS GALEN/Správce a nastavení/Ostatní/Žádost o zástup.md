@@ -1,7 +1,7 @@
 ---
 title: "Žádost o zástup"
-version: 1
-updated_at: 2025-09-17
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/119996419
 ---
 
@@ -14,7 +14,7 @@ Nejdříve je nutné, aby uživatel v roli*Správce* umožnil vybraným uživate
 ![image-20250917-075134.png](<../../../../pages/FONS GALEN/Správce a nastavení/Ostatní/Žádost o zástup/assets/image-20250917-075134.png>)
 Po přihlášení uživatele (s rolí Zdravotník + Schvalovatele zástupu tj, Vedoucí) do Galenu, se zobrazí výběr pracoviště - Ostatní, pod kterým jsou k dispozici zvolené dostupné moduly. Po kliknutí na modul Zástup se otevře okno se zaslanými žádostmi o zástup ke schválení viz obrázek níže. V pravém horním rohu se zobrazuje také číselná informace, kolik čeká nových žádostí ke schválení. Veškeré žádosti je možné si filtrovat dle stavu žádosti. Po výběru žádosti zaktivuje Schvalovatel příslušná tlačítka Schválit, Zamítnout, Zrušit nebo vytvořit novou tlačítkem Plus. Jakmile je žádost schválena, pošle se upozornění o schválení žadateli a vzniknou mu uživatelská práva na pracovišti, na kterém bude zastupovat. V případě nepřítomnosti Vedoucího žádosti schvaluje administrátor, ten musí mít též od *Správce* povolenou *roli Schvalovatel zástupů*.
 
-![image-20250917-075158.png](<../../../../pages/FONS GALEN/Správce a nastavení/Ostatní/Žádost o zástup/assets/image-20250917-075158.png>)
+![image-20261215-095412.png](<../../../../pages/FONS GALEN/Správce a nastavení/Ostatní/Žádost o zástup/assets/image-20261215-095412.png>)
 Jedná-li se o pracovníka, který o zástup a jeho schválení bude žádat tj. Žadatel, je třeba, aby mu uživatel *Správce* zaškrtl *role zdravotník*a v dostupných modulech *Zástup* viz obrázek, případně další potřebné moduly.
 
 ![image-20250917-075211.png](<../../../../pages/FONS GALEN/Správce a nastavení/Ostatní/Žádost o zástup/assets/image-20250917-075211.png>)

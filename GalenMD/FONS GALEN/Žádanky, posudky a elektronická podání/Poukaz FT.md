@@ -1,7 +1,7 @@
 ---
 title: "Poukaz FT"
-version: 5
-updated_at: 2026-12-14
+version: 8
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/61440018
 ---
 
@@ -37,63 +37,85 @@ Okno s evidovanými poukazy obsahuje základní filtrace (v levé části) a sez
 
 Do vytvářeného poukazu se nakopírují základní identifikační údaje z kartotéky. Dále je nutné zadat několik povinných informací, které jsou ve formuláři označeny červenou hvězdičkou. Zejména se jedná o:
 
-- Přiřazen na prac.:  pracoviště (odr. 902), na které je poukaz FT přiřazen a bude terapii realizovat
-- Typ dokumentace je přednastaven na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.
-- Počet návštěv: návštěvy, během kterých mají být předepsané výkony realizovány, výchozí hodnotu si pracoviště nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
-- Vystaven: datum vystavení poukazu lékařem
-- Evidováno k: datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.
-- Zahájení terapie do: vypočítá se jako datum vystavení + *Výchozí doba do zahájení a* udává datum, do kterého musí být proveden a vykázán výkon na daný poukaz, výchozí počet dní si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+- **Šablona:** Výběr z uložených šablon. Po načtení šablony se textová pole poukazu přepíší hodnotami ze šablony a výkony se doplní na konec seznamu výkonů.
+- **Č. poukazu:** automaticky přiděleno.
+- **Přiřazen na prac.:** Pracoviště (odb. 902), na které je poukaz FT přiřazen a bude terapii realizovat.
+- **Typ dokumentace:** Přednastaven na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.
+- **Počet návštěv:** návštěvy, během kterých mají být předepsané výkony realizovány, výchozí hodnotu si pracoviště nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+- **Vystaven:** Datum vystavení poukazu lékařem.
+- **Evidováno k:** Datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.
+- **Zahájení terapie do:** Vypočítá se jako datum vystavení + *Výchozí doba do zahájení a* udává datum, do kterého musí být proveden a vykázán výkon na daný poukaz, výchozí počet dní si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
 
-- Platnost do: Výchozí hodnota se vypočítá jako datum vystavení + *Výchozí platnost poukazu,*kterou si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
-- Identifikátor eŽádanky – vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola *Změny vykazování od 1. 1. 2027* na stránce Vyúčtování.
+- **Platnost do:** Výchozí hodnota se vypočítá jako datum vystavení + *Výchozí platnost poukazu,*kterou si pracoviště v měsících nastaví přes*Nástroje - Specializ. moduly - Rehabilitace*
+- **Identifikátor eŽádanky**: Vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola *Změny vykazování od 1. 1. 2027* na stránce Vyúčtování.
+- **Identifikace pacienta:** Údaje o pacientovi, které se automaticky načtou z jeho karty.
 
-- Požadovaná adresa poskytování péče: vyplňuje se v případě, že se jedná o domácí péči, jinak je možné ponechat prázdné
+- **Požadovaná adresa poskytování péče:**Vyplňuje se v případě, že se jedná o domácí péči, jinak je možné ponechat prázdné.
 
-- Informace o předepisujícím lékaři (zejména IČP a odbornost) - výběr z číselníku
+- **Předepisující lékař:** Informace o předepisujícím lékaři (zejména IČP a odbornost) - výběr z číselníku.
 
-- Diagnóza
--
+- **Diagnóza:** Hlavní diagnóza, pro kterou je fyzioterapie předepsána, výběr z číselníku diagnóz. Je možné doplnit i další diagnózy.
+- **Náhrady:** Údaje o nárocích pacienta spojených s poskytováním péče (např. doprava). Vyplňují se pouze v případě, že se na poukaz vztahují.
+- **Stav vyžadující FT:** Popis zdravotního stavu pacienta, který fyzioterapii vyžaduje (např. funkční omezení, bolest, stav po úrazu nebo operaci). Výška pole se přizpůsobí délce textu.
+- **Účel, kterého má být dosaženo:** cíl terapie, kterého má fyzioterapeut dosáhnout (např. obnovení hybnosti, zmírnění bolesti, zlepšení stability). Výška pole se přizpůsobí délce textu.
+- **Poznámka:** Doplňující informace pro realizující pracoviště. K poznámce je možné připojit přílohu.
+- **Seznam požadovaných výkonů:** tabulka výkonů, které má pracoviště v rámci terapie provést. U každého výkonu se zadává kód výkonu, předepsaný počet a případné upřesnění. Ve sloupci *Počet k vykázání* se ve výchozím stavu zobrazuje předepsaný počet, vůči kterému Galen kontroluje počet vykázaných výkonů. Text v poli *Upřesnění* se zalamuje, takže je vždy vidět celý. Pod tabulkou je nápověda k přidání dalšího výkonu a přehled skupin výkonů.
 
+![image-20250701-084420.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20250701-084420.png>)
 U některých polí (např. adresa, předepisující lékař, …) je možné využít informace z navázaných objektů. K tomu slouží ikona černého trojúhelníku vedle příslušného pole.
 
 ![image-20261214-153712.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20261214-153712.png>)
-Dále je zapotřebí vyplnit seznam požadovaných výkonů. K tomu slouží editovatelná tabulka ve spodní části dialogu.
 
-![image-20250701-084420.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20250701-084420.png>)
-Zde se zadává informace o jednotlivých výkonech a předepsaných počtech těchto výkonů. Ve sloupci *Počet k vykázání* se ve výchozím stavu zrcadlí údaj zadaný jako *Předepsaný počet*. Vůči této hodnotě následně systém kontroluje počty vykázaných výkonů.
+## **Šablony FT poukazu**
 
-Konfiguračně (viz kapitola Konfigurace) lze u určitého výkonu umožnit zadat jinou hodnotu počtu pro vykázání.
+Opakovaně používané hodnoty FT poukazu (např. diagnózu, výkony a jejich počty) je možné uložit jako šablonu a při vystavování dalšího poukazu ji jednoduše načíst.
 
-**Stav FT poukazu:**
+### **Založení šablony v modulu Nástroje**
+
+Šablony se spravují v modulu *Nástroje → Šablony → FT poukazy*. V levé části okna je seznam šablon s filtrem, v pravé části detail vybrané šablony. Novou šablonu založíte tlačítkem *Nová* a vyplníte stejné údaje jako na FT poukazu.
+
+![AdobeExpressPhotos_6d688ed1c73f4581a37bdffc34c879e4_CopyEdited-20261215-080158.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/AdobeExpressPhotos_6d688ed1c73f4581a37bdffc34c879e4_CopyEdited-20261215-080158.png>)
+Šablona se ukládá automaticky při jejím opuštění. Pokud šablona obsahuje chybu, Galen se zeptá, zda chcete změny zahodit, nebo pokračovat v úpravách.
+
+**Rozsah šablony** určuje, kdo ji uvidí a může použít:
+
+- **Uživatelský** – šablona je dostupná pouze uživateli, který ji vytvořil.
+- **Pracoviště** – šablona je dostupná všem uživatelům daného pracoviště.
+- **Společnost** – šablona je dostupná všem pracovištím společnosti.
+- **Recepce** – šablona je dostupná při vystavování FT poukazu z recepce.
+
+### **Použití šablony na FT poukazu**
+
+V okně FT poukazu je pole **Šablona**, ve kterém vyberete jednu z uložených šablon. Psaním do pole lze nabídku filtrovat. Po načtení šablony se textová pole poukazu přepíší hodnotami ze šablony. Výkony ze šablony se nepřepisují, ale doplní se na konec seznamu výkonů, takže již zadané výkony na poukazu zůstanou zachovány.
+
+![image-20261215-080327.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20261215-080327.png>)
+
+### **Uložení a aktualizace šablony přímo z poukazu**
+
+Šablonu není nutné zakládat jen v modulu Nástroje. Vyplněný poukaz lze uložit jako šablonu tlačítkem **Uložit šablonu ▾**, které nabízí dvě volby:
+
+- **Uložit jako novou šablonu…** – z aktuálně vyplněného poukazu vznikne nová šablona.
+- **Aktualizovat šablonu** – hodnoty z poukazu přepíší šablonu, která byla na poukaz načtena.
+
+## **Stav FT poukazu:**
 
 Stav poukazu může editovat pouze pracoviště, na které je FT poukaz přiřazen.
 
-## **Detail pole Stav**
+### **Detail pole Stav**
 
 ![image-20250701-084516.png](<../../../pages/FONS GALEN/Žádanky, posudky a elektronická podání/Poukaz FT/assets/image-20250701-084516.png>)
-Stavy, do kterých nemůže být FT poukaz převeden, je zašedlý.
 
 ### **Stavy**
 
-- Nový
+- Nový: Na poukaz není navázána žádná objednávka, ani z něj není vykázán žádný výkon.
 
-Na poukaz není navázána žádná objednávka, ani z něj není vykázán žádný výkon.
+- Přijatý: Na poukaz je navázána alespoň jedna objednávka, ale není na něj navázán žádný výkon.
 
-- Přijatý
+- Ve zpracování: Na FT poukaz je navázán alespoň jeden výkon.
 
-Na poukaz je navázána alespoň jedna objednávka, ale není na něj navázán žádný výkon.
+- Zpracován: Tohoto stavu FT poukaz nabývá pouze po ruční změně.
 
-- Ve zpracování
-
-Na FT poukaz je navázán alespoň jeden výkon.
-
-- Zpracován
-
-Tohoto stavu FT poukaz nabývá pouze po ruční změně.
-
-- Neplatný
-
-Tohoto stavu FT poukaz nabývá pouze po ruční změně.
+- Neplatný: Tohoto stavu FT poukaz nabývá pouze po ruční změně.
 
 ## **Vykazování péče**
 

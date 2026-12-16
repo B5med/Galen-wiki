@@ -466,7 +466,74 @@
               },
               "content": [
                 {
-                  "text": "Přiřazen na prac.:  pracoviště (odr. 902), na které je poukaz FT přiřazen a bude terapii realizovat",
+                  "text": "Šablona:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Výběr z uložených šablon. Po načtení šablony se textová pole poukazu přepíší hodnotami ze šablony a výkony se doplní na konec seznamu výkonů.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "527f16659f31"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "73c727a2086f"
+              },
+              "content": [
+                {
+                  "text": "Č. poukazu:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " automaticky přiděleno.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "0a3319235957"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c395dcc93ed0"
+              },
+              "content": [
+                {
+                  "text": "Přiřazen na prac.: ",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Pracoviště (odb. 902), na které je poukaz FT přiřazen a bude terapii realizovat.",
                   "type": "text"
                 }
               ]
@@ -486,7 +553,16 @@
               },
               "content": [
                 {
-                  "text": "Typ dokumentace je přednastaven na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.",
+                  "text": "Typ dokumentace:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Přednastaven na hodnotu Kurativa a lze jej změnit na PLS. Při volbě PLS se zobrazí doplňkové pole Zaměstnání, kde je potřeba vybrat z číselníku zaměstnání pacienta.",
                   "type": "text"
                 }
               ]
@@ -506,7 +582,16 @@
               },
               "content": [
                 {
-                  "text": "Počet návštěv: návštěvy, během kterých mají být předepsané výkony realizovány, výchozí hodnotu si pracoviště nastaví přes",
+                  "text": "Počet návštěv:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " návštěvy, během kterých mají být předepsané výkony realizovány, výchozí hodnotu si pracoviště nastaví přes",
                   "type": "text"
                 },
                 {
@@ -539,7 +624,16 @@
               },
               "content": [
                 {
-                  "text": "Vystaven: datum vystavení poukazu lékařem",
+                  "text": "Vystaven:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Datum vystavení poukazu lékařem.",
                   "type": "text"
                 }
               ]
@@ -559,7 +653,16 @@
               },
               "content": [
                 {
-                  "text": "Evidováno k: datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.",
+                  "text": "Evidováno k:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Datum, ke kterému pracoviště vykonávající rehabilitaci eviduje poukaz, důležité zejména pro dodržení maximálního počtu poukazů pro pacienta za rok a společnost (nastavuje správce společnosti v Správce - Správa organizace - Pracoviště - UI Konfigurace část Rehabilitace) a v případě PLS pro dodržení skartačních lhůt a správné evidence zaměstnavatele.",
                   "type": "text"
                 }
               ]
@@ -579,7 +682,16 @@
               },
               "content": [
                 {
-                  "text": "Zahájení terapie do: vypočítá se jako datum vystavení + ",
+                  "text": "Zahájení terapie do:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Vypočítá se jako datum vystavení + ",
                   "type": "text"
                 },
                 {
@@ -629,7 +741,16 @@
               },
               "content": [
                 {
-                  "text": "Platnost do: Výchozí hodnota se vypočítá jako datum vystavení + ",
+                  "text": "Platnost do:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Výchozí hodnota se vypočítá jako datum vystavení + ",
                   "type": "text"
                 },
                 {
@@ -671,7 +792,16 @@
               },
               "content": [
                 {
-                  "text": "Identifikátor eŽádanky – vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola ",
+                  "text": "Identifikátor eŽádanky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": ": Vyplňuje se pouze v případě, že byl poukaz vystaven elektronicky (eŽádanka). Pole je nepovinné, má max. 36 znaků a lze jej upravit i po vykázání výkonů. Vyplněný identifikátor se předává zdravotní pojišťovně ve vyúčtování (na dokladu 06); doklady s identifikátorem se vykazují v samostatné dávce, viz kapitola ",
                   "type": "text"
                 },
                 {
@@ -685,6 +815,35 @@
                 },
                 {
                   "text": " na stránce Vyúčtování.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "1442c387b7da"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "f0eeaf8aced3"
+              },
+              "content": [
+                {
+                  "text": "Identifikace pacienta:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Údaje o pacientovi, které se automaticky načtou z jeho karty.",
                   "type": "text"
                 }
               ]
@@ -712,7 +871,16 @@
               },
               "content": [
                 {
-                  "text": "Požadovaná adresa poskytování péče: vyplňuje se v případě, že se jedná o domácí péči, jinak je možné ponechat prázdné",
+                  "text": "Požadovaná adresa poskytování péče: ",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": "Vyplňuje se v případě, že se jedná o domácí péči, jinak je možné ponechat prázdné.",
                   "type": "text"
                 }
               ]
@@ -740,7 +908,16 @@
               },
               "content": [
                 {
-                  "text": "Informace o předepisujícím lékaři (zejména IČP a odbornost) - výběr z číselníku",
+                  "text": "Předepisující lékař:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Informace o předepisujícím lékaři (zejména IČP a odbornost) - výběr z číselníku.",
                   "type": "text"
                 }
               ]
@@ -768,7 +945,16 @@
               },
               "content": [
                 {
-                  "text": "Diagnóza",
+                  "text": "Diagnóza:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Hlavní diagnóza, pro kterou je fyzioterapie předepsána, výběr z číselníku diagnóz. Je možné doplnit i další diagnózy.",
                   "type": "text"
                 }
               ]
@@ -785,7 +971,207 @@
               "type": "paragraph",
               "attrs": {
                 "localId": "cba73c2ea52d"
-              }
+              },
+              "content": [
+                {
+                  "text": "Náhrady:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Údaje o nárocích pacienta spojených s poskytováním péče (např. doprava). Vyplňují se pouze v případě, že se na poukaz vztahují.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "deed94eeee8d"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "7fec433860a0"
+              },
+              "content": [
+                {
+                  "text": "Stav vyžadující FT:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Popis zdravotního stavu pacienta, který fyzioterapii vyžaduje (např. funkční omezení, bolest, stav po úrazu nebo operaci). Výška pole se přizpůsobí délce textu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "b30244ba4336"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "aecd8f64a8ee"
+              },
+              "content": [
+                {
+                  "text": "Účel, kterého má být dosaženo:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " cíl terapie, kterého má fyzioterapeut dosáhnout (např. obnovení hybnosti, zmírnění bolesti, zlepšení stability). Výška pole se přizpůsobí délce textu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "dcf8d9a32005"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "c2c243be4a7c"
+              },
+              "content": [
+                {
+                  "text": "Poznámka:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " Doplňující informace pro realizující pracoviště. K poznámce je možné připojit přílohu.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "d570ec5db80a"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "5b3fc98bf87f"
+              },
+              "content": [
+                {
+                  "text": "Seznam požadovaných výkonů:",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " tabulka výkonů, které má pracoviště v rámci terapie provést. U každého výkonu se zadává kód výkonu, předepsaný počet a případné upřesnění. Ve sloupci ",
+                  "type": "text"
+                },
+                {
+                  "text": "Počet k vykázání",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " se ve výchozím stavu zobrazuje předepsaný počet, vůči kterému Galen kontroluje počet vykázaných výkonů. Text v poli ",
+                  "type": "text"
+                },
+                {
+                  "text": "Upřesnění",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "em"
+                    }
+                  ]
+                },
+                {
+                  "text": " se zalamuje, takže je vždy vidět celý. Pod tabulkou je nápověda k přidání dalšího výkonu a přehled skupin výkonů.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1257,
+            "alt": "image-20250701-084420.png",
+            "id": "4e7fa2c4-82f2-4eed-97ae-802e0ecef6b7",
+            "collection": "contentId-61440018",
+            "type": "file",
+            "localId": "b105f4f39e09",
+            "height": 512
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "11b4252485fd"
+          },
+          "content": [
+            {
+              "text": "Seznam předepsaných výkonů",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "em"
+                }
+              ]
+            },
+            {
+              "text": " ",
+              "type": "text"
             }
           ]
         }
@@ -794,23 +1180,11 @@
     {
       "type": "paragraph",
       "attrs": {
-        "localId": "80387d17690b"
+        "localId": "e1e48d1a5374"
       },
       "content": [
         {
-          "text": " ",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "d839cc987a45"
-      },
-      "content": [
-        {
-          "text": "U některých polí (např. adresa, předepisující lékař, …) je možné využít informace z navázaných objektů. K tomu slouží ikona černého trojúhelníku vedle příslušného pole. ",
+          "text": " U některých polí (např. adresa, předepisující lékař, …) je možné využít informace z navázaných objektů. K tomu slouží ikona černého trojúhelníku vedle příslušného pole. ",
           "type": "text"
         }
       ]
@@ -852,11 +1226,91 @@
     {
       "type": "paragraph",
       "attrs": {
-        "localId": "bfd53a0c0b9b"
+        "localId": "c62c3c2f04b5"
+      }
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "9084f32d6467"
       },
       "content": [
         {
-          "text": "Dále je zapotřebí vyplnit seznam požadovaných výkonů. K tomu slouží editovatelná tabulka ve spodní části dialogu. ",
+          "text": "Šablony FT poukazu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "73a4dc3c8cc6"
+      },
+      "content": [
+        {
+          "text": "Opakovaně používané hodnoty FT poukazu (např. diagnózu, výkony a jejich počty) je možné uložit jako šablonu a při vystavování dalšího poukazu ji jednoduše načíst.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "eb06aa6d84ca"
+      },
+      "content": [
+        {
+          "text": "Založení šablony v modulu Nástroje",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "5b10b3f89a02"
+      },
+      "content": [
+        {
+          "text": "Šablony se spravují v modulu ",
+          "type": "text"
+        },
+        {
+          "text": "Nástroje → Šablony → FT poukazy",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": ". V levé části okna je seznam šablon s filtrem, v pravé části detail vybrané šablony. Novou šablonu založíte tlačítkem ",
+          "type": "text"
+        },
+        {
+          "text": "Nová",
+          "type": "text",
+          "marks": [
+            {
+              "type": "em"
+            }
+          ]
+        },
+        {
+          "text": " a vyplníte stejné údaje jako na FT poukazu.",
           "type": "text"
         }
       ]
@@ -872,32 +1326,266 @@
         {
           "type": "media",
           "attrs": {
-            "width": 1257,
-            "alt": "image-20250701-084420.png",
-            "id": "4e7fa2c4-82f2-4eed-97ae-802e0ecef6b7",
+            "width": 1908,
+            "alt": "AdobeExpressPhotos_6d688ed1c73f4581a37bdffc34c879e4_CopyEdited-20261215-080158.png",
+            "id": "db6c4083-d3e7-4c21-86d0-8df65dede1bf",
             "collection": "contentId-61440018",
             "type": "file",
-            "localId": "f3e5211a-de66-4a62-985a-1a68a65f65ec",
-            "height": 512
+            "localId": "eb2a289275e9",
+            "height": 1028
           }
         },
         {
           "type": "caption",
           "attrs": {
-            "localId": "665d700f8d6e"
+            "localId": "9e8db7fc97b7"
           },
           "content": [
             {
-              "text": "Seznam předepsaných výkonů",
+              "text": "Správa šablon je k nalezení v modulu ",
+              "type": "text"
+            },
+            {
+              "text": "Nástroje → Šablony → FT poukazy",
               "type": "text",
               "marks": [
                 {
                   "type": "em"
                 }
               ]
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "ba3d3651d508"
+      },
+      "content": [
+        {
+          "text": "Šablona se ukládá automaticky při jejím opuštění. Pokud šablona obsahuje chybu, Galen se zeptá, zda chcete změny zahodit, nebo pokračovat v úpravách.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "171190bf2de5"
+      },
+      "content": [
+        {
+          "text": "Rozsah šablony",
+          "type": "text",
+          "marks": [
             {
-              "text": " ",
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": " určuje, kdo ji uvidí a může použít:",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "bdf9849aa5ad"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c416f9a6b3a3"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "fb6b99035997"
+              },
+              "content": [
+                {
+                  "text": "Uživatelský",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – šablona je dostupná pouze uživateli, který ji vytvořil.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c5e4412aa9f6"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "77cd88ac1f40"
+              },
+              "content": [
+                {
+                  "text": "Pracoviště",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – šablona je dostupná všem uživatelům daného pracoviště.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "c426680a9a30"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "4fca0c776012"
+              },
+              "content": [
+                {
+                  "text": "Společnost",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – šablona je dostupná všem pracovištím společnosti.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "76131a66ad57"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "81bb4a12ff76"
+              },
+              "content": [
+                {
+                  "text": "Recepce",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – šablona je dostupná při vystavování FT poukazu z recepce.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 3,
+        "localId": "255602c17f4f"
+      },
+      "content": [
+        {
+          "text": "Použití šablony na FT poukazu",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "5026652c4869"
+      },
+      "content": [
+        {
+          "text": "V okně FT poukazu je pole ",
+          "type": "text"
+        },
+        {
+          "text": "Šablona",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", ve kterém vyberete jednu z uložených šablon. Psaním do pole lze nabídku filtrovat. Po načtení šablony se textová pole poukazu přepíší hodnotami ze šablony. Výkony ze šablony se nepřepisují, ale doplní se na konec seznamu výkonů, takže již zadané výkony na poukazu zůstanou zachovány.",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "mediaSingle",
+      "attrs": {
+        "layout": "center",
+        "width": 760,
+        "widthType": "pixel"
+      },
+      "content": [
+        {
+          "type": "media",
+          "attrs": {
+            "width": 1240,
+            "alt": "image-20261215-080327.png",
+            "id": "2278f05f-38cc-4a44-9454-30ef2dbe2526",
+            "collection": "contentId-61440018",
+            "type": "file",
+            "localId": "4b1ae25381ca",
+            "height": 77
+          }
+        },
+        {
+          "type": "caption",
+          "attrs": {
+            "localId": "e8753f5e18c1"
+          },
+          "content": [
+            {
+              "text": "Pole pro výběr existující šablony dostupné pro uživatele a tlačítko pro Uložení šablony.",
               "type": "text"
             }
           ]
@@ -905,59 +1593,119 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "heading",
       "attrs": {
-        "localId": "784b5f3db30e"
+        "level": 3,
+        "localId": "2f5745df3fc5"
       },
       "content": [
         {
-          "text": "Zde se zadává informace o jednotlivých výkonech a předepsaných počtech těchto výkonů. Ve sloupci ",
-          "type": "text"
-        },
-        {
-          "text": "Počet k vykázání",
+          "text": "Uložení a aktualizace šablony přímo z poukazu",
           "type": "text",
           "marks": [
             {
-              "type": "em"
+              "type": "strong"
             }
           ]
-        },
-        {
-          "text": " se ve výchozím stavu zrcadlí údaj zadaný jako ",
-          "type": "text"
-        },
-        {
-          "text": "Předepsaný počet",
-          "type": "text",
-          "marks": [
-            {
-              "type": "em"
-            }
-          ]
-        },
-        {
-          "text": ". Vůči této hodnotě následně systém kontroluje počty vykázaných výkonů. ",
-          "type": "text"
         }
       ]
     },
     {
       "type": "paragraph",
       "attrs": {
-        "localId": "8cb0e656dc65"
+        "localId": "05505ad0d5bf"
       },
       "content": [
         {
-          "text": "Konfiguračně (viz kapitola Konfigurace) lze u určitého výkonu umožnit zadat jinou hodnotu počtu pro vykázání. ",
+          "text": "Šablonu není nutné zakládat jen v modulu Nástroje. Vyplněný poukaz lze uložit jako šablonu tlačítkem ",
+          "type": "text"
+        },
+        {
+          "text": "Uložit šablonu ▾",
+          "type": "text",
+          "marks": [
+            {
+              "type": "strong"
+            }
+          ]
+        },
+        {
+          "text": ", které nabízí dvě volby:",
           "type": "text"
         }
       ]
     },
     {
-      "type": "paragraph",
+      "type": "bulletList",
       "attrs": {
-        "localId": "536abe8818ec"
+        "localId": "4ab68778f98c"
+      },
+      "content": [
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "ec590f366f29"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "8f644d60b53d"
+              },
+              "content": [
+                {
+                  "text": "Uložit jako novou šablonu…",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – z aktuálně vyplněného poukazu vznikne nová šablona.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "7d55f1e98978"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "63874c1d4d4e"
+              },
+              "content": [
+                {
+                  "text": "Aktualizovat šablonu",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                },
+                {
+                  "text": " – hodnoty z poukazu přepíší šablonu, která byla na poukaz načtena.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "localId": "9abd391e00de"
       },
       "content": [
         {
@@ -990,8 +1738,8 @@
     {
       "type": "heading",
       "attrs": {
-        "level": 2,
-        "localId": "5001fbb92138"
+        "level": 3,
+        "localId": "7bdced443f7b"
       },
       "content": [
         {
@@ -1024,18 +1772,18 @@
             "localId": "9072bce3-d65d-42d3-9b23-90a559aa099e",
             "height": 332
           }
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "481642ef5f73"
-      },
-      "content": [
+        },
         {
-          "text": "Stavy, do kterých nemůže být FT poukaz převeden, je zašedlý. ",
-          "type": "text"
+          "type": "caption",
+          "attrs": {
+            "localId": "bd30cef2d762"
+          },
+          "content": [
+            {
+              "text": "Stav FT poukazů, do kterých nemůže být FT poukaz převeden, je zašedlý. ",
+              "type": "text"
+            }
+          ]
         }
       ]
     },
@@ -1046,10 +1794,6 @@
         "localId": "263e7621619f"
       },
       "content": [
-        {
-          "text": " ",
-          "type": "text"
-        },
         {
           "text": "Stavy ",
           "type": "text",
@@ -1080,24 +1824,12 @@
               },
               "content": [
                 {
-                  "text": "Nový ",
+                  "text": "Nový: Na poukaz není navázána žádná objednávka, ani z něj není vykázán žádný výkon. ",
                   "type": "text"
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "33eb6d83c608"
-      },
-      "content": [
-        {
-          "text": "Na poukaz není navázána žádná objednávka, ani z něj není vykázán žádný výkon. ",
-          "type": "text"
         }
       ]
     },
@@ -1120,24 +1852,12 @@
               },
               "content": [
                 {
-                  "text": "Přijatý ",
+                  "text": "Přijatý: Na poukaz je navázána alespoň jedna objednávka, ale není na něj navázán žádný výkon. ",
                   "type": "text"
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "7f6826e6a839"
-      },
-      "content": [
-        {
-          "text": "Na poukaz je navázána alespoň jedna objednávka, ale není na něj navázán žádný výkon. ",
-          "type": "text"
         }
       ]
     },
@@ -1160,24 +1880,12 @@
               },
               "content": [
                 {
-                  "text": "Ve zpracování ",
+                  "text": "Ve zpracování: Na FT poukaz je navázán alespoň jeden výkon. ",
                   "type": "text"
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "a654eb1630a5"
-      },
-      "content": [
-        {
-          "text": "Na FT poukaz je navázán alespoň jeden výkon. ",
-          "type": "text"
         }
       ]
     },
@@ -1200,24 +1908,12 @@
               },
               "content": [
                 {
-                  "text": "Zpracován ",
+                  "text": "Zpracován: Tohoto stavu FT poukaz nabývá pouze po ruční změně. ",
                   "type": "text"
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "23a79dcb6cb3"
-      },
-      "content": [
-        {
-          "text": "Tohoto stavu FT poukaz nabývá pouze po ruční změně. ",
-          "type": "text"
         }
       ]
     },
@@ -1240,24 +1936,12 @@
               },
               "content": [
                 {
-                  "text": "Neplatný ",
+                  "text": "Neplatný: Tohoto stavu FT poukaz nabývá pouze po ruční změně. ",
                   "type": "text"
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "5f4185ed195c"
-      },
-      "content": [
-        {
-          "text": "Tohoto stavu FT poukaz nabývá pouze po ruční změně. ",
-          "type": "text"
         }
       ]
     },
@@ -1268,10 +1952,6 @@
         "localId": "7c5066ea07e2"
       },
       "content": [
-        {
-          "text": " ",
-          "type": "text"
-        },
         {
           "text": "Vykazování péče ",
           "type": "text",

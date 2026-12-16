@@ -1,7 +1,7 @@
 ---
 title: "Vyúčtování – hromadné úpravy výkonů"
-version: 1
-updated_at: 2025-07-21
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75792551
 ---
 
@@ -20,7 +20,7 @@ lze dle zadaných kritérií ve filtru hromadně vytvořit výkony nové, nebo j
 
 Dodržení zmíněných pravidel lze zkontrolovat v záložce kontrola Výkonů:
 
-![image-20250618-132134.png](<../../../../pages/FONS GALEN/Správce a nastavení/Vyúčtování/Vyúčtování – hromadné úpravy výkonů/assets/image-20250618-132134.png>)
+![image-20261215-094241.png](<../../../../pages/FONS GALEN/Správce a nastavení/Vyúčtování/Vyúčtování – hromadné úpravy výkonů/assets/image-20261215-094241.png>)
 V záložce Přehled operací vidíme provedené změny s určením přesného data a času operace, názvu operace a s určením Stavu. Nechybí ani popis průběhu operace a případný popis s přesným určením, proč operace neproběhla dle zadání.
 
 ## **Hromadné vykazování**

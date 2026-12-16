@@ -1,7 +1,7 @@
 ---
 title: "Sdílená kartotéka pro skupiny pracovišť"
-version: 1
-updated_at: 2025-07-21
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/75628733
 ---
 
@@ -29,4 +29,4 @@ Přiřadit pracoviště do určité skupiny je schopen pouze uživatel s oprá
 
 Zde je možné prostřednictvím položky Skupina pracovišť pro sdílení kartotéky přiřadit určitou skupinu.
 
-![image-20250618-112338.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sdílená kartotéka pro skupiny pracovišť/assets/image-20250618-112338.png>)
+![image-20261215-092106.png](<../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Agendy/Sdílená kartotéka pro skupiny pracovišť/assets/image-20261215-092106.png>)

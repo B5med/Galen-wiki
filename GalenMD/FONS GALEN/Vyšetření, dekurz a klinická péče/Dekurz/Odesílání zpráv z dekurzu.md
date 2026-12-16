@@ -1,7 +1,7 @@
 ---
 title: "Odesílání zpráv z dekurzu"
-version: 3
-updated_at: 2026-09-14
+version: 4
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/419463171
 ---
 
@@ -9,7 +9,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/419463171
 
 Dekurz je možné odeslat jinému lékaři přes funkcionalitu eZpráva. Zprávu lze odeslat přímo z aktuálního dekurzu pacienta pomocí ikony obálky. Nebo z vybraného staršího dekurzu otevřeném v editačním módu opět přes ikonu obálky.
 
-![Snímka obrazovky 2026-05-22 094259.png](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Odesílání zpráv z dekurzu/assets/Snímka obrazovky 2026-05-22 094259.png>)
+![image-20261215-133213.png](<../../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Dekurz/Odesílání zpráv z dekurzu/assets/image-20261215-133213.png>)
 Obsah zprávy:
 
 - Adresát – vyberte ze seznamu dostupných adresátů

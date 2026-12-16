@@ -1,7 +1,7 @@
 ---
 title: "eShop"
-version: 5
-updated_at: 2026-12-09
+version: 7
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/506527745
 ---
 
@@ -46,7 +46,7 @@ eShop je nové místo přímo v prostředí FONS Galen, kde si jako objednavatel
 > [!info]
 > Doporučujeme všechny požadované funkcionality objednávat v rámci jedné souhrnné objednávky. Odeslání další objednávky je podmíněno vyfakturováním té předchozí, a proto bude možné další objednávku odeslat až v řádu dní.
 
-![image-20260727-171640.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20260727-171640.png>)
+![image-20261215-095526.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20261215-095526.png>)
 Přidání funkcionality do košíku indikuje počet zobrazený na ikoně košíku
 
 ![image-20260727-172409.png](<../../../pages/FONS GALEN/Správce a nastavení/eShop/assets/image-20260727-172409.png>)

@@ -1,13 +1,13 @@
 ---
 title: "Vyšetření"
-version: 2
-updated_at: 2026-09-25
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/53149728
 ---
 
 # Vyšetření
 
-![image-20250623-102311.png](<../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Vyšetření/assets/image-20250623-102311.png>)
+![image-20261215-132651.png](<../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Vyšetření/assets/image-20261215-132651.png>)
 Ikona pro zadání nové prohlídky (vyšetření) se nachází v levé části obrazovky. Pod tlačítkem + Nová prohlídka nebo + Nová PLS prohlídka. Po stisknutí na první tlačítko si vybereme typ prohlídky.
 
 ![image-20250623-102350.png](<../../../pages/FONS GALEN/Vyšetření, dekurz a klinická péče/Vyšetření/assets/image-20250623-102350.png>)

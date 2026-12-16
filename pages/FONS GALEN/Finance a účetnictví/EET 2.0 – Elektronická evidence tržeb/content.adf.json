@@ -153,6 +153,15 @@
         "panelType": "info",
         "localId": "95e05ef3bc17"
       },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "paragraph",
@@ -363,6 +372,15 @@
         "panelType": "info",
         "localId": "4d4bdd11b5c7"
       },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "paragraph",
@@ -1437,6 +1455,15 @@
         "panelType": "info",
         "localId": "99411b0ed2da"
       },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "paragraph",
@@ -1810,7 +1837,7 @@
       },
       "content": [
         {
-          "text": "Krok 1: Číslo evidenční jednotky na pracovišti",
+          "text": "Krok 1: Kontrola DIČ společnosti/podřízené společnosti",
           "type": "text"
         }
       ]
@@ -1822,7 +1849,7 @@
       },
       "content": [
         {
-          "text": "Režim Správce → Správa společnosti → Struktura → Společnost → IČZ → Pracoviště",
+          "text": "Režim Správce → Správa organizace → Struktura → Společnost",
           "type": "text",
           "marks": [
             {
@@ -1852,7 +1879,7 @@
               },
               "content": [
                 {
-                  "text": "Otevřete pracoviště, na kterém budete přijímat platby.",
+                  "text": "Otevřete nastavení společnosti nebo podřízené společnosti",
                   "type": "text"
                 }
               ]
@@ -1872,108 +1899,7 @@
               },
               "content": [
                 {
-                  "text": "Do pole ",
-                  "type": "text"
-                },
-                {
-                  "text": "Číslo evidenční jednotky",
-                  "type": "text",
-                  "marks": [
-                    {
-                      "type": "strong"
-                    }
-                  ]
-                },
-                {
-                  "text": " zadejte číslo z DIS+ (1 až 9 číslic).",
-                  "type": "text"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "listItem",
-          "attrs": {
-            "localId": "31cbe9760dda"
-          },
-          "content": [
-            {
-              "type": "paragraph",
-              "attrs": {
-                "localId": "ef3af5a17352"
-              },
-              "content": [
-                {
-                  "text": "Uložte.",
-                  "type": "text"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "mediaSingle",
-      "attrs": {
-        "layout": "center",
-        "width": 593,
-        "widthType": "pixel"
-      },
-      "content": [
-        {
-          "type": "media",
-          "attrs": {
-            "width": 1910,
-            "alt": "02_pracoviste_pole_cislo_evidencni_jednotky.png",
-            "id": "f5ba66ba-f1c6-48ed-93d6-88fda19a2f0c",
-            "collection": "contentId-708935684",
-            "type": "file",
-            "localId": "66ca298d2d8a",
-            "height": 1024
-          }
-        },
-        {
-          "type": "caption",
-          "attrs": {
-            "localId": "e92a5bcf069f"
-          },
-          "content": [
-            {
-              "text": "Správce - Struktura společnosti - Pracoviště - pole Číslo evidenční jednotky. EET pokladna musí být přiřazena na konkrétní pracoviště, u kterého je známo číslo evidenční jednotky a DIČ.",
-              "type": "text"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "996dd8537124"
-      }
-    },
-    {
-      "type": "bulletList",
-      "attrs": {
-        "localId": "50938573567c"
-      },
-      "content": [
-        {
-          "type": "listItem",
-          "attrs": {
-            "localId": "aa68c5264377"
-          },
-          "content": [
-            {
-              "type": "paragraph",
-              "attrs": {
-                "localId": "b649303811e3"
-              },
-              "content": [
-                {
-                  "text": "Pole je povinné, pokud má pracoviště pokladnu EET. Dokud na něm EET pokladna je, číslo nelze smazat.",
+                  "text": "Zkontrolujte, za máte správně vyplněné DIČ (ve tvaru CZ+IČO nebo CZ+rodné číslo, s číslem DIČ žádáte o certifikát).",
                   "type": "text"
                 }
               ]
@@ -2002,21 +1928,76 @@
       },
       "content": [
         {
-          "text": "Certifikát (.p12 + heslo) nahrajete na jedno ze tří míst. Galen ho hledá v tomto pořadí: ",
+          "text": "Certifikát (.p12+heslo) lze nastavit na třech úrovních – na společnosti, na podřízené společnosti a na pokladně. Pro každou pokladnu se certifikát vybírá v tomto pořadí:",
           "type": "text"
-        },
+        }
+      ]
+    },
+    {
+      "type": "bulletList",
+      "attrs": {
+        "localId": "3b48c2d5d814"
+      },
+      "content": [
         {
-          "text": "Pokladna → Podřízená společnost → Společnost",
-          "type": "text",
-          "marks": [
+          "type": "listItem",
+          "attrs": {
+            "localId": "745f8d78f5c2"
+          },
+          "content": [
             {
-              "type": "strong"
+              "type": "paragraph",
+              "attrs": {
+                "localId": "857142d45613"
+              },
+              "content": [
+                {
+                  "text": "Pokladna – pokud má pokladna nastaven vlastní certifikát, použije se vždy ten.",
+                  "type": "text"
+                }
+              ]
             }
           ]
         },
         {
-          "text": ". Jeden certifikát na společnosti tak stačí pro všechny její pokladny.",
-          "type": "text"
+          "type": "listItem",
+          "attrs": {
+            "localId": "447a84c5ca46"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "74707c8ab0d9"
+              },
+              "content": [
+                {
+                  "text": "Podřízená společnost – pokud pokladna vlastní certifikát nemá a její pracoviště patří pod podřízenou společnost, která má certifikát nastaven, použije se certifikát podřízené společnosti.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
+            "localId": "74d60ac3b915"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "6ec653697a1d"
+              },
+              "content": [
+                {
+                  "text": "Společnost – v ostatních případech se použije certifikát společnosti.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2334,6 +2315,35 @@
         {
           "type": "listItem",
           "attrs": {
+            "localId": "2a274edc2605"
+          },
+          "content": [
+            {
+              "type": "paragraph",
+              "attrs": {
+                "localId": "caf76d6d212f"
+              },
+              "content": [
+                {
+                  "text": "Vyplňte ",
+                  "type": "text"
+                },
+                {
+                  "text": "Číslo evidenční jednotky",
+                  "type": "text",
+                  "marks": [
+                    {
+                      "type": "strong"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "listItem",
+          "attrs": {
             "localId": "aa333b42e6e4"
           },
           "content": [
@@ -2432,26 +2442,26 @@
       "type": "mediaSingle",
       "attrs": {
         "layout": "center",
-        "width": 593,
+        "width": 694,
         "widthType": "pixel"
       },
       "content": [
         {
           "type": "media",
           "attrs": {
-            "width": 867,
-            "alt": "04_dialog_pokladna_se_zaskrtnutou_volbou_po.png",
-            "id": "3b018e9f-17f9-4234-8e6e-36ce17591d3e",
+            "width": 694,
+            "alt": "image-20261215-081238.png",
+            "id": "fc1d8775-1a27-4538-9633-eecb4c75f8c7",
             "collection": "contentId-708935684",
             "type": "file",
-            "localId": "f2e45c8ddec1",
-            "height": 943
+            "localId": "c0a964ab4619",
+            "height": 752
           }
         },
         {
           "type": "caption",
           "attrs": {
-            "localId": "9d2e65b55c3c"
+            "localId": "4616b153b32c"
           },
           "content": [
             {
@@ -2621,7 +2631,7 @@
                   ]
                 },
                 {
-                  "text": " – u tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.",
+                  "text": " – pokladny tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.",
                   "type": "text"
                 }
               ]
@@ -2686,6 +2696,15 @@
         "panelType": "warning",
         "localId": "26a2c790207c"
       },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "paragraph",
@@ -5305,6 +5324,15 @@
         "panelType": "info",
         "localId": "72f3e63a5e06"
       },
+      "marks": [
+        {
+          "type": "breakout",
+          "attrs": {
+            "mode": "wide",
+            "width": 760
+          }
+        }
+      ],
       "content": [
         {
           "type": "paragraph",

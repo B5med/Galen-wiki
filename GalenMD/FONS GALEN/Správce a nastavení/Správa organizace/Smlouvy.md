@@ -1,7 +1,7 @@
 ---
 title: "Smlouvy"
-version: 4
-updated_at: 2025-10-31
+version: 5
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/48922625
 ---
 
@@ -14,7 +14,7 @@ V sekci Smlouvy lze provádět hromadné změny týkající se nasmlouvaných v�
 
 Správce -> Správa organizace -> Smlouvy
 
-![image-20250618-124325.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124325.png>)
+![image-20261215-092741.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-092741.png>)
 V levém sloupci je nutné označit pojišťovny, do kterých lze přidat výkon ve středním sloupci označíme všechna pracoviště, u kterých je výkon nasmlouván. Poté stiskem Přidat výkon otevřeme v pravé části okno pro přidání výkonu. Označení všech položek v jednom sloupci po označení jednoho řádku provedeme stiskem kláves CTRL+A.
 
 ### **V sekci Smlouvy lze**:
@@ -31,7 +31,7 @@ V levém sloupci je nutné označit pojišťovny, do kterých lze přidat výkon
 
 Správce -> Správa organizace -> Smlouvy
 
-![image-20250618-124416.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124416.png>)
+![image-20261215-092844.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-092844.png>)
 ![image-20250618-124430.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124430.png>)
 Do položky **Typ výkonu** napíšeme kód výkonu (např. 09543) a poté se stiskem tlačítka Provést výkon přiřadí do všech zvolených pojišťoven a pracovišť. Ostatní položky není nutné vyplňovat, ty budou načteny z číselníku výkonů. ` `
 Pokud má uživatel s pojišťovnou smluvené jiné než „číselníkové“ parametry smluvy, je možné tato nastavení také definovat v okně Přidat výkon.
@@ -63,7 +63,7 @@ Zvolení pojištoven a pracovišt pro provedení změn:
 ![image-20250618-124523.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124523.png>)
 Volba operace, kterou chceme na označených pracovištích a pojišťovnách provést:
 
-![image-20250618-124535.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124535.png>)
+![image-20261215-092943.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-092943.png>)
 ![image-20250618-124546.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124546.png>)
 **Od období** – stanovení začátku období platnosti uvedených parametrů smlouvy
 
@@ -95,10 +95,10 @@ Volba operace, kterou chceme na označených pracovištích a pojišťovnách pr
 
 Správce -> Správa organizace -> Smlouvy
 
-Slouží k možnosti hromadné aktualizace parametrů výkonu pro více pracovišt i pojišťoven. Stejně jako u možnosti „Přidat výkon“ je nejdříve nutný výběr alespoň jedné pojišťovny a alespoň jednoho pracoviště. Po otevření tabulky „Aktualizovat parametr výkonu“ je možné hromadně aktualizovat zobrazené položky.
+Slouží k možnosti hromadné aktualizace parametrů výkonu pro více pracovišť i pojišťoven. Stejně jako u možnosti „Přidat výkon“ je nejdříve nutný výběr alespoň jedné pojišťovny a alespoň jednoho pracoviště. Po otevření tabulky „Aktualizovat parametr výkonu“ je možné hromadně aktualizovat zobrazené položky.
 
-![image-20250618-124625.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124625.png>)
-![image-20250618-124635.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124635.png>)
+![image-20261215-093030.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-093030.png>)
+![image-20261215-093111.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-093111.png>)
 Postup aktualizace jednotlivých položek je stejný jako v případě přidání výkonu a jeho parametrů.
 
 Novinkou je zde možnost **Vynulovat**stávající parametr výkonu. Je-li např. stanovena hodnota bodu NP (pro označené/á pracoviště a označenou/é pojišťovnu/y) např. 2,5, po zaškrtnutí pole Vynulovat dojde na zvolených pracovištích u zvolených pojišťoven ke smazání nastavené hodnoty, která nadále zůstane nevyplněna. Viz příklad dále.
@@ -120,7 +120,7 @@ Správce -> Správa organizace -> Smlouvy
 
 Slouží k možnosti hromadné aktualizace parametrů smlouvy pro více pracovišt i pojišťoven. Stejně jako u možnosti „Přidat parametr smlouvy“ je nejdříve nutný výběr alespoň jedné pojišťovny a alespoň jednoho pracoviště. Po otevření tabulky „Aktualizovat parametr smlouvy“ je možné hromadně aktualizovat zobrazené položky.
 
-![image-20250618-124840.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20250618-124840.png>)
+![image-20261215-093200.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Smlouvy/assets/image-20261215-093200.png>)
 Postup aktualizace jednotlivých položek je stejný jako v případě přidání parametrů smlouvy.
 
 Novinkou je zde možnost **Vynulovat**stávající parametr smlouvy. Je-li např. stanovena hodnota pole „Max. počet km“(pro označené/á pracoviště a označenou/é pojišťovnu/y) např. 10, po zaškrtnutí pole Vynulovat dojde na zvolených pracovištích u zvolených pojišťoven ke smazání nastavené hodnoty, která nadále zůstane nevyplněna. Nastavení se takto změní u všech zvolených pracovišť a pojišťoven.

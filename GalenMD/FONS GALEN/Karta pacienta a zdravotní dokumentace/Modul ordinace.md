@@ -1,7 +1,7 @@
 ---
 title: "Modul ordinace"
-version: 7
-updated_at: 2026-06-16
+version: 8
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/35684353
 ---
 
@@ -73,7 +73,7 @@ V menu Zabezpečení lze měnit uživatelské heslo. Systémové informace jsou 
 ![image-20250709-142108.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Modul ordinace/assets/image-20250709-142108.png>)
 **Ikona Zeměkoule** (v pravém horním rohu) signalizuje stav připojení k serveru. Je-li ikona zelená, připojení k serveru je v pořádku. Pokud ikona zčervená, došlo k výpadku připojení. Uživatel při odchodu z rozpracovaného okna bude upozorněn na chybu při síťové komunikaci. Pokud uživatel v tuto chvíli práci ukončí, dojde k ztrátě zapsaných dat.
 
-![image-20250709-142153.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Modul ordinace/assets/image-20250709-142153.png>)
+![image-20261215-095740.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Modul ordinace/assets/image-20261215-095740.png>)
 Ikona je oranžová do chvíle, pokud připojení není opravdu znova navázáno. Pokud je připojení znovu navázáno, ikona Zeměkoule znovu zezelená. Tento proces lze také iniciovat kliknutím na pole Zeměkoule. Otevře se okno, ve kterém uživatel najde v levém dolním rohu tlačítko *Připojit*.
 
 ![image-20250709-142225.png](<../../../pages/FONS GALEN/Karta pacienta a zdravotní dokumentace/Modul ordinace/assets/image-20250709-142225.png>)

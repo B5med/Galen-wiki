@@ -1,7 +1,7 @@
 ---
 title: "Možnost editace vlastních pravidel pro vykazování výkonů"
-version: 5
-updated_at: 2026-03-09
+version: 6
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/57999370
 ---
 
@@ -10,7 +10,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/57999370
 Rozšíření modulu Design o záložku Pravidla uživatelům umožňuje
 • Vytvářet vlastní pravidla pro vykazování výkonů
 
-![image-20250627-085637.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Možnost editace vlastních pravidel pro vykazování výkonů/assets/image-20250627-085637.png>)
+![image-20261215-094651.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Možnost editace vlastních pravidel pro vykazování výkonů/assets/image-20261215-094651.png>)
 - Neuplatňovat pro společnost pravidla, která jsou zadávána ze strany správců FONS Galen
 - Vytvářet pravidla, která
 
@@ -139,7 +139,7 @@ V případě, že je ve sloupci „Doplňované výkony“ zadán právě jeden 
 V případě, že je ve sloupci „Doplňované výkony“ zadáno více výkonů, není žádný z uvedených, v případě vykázání hledaného výkonu, vykázán automaticky, ale uživatel je vyzván k výběru jednoho z doplňovaných výkonů.
 
 ![image-20250627-095554.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Možnost editace vlastních pravidel pro vykazování výkonů/assets/image-20250627-095554.png>)
-![image-20250627-095600.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Možnost editace vlastních pravidel pro vykazování výkonů/assets/image-20250627-095600.png>)
+![image-20261215-094734.png](<../../../../pages/FONS GALEN/Správce a nastavení/Design/Možnost editace vlastních pravidel pro vykazování výkonů/assets/image-20261215-094734.png>)
 
 ### Svázané výkony vykazované z vyšetření
 

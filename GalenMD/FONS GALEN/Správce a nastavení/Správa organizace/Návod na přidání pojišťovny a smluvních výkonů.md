@@ -1,7 +1,7 @@
 ---
 title: "Návod na přidání pojišťovny a smluvních výkonů"
-version: 1
-updated_at: 2025-08-26
+version: 2
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/104890403
 ---
 
@@ -12,7 +12,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/104890403
 ![image-20250826-115901.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20250826-115901.png>)
 2. Pojišťovnu je potřeba přidat pod každé IČZ a IČP zvlášť
 
-![image-20250826-115924.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20250826-115924.png>)
+![image-20261215-093504.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20261215-093504.png>)
 
 3. Vyberte IČZ kliknutím na modrou buňku a přejeďte do pravého panelu, kde můžete přidat novou pojišťovnu pomocí zeleného plus a otevře se Vám okno pro nastavení základního parametru smlouvy pro pojišťovnu, kterou si vyberete v prvním řádku.
 
@@ -31,7 +31,7 @@ source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/104890403
 
 6. Pokud kliknete na buňku IČP, otevře se Vám nový postranní panel s nastavením. Sjeďte pomocí rolovacího menu dolů, kde se zobrazují pojišťovny. Pomocí zeleného plus přidejte požadovanou pojišťovnu.
 
-![image-20250826-120155.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20250826-120155.png>)
+![image-20261215-093556.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20261215-093556.png>)
 7. Otevře se okno s nastavením parametrů pojišťovny. Napište kód pojišťovny nebo název a druh péče, který jste již zadávali pod IČZ. Dále můžete pomocí horního zeleného plus přidat jednotlivé výkony. Pokud máte výkony stejné jako v jiné již zadané pojišťovně, tak přejděte bez zadávání výkonů na spodní zelené plus a přidejte období RR/MM, základní hodnotu bodu, koeficient 1 a kapitační paušál (praktický lékař nebo pediatr). Nastavení uložte pomocí tlačítka OK.
 
 ![image-20250826-120233.png](<../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Návod na přidání pojišťovny a smluvních výkonů/assets/image-20250826-120233.png>)

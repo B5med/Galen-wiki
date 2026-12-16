@@ -1,13 +1,13 @@
 ---
 title: "Nastavení vyúčtování"
-version: 2
-updated_at: 2026-01-06
+version: 3
+updated_at: 2026-12-15
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/217579521
 ---
 
 # Nastavení vyúčtování
 
-![image-20250618-112518.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Zařízení/Nastavení vyúčtování/assets/image-20250618-112518.png>)
+![image-20261215-084203.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Zařízení/Nastavení vyúčtování/assets/image-20261215-084203.png>)
 **Nastavení vyúčtování - maximální úhrady**
 
 ![image-20250618-112537.png](<../../../../../../pages/FONS GALEN/Správce a nastavení/Správa organizace/Struktura/Zařízení/Nastavení vyúčtování/assets/image-20250618-112537.png>)

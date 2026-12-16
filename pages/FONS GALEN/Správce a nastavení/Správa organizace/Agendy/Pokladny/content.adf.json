@@ -3,6 +3,9 @@
   "content": [
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "acb846f3bbd5"
+      },
       "content": [
         {
           "text": "Je možné založit jednu nebo více pokladen (použití malého zeleného + vlevo nahoře). Po zadání názvu a zkratky, pokladna se přiřadí pracovišti, na kterém se bude pokladna používat ",
@@ -26,6 +29,7 @@
             "id": "9a965e22-dcdb-4454-8aca-419fa6440a6b",
             "collection": "contentId-75694353",
             "type": "file",
+            "localId": "804e96987e25",
             "height": 282
           }
         }
@@ -33,6 +37,9 @@
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "14c5cac3ec22"
+      },
       "content": [
         {
           "text": "Poklepem dvojklikem na příslušný řádek s vytvořenou pokladnou (např. Pokladna – Gynekologie) lze měnit nastavení. Velmi důležité je přidělení jednotlivých uživatelů, kteří budou mít k dané pokladně přístup. Pokud uživatel nemá k pokladně přístup, nemůže do této pokladny vystavovat žádné doklady a v okně pacienta Stav účtu nemá tlačítko Zaplatit aktivní. ",
@@ -51,18 +58,22 @@
         {
           "type": "media",
           "attrs": {
-            "width": 1151,
-            "alt": "image-20250618-113203.png",
-            "id": "175ffec1-4be2-45b7-8177-570376bf76a5",
+            "width": 1024,
+            "alt": "image-20261215-085942.png",
+            "id": "fafb3d1f-68a4-4733-ae39-2ab3aabf9ced",
             "collection": "contentId-75694353",
             "type": "file",
-            "height": 284
+            "localId": "87708b4be69b",
+            "height": 253
           }
         }
       ]
     },
     {
       "type": "paragraph",
+      "attrs": {
+        "localId": "fae8660c1229"
+      },
       "content": [
         {
           "text": "Při zakládání nové pokladny je potřeba zvolit a vyplnit zkratku pokladny, název pokladny, pracoviště, Zodpovědnou osobu a typ pokladního dokladu, který se bude při platbách vytvářet. Jméno zodpovědné osoby figuruje v pokladní knize ve stejnojmenném poli. Pokladní knihu najdeme v modulu Finance.",
@@ -82,6 +93,12 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "attrs": {
+        "localId": "e41b602cf8dc"
+      }
     }
   ],
   "version": 1
