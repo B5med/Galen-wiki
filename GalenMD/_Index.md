@@ -1,11 +1,11 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-16
+generated: 2026-12-17
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **16. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-16
+> **17. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-17
 
 ## Legenda stáří dokumentu
 
@@ -13,9 +13,9 @@ generated: 2026-12-16
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **42** |
 | ♨️ | Do 14 dnů | **10** |
-| 🌿 | Do 30 dnů | **10** |
+| 🌿 | Do 30 dnů | **9** |
 | 📄 | Do 90 dnů | **26** |
-| 🗄️ | Starší než 3 měsíce | **265** |
+| 🗄️ | Starší než 3 měsíce | **266** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -149,7 +149,7 @@ generated: 2026-12-16
     - 🗄️ [[Novinky ve verzi k 16. 12. 2025]] `v2` · 17. 12. 2025
     - 🗄️ [[Novinky ve verzi k 16. 6. 2026]] `v1` · 15. 6. 2026
     - 🗄️ [[Novinky ve verzi k 18. 11. 2025]] `v2` · 3. 12. 2025
-    - 🌿 [[Novinky ve verzi k 18. 11. 2026]] `v2` · 16. 11. 2026
+    - 📄 [[Novinky ve verzi k 18. 11. 2026]] `v2` · 16. 11. 2026
     - 🗄️ [[Novinky ve verzi k 19. 5. 2026]] `v2` · 18. 5. 2026
     - 🗄️ [[Novinky ve verzi k 2. 12. 2025]] `v4` · 17. 12. 2025
     - 🗄️ [[Novinky ve verzi k 2. 6. 2026]] `v2` · 2. 6. 2026
@@ -325,7 +325,7 @@ generated: 2026-12-16
       - 🗄️ [[Stahování výdejů ePoukazů]] `v1` · 23. 6. 2025
     - 🗄️ **[[Formuláře]]** `v1` · 20. 11. 2025
       - 🗄️ [[Laboratorní položky]] `v2` · 13. 8. 2026
-      - 📄 [[Laboratorní žádanky WebLims 2 ve FONS Galen]] `v12` · 17. 9. 2026
+      - 🗄️ [[Laboratorní žádanky WebLims 2 ve FONS Galen]] `v12` · 17. 9. 2026
       - 🗄️ [[Vystavení žádanky, posudku apod|Vystavení žádanky, posudku apod.]] `v1` · 23. 6. 2025
       - 🗄️ [[ÚZIS žádanka testu COVID-19]] `v3` · 20. 11. 2025
     - ♨️ **[[RDG žádanky]]** `v2` · 7. 12. 2026
