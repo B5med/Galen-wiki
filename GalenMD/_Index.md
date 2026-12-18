@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-17
+generated: 2026-12-18
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **17. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-17
+> **18. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-18
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **42** |
-| ♨️ | Do 14 dnů | **10** |
+| 🔥 | Do 3 dnů | **39** |
+| ♨️ | Do 14 dnů | **13** |
 | 🌿 | Do 30 dnů | **9** |
-| 📄 | Do 90 dnů | **26** |
-| 🗄️ | Starší než 3 měsíce | **266** |
+| 📄 | Do 90 dnů | **25** |
+| 🗄️ | Starší než 3 měsíce | **267** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -58,7 +58,7 @@ generated: 2026-12-17
     - 🗄️ [[Ověření údajů v kartě pacienta]] `v1` · 22. 7. 2025
     - 🔥 [[Pacienti dle provozovny]] `v4` · 15. 12. 2026
     - 🔥 [[Sdílení dokumentace]] `v2` · 15. 12. 2026
-    - 🔥 [[Stav účtu]] `v6` · 14. 12. 2026
+    - ♨️ [[Stav účtu]] `v6` · 14. 12. 2026
     - 🔥 [[Typ dokumentace]] `v2` · 15. 12. 2026
     - 🗄️ [[Vyhledání pacienta]] `v2` · 22. 7. 2025
     - 🗄️ [[Založení karty pacienta – bez pojištění (samoplátce, novorozenec)]] `v2` · 16. 6. 2026
@@ -120,7 +120,7 @@ generated: 2026-12-17
         - 🗄️ [[Vznik nároku]] `v1` · 10. 7. 2025
         - 🗄️ [[Zobrazení nároků pacienta v záložce Historie]] `v1` · 10. 7. 2025
       - 🗄️ [[Modul Nároky]] `v2` · 10. 7. 2025
-      - 📄 [[Obecné fungování nároků]] `v2` · 18. 9. 2026
+      - 🗄️ [[Obecné fungování nároků]] `v2` · 18. 9. 2026
     - ♨️ **[[Objednávání, kalendáře, notifikace]]** `v4` · 10. 12. 2026
       - ♨️ [[Sledování externích objednávek]] `v2` · 10. 12. 2026
       - 🗄️ [[Vyhledání termínu v kalendáři]] `v1` · 18. 6. 2026
@@ -144,7 +144,7 @@ generated: 2026-12-17
     - 🗄️ [[Novinky ve verzi k 12. 8. 2025]] `v4` · 25. 8. 2025
     - 🗄️ [[Novinky ve verzi k 13. 1. 2026]] `v1` · 12. 1. 2026
     - 🗄️ [[Novinky ve verzi k 14. 7. 2026]] `v2` · 13. 7. 2026
-    - 🔥 [[Novinky ve verzi k 15. 12. 2026]] `v6` · 14. 12. 2026
+    - ♨️ [[Novinky ve verzi k 15. 12. 2026]] `v6` · 14. 12. 2026
     - 🗄️ [[Novinky ve verzi k 15. 7. 2025]] `v2` · 29. 7. 2025
     - 🗄️ [[Novinky ve verzi k 16. 12. 2025]] `v2` · 17. 12. 2025
     - 🗄️ [[Novinky ve verzi k 16. 6. 2026]] `v1` · 15. 6. 2026
@@ -329,7 +329,7 @@ generated: 2026-12-17
       - 🗄️ [[Vystavení žádanky, posudku apod|Vystavení žádanky, posudku apod.]] `v1` · 23. 6. 2025
       - 🗄️ [[ÚZIS žádanka testu COVID-19]] `v3` · 20. 11. 2025
     - ♨️ **[[RDG žádanky]]** `v2` · 7. 12. 2026
-      - 🔥 [[RDG – metody vyšetření, přístroje a automatické odeslání nálezu]] `v1` · 14. 12. 2026
+      - ♨️ [[RDG – metody vyšetření, přístroje a automatické odeslání nálezu]] `v1` · 14. 12. 2026
     - 🗄️ **[[ČSSZ]]** `v2` · 5. 12. 2025
       - 🗄️ **[[Elektronizace dalších dávek nemocenského pojištění (ošetřovné, dlouhodobé ošetřovné, potvrzení o datu porodu)]]** `v1` · 21. 7. 2025
         - 🌿 [[Notifikace ČSSZ]] `v2` · 1. 12. 2026
