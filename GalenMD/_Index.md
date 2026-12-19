@@ -1,19 +1,19 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-18
+generated: 2026-12-19
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **18. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-18
+> **19. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-19
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **39** |
-| ♨️ | Do 14 dnů | **13** |
-| 🌿 | Do 30 dnů | **9** |
+| 🔥 | Do 3 dnů | **0** |
+| ♨️ | Do 14 dnů | **51** |
+| 🌿 | Do 30 dnů | **10** |
 | 📄 | Do 90 dnů | **25** |
 | 🗄️ | Starší než 3 měsíce | **267** |
 | ❓ | Bez data | **0** |
@@ -36,34 +36,34 @@ generated: 2026-12-18
       - 📄 [[Pojmy a zkratky]] `v2` · 23. 10. 2026
       - 📄 [[Rozdíly mezi verzemi]] `v2` · 23. 10. 2026
       - 📄 [[Zapnutí modulu]] `v2` · 23. 10. 2026
-    - 🔥 [[EET 2.0 – Elektronická evidence tržeb]] `v13` · 15. 12. 2026
+    - ♨️ [[EET 2.0 – Elektronická evidence tržeb]] `v13` · 15. 12. 2026
     - 🗄️ [[Export dokladů do účetního systému POHODA]] `v2` · 16. 10. 2025
     - ♨️ [[Modul finance]] `v4` · 11. 12. 2026
     - 📄 [[Sortiment v cizí měně (EUR)]] `v5` · 5. 10. 2026
     - 🗄️ [[Uživatelská hlavička a příznak na bankovním spojení]] `v7` · 26. 8. 2026
   - 🗄️ **[[Karta pacienta a zdravotní dokumentace]]** `v3` · 15. 5. 2026
     - 🗄️ **[[Historie pacienta]]** `v2` · 18. 6. 2025
-      - 🔥 [[Percentilové grafy krevního tlaku (pediatr)]] `v7` · 15. 12. 2026
+      - ♨️ [[Percentilové grafy krevního tlaku (pediatr)]] `v7` · 15. 12. 2026
     - 🗄️ **[[Přílohy v kartě pacienta]]** `v4` · 19. 6. 2026
       - 🗄️ [[Ukládání příloh do cloudového úložiště]] `v1` · 19. 6. 2026
     - 🗄️ [[Anamnéza]] `v3` · 4. 2. 2026
     - 🗄️ [[Archiv – Přeřazení pacienta do archivu]] `v4` · 16. 6. 2026
     - 🗄️ [[Auditní stopa]] `v1` · 18. 6. 2026
-    - 🔥 [[Dashboard]] `v3` · 15. 12. 2026
+    - ♨️ [[Dashboard]] `v3` · 15. 12. 2026
     - 🗄️ [[Evidence přesunu papírové dokumentace]] `v1` · 17. 9. 2025
     - 🗄️ [[Externí zpráva - zobrazení a upozornění]] `v1` · 17. 9. 2025
-    - 🔥 [[EZD – elektronická zdravotní dokumentace]] `v11` · 15. 12. 2026
-    - 🔥 [[Modul ordinace]] `v8` · 15. 12. 2026
+    - ♨️ [[EZD – elektronická zdravotní dokumentace]] `v11` · 15. 12. 2026
+    - ♨️ [[Modul ordinace]] `v8` · 15. 12. 2026
     - 🗄️ [[Odložení pacienta]] `v2` · 25. 6. 2026
     - 🗄️ [[Ověření údajů v kartě pacienta]] `v1` · 22. 7. 2025
-    - 🔥 [[Pacienti dle provozovny]] `v4` · 15. 12. 2026
-    - 🔥 [[Sdílení dokumentace]] `v2` · 15. 12. 2026
+    - ♨️ [[Pacienti dle provozovny]] `v4` · 15. 12. 2026
+    - ♨️ [[Sdílení dokumentace]] `v2` · 15. 12. 2026
     - ♨️ [[Stav účtu]] `v6` · 14. 12. 2026
-    - 🔥 [[Typ dokumentace]] `v2` · 15. 12. 2026
+    - ♨️ [[Typ dokumentace]] `v2` · 15. 12. 2026
     - 🗄️ [[Vyhledání pacienta]] `v2` · 22. 7. 2025
     - 🗄️ [[Založení karty pacienta – bez pojištění (samoplátce, novorozenec)]] `v2` · 16. 6. 2026
     - 🗄️ [[Založení karty pacienta – pojištěnce]] `v3` · 29. 7. 2026
-    - 🔥 [[Čekárna]] `v4` · 15. 12. 2026
+    - ♨️ [[Čekárna]] `v4` · 15. 12. 2026
   - 🗄️ **[[Medikace, očkování a registry]]** `v3` · 15. 5. 2026
     - 🗄️ **[[Medikace]]** `v1` · 21. 7. 2025
       - 🗄️ **[[eRecept]]** `v2` · 21. 7. 2025
@@ -137,7 +137,7 @@ generated: 2026-12-18
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
     - 🗄️ [[SMS zprávy ve FONS Galen]] `v3` · 18. 6. 2026
   - 🗄️ **[[Přehled změn ve verzích]]** `v3` · 23. 7. 2025
-    - ♨️ [[Novinky ve verzi k 1. 12. 2026]] `v5` · 4. 12. 2026
+    - 🌿 [[Novinky ve verzi k 1. 12. 2026]] `v5` · 4. 12. 2026
     - 🗄️ [[Novinky ve verzi k 10. 3. 2026]] `v4` · 9. 3. 2026
     - 🗄️ [[Novinky ve verzi k 11. 2. 2026]] `v2` · 9. 2. 2026
     - 🗄️ [[Novinky ve verzi k 11. 8. 2026]] `v1` · 10. 8. 2026
@@ -173,9 +173,9 @@ generated: 2026-12-18
     - 🗄️ [[Novinky ve verzi k 9. 9. 2025]] `v4` · 23. 9. 2025
   - 🗄️ **[[Správce a nastavení]]** `v4` · 15. 5. 2026
     - ♨️ **[[Design]]** `v2` · 7. 12. 2026
-      - 🔥 [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v6` · 15. 12. 2026
+      - ♨️ [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v6` · 15. 12. 2026
       - 📄 [[Prohlídky]] `v12` · 5. 11. 2026
-      - 🔥 [[Předlohy tisku]] `v5` · 15. 12. 2026
+      - ♨️ [[Předlohy tisku]] `v5` · 15. 12. 2026
       - 🗄️ [[Číselné řady]] `v1` · 19. 6. 2025
     - 🗄️ **[[Nástroje]]** `v3` · 21. 7. 2025
       - 🗄️ **[[Číselníky|Číselníky.]]** `v1` · 21. 7. 2025
@@ -186,53 +186,53 @@ generated: 2026-12-18
       - 🗄️ **[[Šablony]]** `v1` · 21. 7. 2025
         - 🗄️ [[Formuláře a vyšetření]] `v1` · 21. 7. 2025
         - 🗄️ [[Fráze]] `v1` · 21. 7. 2025
-        - 🔥 [[Kategorie upozornění]] `v2` · 15. 12. 2026
+        - ♨️ [[Kategorie upozornění]] `v2` · 15. 12. 2026
         - 🗄️ [[Notifikace|Notifikace.]] `v1` · 21. 7. 2025
         - 🗄️ [[Poučení očkování]] `v1` · 21. 7. 2025
         - 🗄️ [[Styly tisků]] `v1` · 21. 7. 2025
         - 🗄️ [[Výkony]] `v1` · 21. 7. 2025
         - 🗄️ [[Záhlaví tisků]] `v1` · 21. 7. 2025
     - 🗄️ **[[Ostatní]]** `v1` · 17. 9. 2025
-      - 🔥 [[Žádost o zástup]] `v2` · 15. 12. 2026
+      - ♨️ [[Žádost o zástup]] `v2` · 15. 12. 2026
     - 🗄️ **[[Správa kartoték]]** `v3` · 16. 6. 2026
       - ♨️ [[Import seznamu registrovaných pojištenců]] `v4` · 9. 12. 2026
-      - 🔥 [[Registrace pacienta v Kartotéce]] `v3` · 15. 12. 2026
-      - 🔥 [[Sloučení karet pacienta]] `v3` · 15. 12. 2026
-    - 🔥 **[[Správa organizace]]** `v3` · 15. 12. 2026
+      - ♨️ [[Registrace pacienta v Kartotéce]] `v3` · 15. 12. 2026
+      - ♨️ [[Sloučení karet pacienta]] `v3` · 15. 12. 2026
+    - ♨️ **[[Správa organizace]]** `v3` · 15. 12. 2026
       - 🗄️ **[[Agendy]]** `v2` · 21. 7. 2025
         - 🗄️ **[[Export dat]]** `v1` · 19. 6. 2026
           - 🗄️ [[Export dat pro Power BI (dávkový)]] `v2` · 19. 6. 2026
           - 🗄️ [[Průběžný export dat (RabbitMQ)]] `v3` · 19. 6. 2026
         - 🗄️ **[[Nastavení kalendářů]]** `v1` · 22. 7. 2025
-          - 🔥 [[Nastavení kalendáře]] `v4` · 15. 12. 2026
-          - 🔥 [[Skupiny kalendářů]] `v2` · 15. 12. 2026
-        - 🔥 **[[Správa API]]** `v2` · 15. 12. 2026
+          - ♨️ [[Nastavení kalendáře]] `v4` · 15. 12. 2026
+          - ♨️ [[Skupiny kalendářů]] `v2` · 15. 12. 2026
+        - ♨️ **[[Správa API]]** `v2` · 15. 12. 2026
           - 🗄️ [[Zabezpečení API]] `v1` · 2. 4. 2026
         - 🗄️ [[Lázně]] `v1` · 18. 6. 2025
         - 🗄️ [[Operační sály]] `v1` · 21. 7. 2025
-        - 🔥 [[PACS]] `v2` · 15. 12. 2026
+        - ♨️ [[PACS]] `v2` · 15. 12. 2026
         - ♨️ [[Podřízené společnosti]] `v5` · 7. 12. 2026
-        - 🔥 [[Pokladny]] `v2` · 15. 12. 2026
+        - ♨️ [[Pokladny]] `v2` · 15. 12. 2026
         - 🗄️ [[Pozitivní PZT]] `v7` · 21. 7. 2025
         - 🗄️ [[Preferovaná preskripce]] `v1` · 21. 7. 2025
-        - 🔥 [[Sdílená kartotéka pro skupiny pracovišť]] `v2` · 15. 12. 2026
+        - ♨️ [[Sdílená kartotéka pro skupiny pracovišť]] `v2` · 15. 12. 2026
         - 🗄️ [[Skladový sortiment]] `v1` · 21. 7. 2025
-        - 🔥 [[Sklady]] `v4` · 15. 12. 2026
+        - ♨️ [[Sklady]] `v4` · 15. 12. 2026
         - 🗄️ [[Skupiny pracovišť]] `v1` · 21. 7. 2025
         - 🗄️ [[Zástupy]] `v1` · 17. 9. 2025
         - 🗄️ [[Číselné řady|Číselné řady.]] `v1` · 21. 7. 2025
       - 🗄️ **[[Struktura]]** `v3` · 21. 7. 2025
         - 🗄️ **[[Pracoviště]]** `v5` · 10. 12. 2025
-          - 🔥 **[[UI konfigurace]]** `v5` · 15. 12. 2026
+          - ♨️ **[[UI konfigurace]]** `v5` · 15. 12. 2026
             - 🗄️ **[[Info panel pacienta]]** `v2` · 11. 12. 2025
               - 🗄️ [[Info panel pacienta v Nástrojích]] `v1` · 19. 3. 2026
-              - 🔥 [[Registrace a evidence pacienta na pracovištích]] `v3` · 15. 12. 2026
+              - ♨️ [[Registrace a evidence pacienta na pracovištích]] `v3` · 15. 12. 2026
             - 🗄️ [[Záložka UI konfigurace]] `v3` · 29. 1. 2026
           - 🗄️ [[Předepsání eReceptu pod jiným IČP]] `v1` · 17. 9. 2025
           - 🗄️ [[Smluvní výkony]] `v2` · 10. 12. 2025
-          - 🔥 [[URL adresa pracoviště|URL adresa pracoviště ]] `v2` · 15. 12. 2026
+          - ♨️ [[URL adresa pracoviště|URL adresa pracoviště ]] `v2` · 15. 12. 2026
           - 🗄️ [[Využívaná a spolupracující pracoviště]] `v3` · 29. 1. 2026
-        - 🔥 **[[Společnost]]** `v7` · 15. 12. 2026
+        - ♨️ **[[Společnost]]** `v7` · 15. 12. 2026
           - 📄 [[Omezení přímého zadávání výkonů]] `v2` · 5. 11. 2026
         - 🗄️ **[[Uživatelé]]** `v1` · 22. 7. 2025
           - 📄 **[[Role uživatele]]** `v4` · 23. 10. 2026
@@ -242,21 +242,21 @@ generated: 2026-12-18
             - 🗄️ [[Specialista vyúčtování]] `v1` · 25. 7. 2026
           - 🗄️ [[Synchronizovat s AD]] `v2` · 22. 7. 2025
         - 🗄️ **[[Zařízení]]** `v3` · 6. 1. 2026
-          - 🔥 [[Nastavení vyúčtování]] `v3` · 15. 12. 2026
-      - 🔥 [[Návod na přidání pojišťovny a smluvních výkonů]] `v2` · 15. 12. 2026
+          - ♨️ [[Nastavení vyúčtování]] `v3` · 15. 12. 2026
+      - ♨️ [[Návod na přidání pojišťovny a smluvních výkonů]] `v2` · 15. 12. 2026
       - 🗄️ [[Oprávnění]] `v4` · 4. 2. 2026
-      - 🔥 [[Smlouvy]] `v5` · 15. 12. 2026
+      - ♨️ [[Smlouvy]] `v5` · 15. 12. 2026
     - ♨️ **[[Vyúčtování]]** `v3` · 7. 12. 2026
       - 🗄️ [[Import KDávek]] `v3` · 29. 6. 2026
-      - 🔥 [[Vyúčtování – hromadné úpravy výkonů]] `v2` · 15. 12. 2026
+      - ♨️ [[Vyúčtování – hromadné úpravy výkonů]] `v2` · 15. 12. 2026
       - 🗄️ [[Zúčtovací zprávy]] `v2` · 18. 6. 2026
     - 🗄️ **[[Číselníky]]** `v1` · 21. 7. 2025
       - 🗄️ [[Záznamy v číselníku vytvořené uživatelem]] `v3` · 21. 7. 2025
     - 🗄️ [[Bezpečnostní logy]] `v1` · 17. 9. 2025
-    - 🔥 [[eShop]] `v7` · 15. 12. 2026
-    - 🔥 [[Externí přístup]] `v4` · 15. 12. 2026
+    - ♨️ [[eShop]] `v7` · 15. 12. 2026
+    - ♨️ [[Externí přístup]] `v4` · 15. 12. 2026
     - 🗄️ [[Nadstandardní péče]] `v2` · 20. 6. 2025
-    - 🔥 [[Skartace pacientů]] `v3` · 15. 12. 2026
+    - ♨️ [[Skartace pacientů]] `v3` · 15. 12. 2026
   - 🗄️ **[[Vyšetření, dekurz a klinická péče]]** `v4` · 15. 5. 2026
     - 🗄️ **[[Bonifikační a screeningové programy]]** `v9` · 13. 5. 2026
       - 🗄️ [[Screening kolorektálního karcinomu]] `v1` · 16. 12. 2025
@@ -268,11 +268,11 @@ generated: 2026-12-18
       - 🗄️ [[Výpočet KVO dle Score 2]] `v1` · 23. 7. 2025
       - 🗄️ [[Výpočet percentilu BMI s vazbou na výkony]] `v2` · 16. 7. 2025
       - 🗄️ [[Výpočet rizika zlomenin dle FRAX]] `v2` · 16. 12. 2025
-    - 🔥 **[[Dekurz]]** `v2` · 15. 12. 2026
+    - ♨️ **[[Dekurz]]** `v2` · 15. 12. 2026
       - 🗄️ [[Kopírování textu předchozí návštěvy]] `v1` · 23. 6. 2025
       - 🗄️ [[Kopírování trvalých medikací a trvalých diagnóz do LZ a dekurz]] `v1` · 23. 6. 2025
-      - 🔥 [[Odesílání zpráv z dekurzu]] `v4` · 15. 12. 2026
-      - 🔥 [[Zkratky a formátování v dekurzu]] `v6` · 15. 12. 2026
+      - ♨️ [[Odesílání zpráv z dekurzu]] `v4` · 15. 12. 2026
+      - ♨️ [[Zkratky a formátování v dekurzu]] `v6` · 15. 12. 2026
     - 🗄️ **[[Lékařská zpráva]]** `v1` · 23. 6. 2025
       - 🗄️ [[Odesílání lékařských zpráv]] `v5` · 14. 9. 2026
     - 🗄️ **[[Vytvoření lékařské zprávy za celou společnost]]** `v2` · 23. 6. 2025
@@ -282,7 +282,7 @@ generated: 2026-12-18
     - 🗄️ [[Editace vyšetření různými odpovědnými lékaři]] `v1` · 3. 9. 2025
     - 🗄️ [[Foniatrie]] `v1` · 1. 7. 2025
     - 🗄️ [[Převzetí a ukončení péče pacienta v záchytných centrech a IS Galen]] `v1` · 7. 1. 2026
-    - 🔥 [[Vyšetření]] `v3` · 15. 12. 2026
+    - ♨️ [[Vyšetření]] `v3` · 15. 12. 2026
     - 📄 [[Výkon – Zadání zdravotních výkonů]] `v4` · 5. 11. 2026
   - 🗄️ **[[Začínam se systémem]]** `v4` · 15. 5. 2026
     - 🗄️ **[[Nastavení kvalifikovaného certifikátu a vyplnění údajů od SÚKL]]** `v5` · 7. 11. 2025
@@ -353,7 +353,7 @@ generated: 2026-12-18
       - 🗄️ [[Potřebná nastavení]] `v3` · 5. 12. 2025
       - 🗄️ [[Vyřazení dávky (stav „Vyřazená“)]] `v3` · 29. 7. 2026
     - 🗄️ [[Centrová léčba]] `v3` · 10. 9. 2026
-    - 🔥 [[Poukaz FT]] `v8` · 15. 12. 2026
+    - ♨️ [[Poukaz FT]] `v8` · 15. 12. 2026
     - 🗄️ [[Příkaz ke zdravotnímu transportu]] `v2` · 21. 7. 2025
 - 🗄️ **[[MDCL API]]** `v2` · 8. 7. 2025
   - 🗄️ [[API_ Adresy|API: Adresy]] `v1` · 8. 7. 2025
