@@ -78,26 +78,6 @@
               },
               "content": [
                 {
-                  "text": "Zadat číslo evidenční jednotky na pracovišti",
-                  "type": "text"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "listItem",
-          "attrs": {
-            "localId": "05e73b13bd97"
-          },
-          "content": [
-            {
-              "type": "paragraph",
-              "attrs": {
-                "localId": "521ff74ee6e8"
-              },
-              "content": [
-                {
                   "text": "Nahrát pokladní certifikát EET 2.0 (na společnost/podř. společnost nebo na pokladnu)",
                   "type": "text"
                 }
@@ -118,7 +98,7 @@
               },
               "content": [
                 {
-                  "text": "Nastavit pokladnu EET (označení pokladny, platební terminál)",
+                  "text": "Nastavit pokladnu EET (označení pokladny, číslo evidenční jednotky, platební terminál)",
                   "type": "text"
                 }
               ]
@@ -180,6 +160,19 @@
             },
             {
               "text": " V prosinci 2026 si můžete zadat číslo evidenční jednotky a nahrát certifikát. Tlačítka ",
+              "type": "text"
+            },
+            {
+              "text": "Test komunikace EET",
+              "type": "text",
+              "marks": [
+                {
+                  "type": "strong"
+                }
+              ]
+            },
+            {
+              "text": ", ",
               "type": "text"
             },
             {
@@ -1812,19 +1805,7 @@
       },
       "content": [
         {
-          "text": "Nastavení provádí uživatel s přístupem do režimu Správce ve čtyřech krocích: číslo jednotky, certifikát, pokladna a test komunikace.",
-          "type": "text"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "attrs": {
-        "localId": "b21624ddf3d7"
-      },
-      "content": [
-        {
-          "text": "Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.",
+          "text": "Nastavení provádí uživatel s přístupem do režimu. Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.",
           "type": "text"
         }
       ]
@@ -2590,7 +2571,7 @@
                   ]
                 },
                 {
-                  "text": "být přiřazena pracovišti. Z něj Galen přebírá číslo evidenční jednotky a poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.",
+                  "text": "být přiřazena pracovišti. Z něj Galen přebírá číslo poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.",
                   "type": "text"
                 }
               ]

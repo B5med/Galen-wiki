@@ -1,7 +1,7 @@
 ---
 title: "EET 2.0 – Elektronická evidence tržeb"
-version: 13
-updated_at: 2026-12-15
+version: 17
+updated_at: 2026-12-21
 source: https://stapro-galen.atlassian.net/wiki/spaces/fg/pages/708935684
 ---
 
@@ -14,13 +14,12 @@ Od 1. 1. 2027 eviduje FONS Galen tržby v systému EET 2.0 Finanční správy, t
 # Co lze udělat do 31. 12. 2026
 
 - Objednat službu EET v eShopu/kontaktovat ohledem služby svého obchodníka
-- Zadat číslo evidenční jednotky na pracovišti
 - Nahrát pokladní certifikát EET 2.0 (na společnost/podř. společnost nebo na pokladnu)
-- Nastavit pokladnu EET (označení pokladny, platební terminál)
+- Nastavit pokladnu EET (označení pokladny, číslo evidenční jednotky, platební terminál)
 - Přijímat platby v EET pokladně – uloží se bez EET, nic se neodesílá (až od 1.1.2027)
 
 > [!info]
-> **Poznámka:** V prosinci 2026 si můžete zadat číslo evidenční jednotky a nahrát certifikát. Tlačítka **Odeslat**, **Odeslat EET** a **Zrušit EET** budou aktivní až od 1. 1. 2027 – od tohoto dne začne Galen na EET pokladnách automaticky odesílat tržby i storna. Evidují se jen platby přijaté od 1. 1. 2027.
+> **Poznámka:** V prosinci 2026 si můžete zadat číslo evidenční jednotky a nahrát certifikát. Tlačítka **Test komunikace EET**, **Odeslat**, **Odeslat EET** a **Zrušit EET** budou aktivní až od 1. 1. 2027 – od tohoto dne začne Galen na EET pokladnách automaticky odesílat tržby i storna. Evidují se jen platby přijaté od 1. 1. 2027.
 
 # Co bude spuštěno od 1. 1. 2027
 
@@ -79,9 +78,7 @@ Evidence tržeb je placená služba, kterou si objednáte prostřednictvím obje
 
 # Nastavení v Galenu
 
-Nastavení provádí uživatel s přístupem do režimu Správce ve čtyřech krocích: číslo jednotky, certifikát, pokladna a test komunikace.
-
-Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.
+Nastavení provádí uživatel s přístupem do režimu. Nastavení EET je dostupné až po zakoupení a aktivaci služby EET v eShopu pro danou pokladnu (viz kapitola Nákup služby EET v eShopu). Volba „Pokladna EET“ se na pokladně zaškrtne automaticky podle zakoupené služby.
 
 ## Krok 1: Kontrola DIČ společnosti/podřízené společnosti
 
@@ -129,7 +126,7 @@ Pokud platby za více pracovišť přijímá jedno místo, typicky recepce, mů�
 
 **Nastavení:**
 
-1. **Pracoviště recepce** –  EET pokladna **musí**být přiřazena pracovišti. Z něj Galen přebírá číslo evidenční jednotky a poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.
+1. **Pracoviště recepce** –  EET pokladna **musí**být přiřazena pracovišti. Z něj Galen přebírá číslo poplatníka (DIČ), pod kterým se tržba eviduje. Pokladnu proto přiřaďte pracovišti, které je na místě recepce. Je potřeba pro ni vytvořit samostatné pracoviště např. „Recepce“.
 
    Všechna pracoviště, za která recepce přijímá platby, musí patřit stejnému poplatníkovi (stejné DIČ).
 2. **Číslo evidenční jednotky** – pokladny tohoto pracoviště „Recepce“ zadejte číslo evidenční jednotky místa, kde je recepce. Pracoviště na stejné adrese ve společnosti mohou sdílet číslo evidenční jednotky. Tržby přijaté na recepci se evidují pod číslem recepce, u ostatních pracovišť proto číslo zadávat nemusíte.

@@ -1,21 +1,21 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-20
+generated: 2026-12-21
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **20. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-20
+> **21. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-21
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **0** |
-| ♨️ | Do 14 dnů | **51** |
+| 🔥 | Do 3 dnů | **1** |
+| ♨️ | Do 14 dnů | **50** |
 | 🌿 | Do 30 dnů | **10** |
-| 📄 | Do 90 dnů | **25** |
-| 🗄️ | Starší než 3 měsíce | **267** |
+| 📄 | Do 90 dnů | **24** |
+| 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
 
 ---
@@ -36,7 +36,7 @@ generated: 2026-12-20
       - 📄 [[Pojmy a zkratky]] `v2` · 23. 10. 2026
       - 📄 [[Rozdíly mezi verzemi]] `v2` · 23. 10. 2026
       - 📄 [[Zapnutí modulu]] `v2` · 23. 10. 2026
-    - ♨️ [[EET 2.0 – Elektronická evidence tržeb]] `v13` · 15. 12. 2026
+    - 🔥 [[EET 2.0 – Elektronická evidence tržeb]] `v17` · 21. 12. 2026
     - 🗄️ [[Export dokladů do účetního systému POHODA]] `v2` · 16. 10. 2025
     - ♨️ [[Modul finance]] `v4` · 11. 12. 2026
     - 📄 [[Sortiment v cizí měně (EUR)]] `v5` · 5. 10. 2026
@@ -155,7 +155,7 @@ generated: 2026-12-20
     - 🗄️ [[Novinky ve verzi k 2. 6. 2026]] `v2` · 2. 6. 2026
     - 📄 [[Novinky ve verzi k 20. 10. 2026]] `v1` · 19. 10. 2026
     - 🗄️ [[Novinky ve verzi k 21. 4. 2026]] `v7` · 23. 4. 2026
-    - 📄 [[Novinky ve verzi k 22. 9. 2026]] `v1` · 21. 9. 2026
+    - 🗄️ [[Novinky ve verzi k 22. 9. 2026]] `v1` · 21. 9. 2026
     - 🗄️ [[Novinky ve verzi k 24. 2. 2026]] `v2` · 23. 2. 2026
     - 🗄️ [[Novinky ve verzi k 24. 3. 2026]] `v1` · 23. 3. 2026
     - 🗄️ [[Novinky ve verzi k 25. 8. 2026]] `v1` · 24. 8. 2026
