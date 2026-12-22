@@ -1,19 +1,19 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-21
+generated: 2026-12-22
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **21. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-21
+> **22. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-22
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **1** |
-| ♨️ | Do 14 dnů | **50** |
-| 🌿 | Do 30 dnů | **10** |
+| ♨️ | Do 14 dnů | **46** |
+| 🌿 | Do 30 dnů | **14** |
 | 📄 | Do 90 dnů | **24** |
 | 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
@@ -172,7 +172,7 @@ generated: 2026-12-21
     - 🗄️ [[Novinky ve verzi k 8. 9. 2026]] `v2` · 7. 9. 2026
     - 🗄️ [[Novinky ve verzi k 9. 9. 2025]] `v4` · 23. 9. 2025
   - 🗄️ **[[Správce a nastavení]]** `v4` · 15. 5. 2026
-    - ♨️ **[[Design]]** `v2` · 7. 12. 2026
+    - 🌿 **[[Design]]** `v2` · 7. 12. 2026
       - ♨️ [[Možnost editace vlastních pravidel pro vykazování výkonů]] `v6` · 15. 12. 2026
       - 📄 [[Prohlídky]] `v12` · 5. 11. 2026
       - ♨️ [[Předlohy tisku]] `v5` · 15. 12. 2026
@@ -211,7 +211,7 @@ generated: 2026-12-21
         - 🗄️ [[Lázně]] `v1` · 18. 6. 2025
         - 🗄️ [[Operační sály]] `v1` · 21. 7. 2025
         - ♨️ [[PACS]] `v2` · 15. 12. 2026
-        - ♨️ [[Podřízené společnosti]] `v5` · 7. 12. 2026
+        - 🌿 [[Podřízené společnosti]] `v5` · 7. 12. 2026
         - ♨️ [[Pokladny]] `v2` · 15. 12. 2026
         - 🗄️ [[Pozitivní PZT]] `v7` · 21. 7. 2025
         - 🗄️ [[Preferovaná preskripce]] `v1` · 21. 7. 2025
@@ -246,7 +246,7 @@ generated: 2026-12-21
       - ♨️ [[Návod na přidání pojišťovny a smluvních výkonů]] `v2` · 15. 12. 2026
       - 🗄️ [[Oprávnění]] `v4` · 4. 2. 2026
       - ♨️ [[Smlouvy]] `v5` · 15. 12. 2026
-    - ♨️ **[[Vyúčtování]]** `v3` · 7. 12. 2026
+    - 🌿 **[[Vyúčtování]]** `v3` · 7. 12. 2026
       - 🗄️ [[Import KDávek]] `v3` · 29. 6. 2026
       - ♨️ [[Vyúčtování – hromadné úpravy výkonů]] `v2` · 15. 12. 2026
       - 🗄️ [[Zúčtovací zprávy]] `v2` · 18. 6. 2026
@@ -328,7 +328,7 @@ generated: 2026-12-21
       - 🗄️ [[Laboratorní žádanky WebLims 2 ve FONS Galen]] `v12` · 17. 9. 2026
       - 🗄️ [[Vystavení žádanky, posudku apod|Vystavení žádanky, posudku apod.]] `v1` · 23. 6. 2025
       - 🗄️ [[ÚZIS žádanka testu COVID-19]] `v3` · 20. 11. 2025
-    - ♨️ **[[RDG žádanky]]** `v2` · 7. 12. 2026
+    - 🌿 **[[RDG žádanky]]** `v2` · 7. 12. 2026
       - ♨️ [[RDG – metody vyšetření, přístroje a automatické odeslání nálezu]] `v1` · 14. 12. 2026
     - 🗄️ **[[ČSSZ]]** `v2` · 5. 12. 2025
       - 🗄️ **[[Elektronizace dalších dávek nemocenského pojištění (ošetřovné, dlouhodobé ošetřovné, potvrzení o datu porodu)]]** `v1` · 21. 7. 2025
