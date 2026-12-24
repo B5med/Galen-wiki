@@ -1,19 +1,19 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-23
+generated: 2026-12-24
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **23. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-23
+> **24. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-24
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **1** |
-| ♨️ | Do 14 dnů | **46** |
-| 🌿 | Do 30 dnů | **14** |
+| ♨️ | Do 14 dnů | **44** |
+| 🌿 | Do 30 dnů | **16** |
 | 📄 | Do 90 dnů | **24** |
 | 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
@@ -132,7 +132,7 @@ generated: 2026-12-23
       - 🗄️ [[Správa účtu a osob v péči]] `v1` · 28. 5. 2026
     - 🌿 [[eZpráva – příjem a odesílání zpráv v Galenu]] `v2` · 30. 11. 2026
     - 🌿 [[Modul komunikace]] `v5` · 30. 11. 2026
-    - ♨️ [[Notifikace objednávek]] `v6` · 9. 12. 2026
+    - 🌿 [[Notifikace objednávek]] `v6` · 9. 12. 2026
     - 🗄️ [[SEIVA – integrace s čekárnou]] `v1` · 22. 6. 2026
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
     - 🗄️ [[SMS zprávy ve FONS Galen]] `v3` · 18. 6. 2026
@@ -195,7 +195,7 @@ generated: 2026-12-23
     - 🗄️ **[[Ostatní]]** `v1` · 17. 9. 2025
       - ♨️ [[Žádost o zástup]] `v2` · 15. 12. 2026
     - 🗄️ **[[Správa kartoték]]** `v3` · 16. 6. 2026
-      - ♨️ [[Import seznamu registrovaných pojištenců]] `v4` · 9. 12. 2026
+      - 🌿 [[Import seznamu registrovaných pojištenců]] `v4` · 9. 12. 2026
       - ♨️ [[Registrace pacienta v Kartotéce]] `v3` · 15. 12. 2026
       - ♨️ [[Sloučení karet pacienta]] `v3` · 15. 12. 2026
     - ♨️ **[[Správa organizace]]** `v3` · 15. 12. 2026
