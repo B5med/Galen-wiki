@@ -1,19 +1,19 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-24
+generated: 2026-12-25
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **24. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-24
+> **25. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-25
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
-| 🔥 | Do 3 dnů | **1** |
-| ♨️ | Do 14 dnů | **44** |
-| 🌿 | Do 30 dnů | **16** |
+| 🔥 | Do 3 dnů | **0** |
+| ♨️ | Do 14 dnů | **43** |
+| 🌿 | Do 30 dnů | **18** |
 | 📄 | Do 90 dnů | **24** |
 | 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
@@ -36,7 +36,7 @@ generated: 2026-12-24
       - 📄 [[Pojmy a zkratky]] `v2` · 23. 10. 2026
       - 📄 [[Rozdíly mezi verzemi]] `v2` · 23. 10. 2026
       - 📄 [[Zapnutí modulu]] `v2` · 23. 10. 2026
-    - 🔥 [[EET 2.0 – Elektronická evidence tržeb]] `v17` · 21. 12. 2026
+    - ♨️ [[EET 2.0 – Elektronická evidence tržeb]] `v17` · 21. 12. 2026
     - 🗄️ [[Export dokladů do účetního systému POHODA]] `v2` · 16. 10. 2025
     - ♨️ [[Modul finance]] `v4` · 11. 12. 2026
     - 📄 [[Sortiment v cizí měně (EUR)]] `v5` · 5. 10. 2026
@@ -121,8 +121,8 @@ generated: 2026-12-24
         - 🗄️ [[Zobrazení nároků pacienta v záložce Historie]] `v1` · 10. 7. 2025
       - 🗄️ [[Modul Nároky]] `v2` · 10. 7. 2025
       - 🗄️ [[Obecné fungování nároků]] `v2` · 18. 9. 2026
-    - ♨️ **[[Objednávání, kalendáře, notifikace]]** `v4` · 10. 12. 2026
-      - ♨️ [[Sledování externích objednávek]] `v2` · 10. 12. 2026
+    - 🌿 **[[Objednávání, kalendáře, notifikace]]** `v4` · 10. 12. 2026
+      - 🌿 [[Sledování externích objednávek]] `v2` · 10. 12. 2026
       - 🗄️ [[Vyhledání termínu v kalendáři]] `v1` · 18. 6. 2026
     - 🗄️ **[[Portál pacienta]]** `v1` · 21. 3. 2025
       - 🗄️ [[Hlídací pes_ Automatické upozornění na volné termíny pro pacienty|Hlídací pes: Automatické upozornění na volné termíny pro pacienty]] `v1` · 19. 1. 2026
