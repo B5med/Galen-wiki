@@ -1,19 +1,19 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-25
+generated: 2026-12-26
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **25. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-25
+> **26. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-26
 
 ## Legenda stáří dokumentu
 
 | Emoji | Stáří | Počet |
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **0** |
-| ♨️ | Do 14 dnů | **43** |
-| 🌿 | Do 30 dnů | **18** |
+| ♨️ | Do 14 dnů | **42** |
+| 🌿 | Do 30 dnů | **19** |
 | 📄 | Do 90 dnů | **24** |
 | 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
@@ -38,7 +38,7 @@ generated: 2026-12-25
       - 📄 [[Zapnutí modulu]] `v2` · 23. 10. 2026
     - ♨️ [[EET 2.0 – Elektronická evidence tržeb]] `v17` · 21. 12. 2026
     - 🗄️ [[Export dokladů do účetního systému POHODA]] `v2` · 16. 10. 2025
-    - ♨️ [[Modul finance]] `v4` · 11. 12. 2026
+    - 🌿 [[Modul finance]] `v4` · 11. 12. 2026
     - 📄 [[Sortiment v cizí měně (EUR)]] `v5` · 5. 10. 2026
     - 🗄️ [[Uživatelská hlavička a příznak na bankovním spojení]] `v7` · 26. 8. 2026
   - 🗄️ **[[Karta pacienta a zdravotní dokumentace]]** `v3` · 15. 5. 2026
