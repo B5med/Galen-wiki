@@ -1,11 +1,11 @@
 ---
 title: "Rejstřík stránek FONS Galen"
-generated: 2026-12-30
+generated: 2026-12-31
 ---
 
 # 📚 Rejstřík stránek FONS Galen
 
-> **30. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-30
+> **31. 12. 2026**  ·  Celkem stránek: **353**  ·  Poslední sync z Confluence: 2026-12-31
 
 ## Legenda stáří dokumentu
 
@@ -13,8 +13,8 @@ generated: 2026-12-30
 |:-----:|-------|:-----:|
 | 🔥 | Do 3 dnů | **0** |
 | ♨️ | Do 14 dnů | **1** |
-| 🌿 | Do 30 dnů | **60** |
-| 📄 | Do 90 dnů | **24** |
+| 🌿 | Do 30 dnů | **57** |
+| 📄 | Do 90 dnů | **27** |
 | 🗄️ | Starší než 3 měsíce | **268** |
 | ❓ | Bez data | **0** |
 
@@ -102,7 +102,7 @@ generated: 2026-12-30
       - 🗄️ [[Prohlídky a očkování PLS]] `v1` · 18. 6. 2026
       - 🗄️ [[Průvodce_ Od založení firmy k první faktuře PLS|Průvodce: Od založení firmy k první faktuře PLS]] `v1` · 17. 6. 2026
       - 🗄️ [[Přehled PLS a datový tok]] `v1` · 17. 6. 2026
-      - 🌿 [[Recepce a objednávání PLS]] `v2` · 30. 11. 2026
+      - 📄 [[Recepce a objednávání PLS]] `v2` · 30. 11. 2026
     - 🗄️ [[FAQ — Časté otázky]] `v1` · 17. 6. 2026
     - 🗄️ [[Orientace v modulu]] `v1` · 17. 6. 2026
     - 🗄️ [[Slovník pojmů]] `v1` · 17. 6. 2026
@@ -130,8 +130,8 @@ generated: 2026-12-30
       - 🗄️ [[Online Objednávání_ Nastavení Kalendářů pro Portál Pacienta v AIS FONS Galen|Online Objednávání: Nastavení Kalendářů pro Portál Pacienta v AIS FONS Galen]] `v3` · 19. 1. 2026
       - 🗄️ [[Registrace do Portálu pacienta]] `v1` · 19. 1. 2026
       - 🗄️ [[Správa účtu a osob v péči]] `v1` · 28. 5. 2026
-    - 🌿 [[eZpráva – příjem a odesílání zpráv v Galenu]] `v2` · 30. 11. 2026
-    - 🌿 [[Modul komunikace]] `v5` · 30. 11. 2026
+    - 📄 [[eZpráva – příjem a odesílání zpráv v Galenu]] `v2` · 30. 11. 2026
+    - 📄 [[Modul komunikace]] `v5` · 30. 11. 2026
     - 🌿 [[Notifikace objednávek]] `v6` · 9. 12. 2026
     - 🗄️ [[SEIVA – integrace s čekárnou]] `v1` · 22. 6. 2026
     - 🗄️ [[Sjednocení upozornění pro pacienty]] `v1` · 1. 9. 2025
